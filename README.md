@@ -144,6 +144,8 @@ node tools/validar.js arquivo.json    # arquivos específicos
 
 O validador retorna erros (que impedem a importação) e avisos (por exemplo, pré-requisitos que citam códigos fora do arquivo, ou disciplina que exige outra do mesmo período ou posterior). O catálogo é um arquivo gerado: não o edite à mão.
 
+Quem não usa Git pode enviar o arquivo pelo navegador (upload no GitHub, que abre um Pull Request). O passo a passo ilustrado está em [guia.html#publicar](guia.html#publicar). O envio passa por análise antes de entrar no site, e o catálogo pode ser regenerado por quem revisa.
+
 ## Importação pelos usuários
 
 Na tela de seleção (ou no guia), a pessoa arrasta um `.json`. O arquivo é validado no navegador e, se estiver correto, fica salvo no `localStorage` e aparece em "Seus arquivos" do curso a que pertence. Em caso de erro, o site lista os problemas e oferece "Copiar erros para a IA", que gera uma mensagem pronta para colar na conversa e pedir a correção.

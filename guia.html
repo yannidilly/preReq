@@ -14,7 +14,7 @@
 <header id="topo"></header>
 
 <main class="container">
-  <p class="intro">Para usar outro curso ou outro período, peça a uma IA (Claude, ChatGPT, Gemini etc.) que converta o seu PDF ou planilha em um arquivo JSON no formato do site. Cada formato tem um prompt pronto e um arquivo de exemplo.</p>
+  <p class="intro">Para usar outro curso ou outro período, peça a uma IA (Claude, ChatGPT, Gemini etc.) que converta o seu PDF ou planilha em um arquivo JSON no formato do site. Cada formato tem um prompt pronto e um arquivo de exemplo. Quer que o seu arquivo fique disponível para todos? Veja <a href="#publicar">como enviá-lo ao site</a>.</p>
 
   <ol class="passos">
     <li><strong>Escolha o tipo</strong> abaixo: árvore de disciplinas, grade horária, ou turmas avulsas (para somar disciplinas a uma grade que já existe).</li>
@@ -44,6 +44,71 @@
     <div class="secao-topo"><span data-icon="upload"></span><h2>Importar o JSON gerado</h2></div>
     <p>O arquivo é validado antes de ser salvo. Ele aparece em "Seus arquivos", na lista do curso e da instituição dele, e fica só neste navegador. Turmas avulsas não são importadas aqui: abra uma grade e use "Adicionar disciplina" > "Arquivo JSON".</p>
     <div id="importador"></div>
+  </section>
+
+  <section class="secao" id="publicar">
+    <div class="secao-topo"><span data-icon="upload"></span><h2>Deixar o arquivo permanente no site</h2></div>
+    <p>Arquivos importados ficam só no seu navegador. Para que <strong>todo mundo</strong> passe a ver o seu curso, envie o JSON ao repositório do site por um <em>Pull Request</em> (PR), um pedido para incluir o arquivo. Não precisa instalar nada, só ter uma conta gratuita no GitHub.</p>
+
+    <div class="aviso-pr">
+      <strong>Atenção: não é imediato.</strong> O PR não publica nada sozinho. A pessoa responsável pelo site vai <strong>analisar</strong> o arquivo, pode pedir ajustes ou recusar, e só depois de aprovado ele entra no ar. Isso pode levar alguns dias.
+    </div>
+
+    <ol class="pr-passos">
+      <li>
+        <h3>Teste o arquivo antes</h3>
+        <p>Importe o JSON no quadro acima e confira a árvore ou a grade. Só envie se estiver sem erros e com os dados batendo com a fonte oficial.</p>
+        <div class="ilus"><span class="mk ok">✔ Arquivo válido</span><span class="mk">Árvore conferida</span></div>
+      </li>
+      <li>
+        <h3>Entre no GitHub</h3>
+        <p>Acesse <a href="https://github.com/signup" target="_blank" rel="noopener">github.com/signup</a> para criar a conta (ou <a href="https://github.com/login" target="_blank" rel="noopener">entre</a> se já tiver).</p>
+        <div class="ilus"><span class="mk btn-gh verde">Sign up</span><span class="mk">ou</span><span class="mk btn-gh">Sign in</span></div>
+      </li>
+      <li>
+        <h3>Abra a página de envio</h3>
+        <p>Escolha a pasta do seu tipo de arquivo:</p>
+        <ul class="links-pr">
+          <li><a href="https://github.com/yannidilly/preReq/upload/main/data/arvores" target="_blank" rel="noopener">Enviar uma <strong>árvore</strong></a> <code>data/arvores</code></li>
+          <li><a href="https://github.com/yannidilly/preReq/upload/main/data/grades" target="_blank" rel="noopener">Enviar uma <strong>grade</strong></a> <code>data/grades</code></li>
+        </ul>
+        <div class="ilus"><span class="mk caminho">preReq / data / <b>arvores</b></span><span class="mk btn-gh">Add file ▾ › Upload files</span></div>
+      </li>
+      <li>
+        <h3>Nomeie e arraste o arquivo</h3>
+        <p>O nome deve ser <strong>igual ao <code>meta.id</code></strong> do JSON, com <code>.json</code> no fim. Exemplo: <code>"id": "ec-ufjf-2023"</code> vira <code>ec-ufjf-2023.json</code>. Arraste o arquivo para a área da página.</p>
+        <div class="ilus"><span class="mk soltar">⬆ Arraste aqui: <b>ec-ufjf-2023.json</b></span></div>
+        <p class="nota">Se o GitHub avisar que você não tem permissão de escrita, é normal: ele cria uma cópia sua do projeto automaticamente.</p>
+      </li>
+      <li>
+        <h3>Descreva a mudança</h3>
+        <p>Na caixa "Commit changes", escreva uma frase como <code>feat: adiciona árvore de Engenharia Civil UFJF (matriz 2023)</code> e clique em <strong>Propose changes</strong>.</p>
+        <div class="ilus"><span class="mk campo">feat: adiciona árvore de … (matriz …)</span><span class="mk btn-gh verde">Propose changes</span></div>
+      </li>
+      <li>
+        <h3>Crie o Pull Request</h3>
+        <p>Na tela seguinte, clique em <strong>Create pull request</strong>. Na descrição, conte: <em>curso, instituição, de onde veio a fonte</em> (link ou nome do documento oficial) e o que você não conseguiu confirmar. Depois confirme em <strong>Create pull request</strong> de novo.</p>
+        <div class="ilus"><span class="mk btn-gh verde">Create pull request</span><span class="mk">→ #123 aberto</span></div>
+      </li>
+      <li>
+        <h3>Aguarde a análise</h3>
+        <p>Acompanhe pela página do PR. Se houver pedido de ajuste, responda ali mesmo ou envie o arquivo corrigido; o PR se atualiza sozinho. Quando for aprovado, o arquivo entra no site.</p>
+        <div class="linha-tempo">
+          <span class="etapa feita">Enviado</span><span class="seta">›</span>
+          <span class="etapa atual">Em análise</span><span class="seta">›</span>
+          <span class="etapa">Ajustes (se houver)</span><span class="seta">›</span>
+          <span class="etapa">Aprovado e publicado</span>
+        </div>
+      </li>
+    </ol>
+
+    <details class="dica-pr">
+      <summary>Sei usar terminal e Git</summary>
+      <p>Faça um fork de <a href="https://github.com/yannidilly/preReq" target="_blank" rel="noopener">yannidilly/preReq</a>, salve o JSON em <code>data/arvores/&lt;id&gt;.json</code> ou <code>data/grades/&lt;id&gt;.json</code> e rode, na raiz do projeto:</p>
+      <pre class="prompt-box">node tools/gerar-catalogo.js   # atualiza data/catalog.json
+node tools/validar.js          # valida tudo</pre>
+      <p>Inclua o <code>data/catalog.json</code> atualizado no PR. Quem enviou pelo navegador não precisa disso: a pessoa responsável regenera o catálogo na análise.</p>
+    </details>
   </section>
 
   <section class="secao">
