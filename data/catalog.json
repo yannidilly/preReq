@@ -28,6 +28,19 @@
     },
     {
       "tipo": "arvore",
+      "id": "ec-ufjf-2023",
+      "titulo": "Engenharia Computacional",
+      "instituicao": "UFJF",
+      "curso": "Engenharia Computacional",
+      "subtitulo": "Matriz 2023",
+      "resumo": {
+        "obrigatorias": 53,
+        "eletivas": 0,
+        "rotuloEletivas": "Eletivas"
+      }
+    },
+    {
+      "tipo": "arvore",
       "id": "cb-ufv",
       "titulo": "Licenciatura em Ciências Biológicas",
       "instituicao": "UFV",

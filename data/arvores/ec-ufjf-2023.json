@@ -1,0 +1,91 @@
+{
+  "schema": "preReq/arvore@1",
+  "meta": {
+    "id": "ec-ufjf-2023",
+    "titulo": "Engenharia Computacional",
+    "curso": "Engenharia Computacional",
+    "instituicao": "UFJF",
+    "versao": "Matriz 2023",
+    "fonte": "Matriz Curricular - Versão 2023 do Curso de Engenharia Computacional (UFJF)."
+  },
+  "areas": [
+    { "id": "CE", "nome": "Ciências Exatas", "cor": "#2fb8c6" },
+    { "id": "EC", "nome": "Engenharia Computacional", "cor": "#e8a33d" }
+  ],
+  "periodos": [
+    { "numero": 1, "horasRecomendadas": 360 },
+    { "numero": 2, "horasRecomendadas": 360 },
+    { "numero": 3, "horasRecomendadas": 390 },
+    { "numero": 4, "horasRecomendadas": 420 },
+    { "numero": 5, "horasRecomendadas": 480 },
+    { "numero": 6, "horasRecomendadas": 420 },
+    { "numero": 7, "horasRecomendadas": 390 },
+    { "numero": 8, "horasRecomendadas": 330 },
+    { "numero": 9, "horasRecomendadas": 380 },
+    { "numero": 10, "horasRecomendadas": 210 }
+  ],
+  "disciplinas": [
+    { "codigo": "MAT154", "nome": "Cálculo I", "horas": 60, "tipo": "obrigatoria", "periodo": 1, "area": "CE" },
+    { "codigo": "MAT155", "nome": "Geometria Analítica e Sistemas Lineares", "horas": 60, "tipo": "obrigatoria", "periodo": 1, "area": "CE" },
+    { "codigo": "DCC199", "nome": "Algoritmos", "horas": 90, "tipo": "obrigatoria", "periodo": 1, "area": "CE", "observacao": "Cursada junto com DC5199 (Algoritmos - Prática)." },
+    { "codigo": "DC5199", "nome": "Algoritmos - Prática", "horas": 0, "tipo": "obrigatoria", "periodo": 1, "area": "CE", "observacao": "Componente prático de DCC199 (carga horária 0 na matriz)." },
+    { "codigo": "FIS122", "nome": "Laboratório de Introdução às Ciências Físicas", "horas": 30, "tipo": "obrigatoria", "periodo": 1, "area": "CE" },
+    { "codigo": "QUI125", "nome": "Química Fundamental", "horas": 60, "tipo": "obrigatoria", "periodo": 1, "area": "CE" },
+    { "codigo": "QUI126", "nome": "Laboratório de Química", "horas": 30, "tipo": "obrigatoria", "periodo": 1, "area": "CE" },
+    { "codigo": "ICE001", "nome": "Introdução às Ciências Exatas", "horas": 30, "tipo": "obrigatoria", "periodo": 1, "area": "CE", "observacao": "Atividade obrigatória." },
+
+    { "codigo": "MAT156", "nome": "Cálculo II", "horas": 60, "tipo": "obrigatoria", "periodo": 2, "area": "EC", "prerequisitos": "MAT154 e MAT155" },
+    { "codigo": "EST028", "nome": "Introdução à Estatística", "horas": 60, "tipo": "obrigatoria", "periodo": 2, "area": "EC", "prerequisitos": "MAT154" },
+    { "codigo": "DCCXX1", "nome": "Algoritmos II", "horas": 90, "tipo": "obrigatoria", "periodo": 2, "area": "EC", "prerequisitos": "DCC199", "observacao": "Cursada junto com DCC5X1 (Algoritmos II - Prática)." },
+    { "codigo": "DCC5X1", "nome": "Algoritmos II - Prática", "horas": 0, "tipo": "obrigatoria", "periodo": 2, "area": "EC", "prerequisitos": "DCC199", "observacao": "Componente prático de DCCXX1 (carga horária 0 na matriz)." },
+    { "codigo": "FIS073", "nome": "Física I", "horas": 60, "tipo": "obrigatoria", "periodo": 2, "area": "EC" },
+    { "codigo": "FIS077", "nome": "Laboratório de Física I", "horas": 30, "tipo": "obrigatoria", "periodo": 2, "area": "EC", "prerequisitos": "FIS122" },
+    { "codigo": "QUI168", "nome": "Laboratório de Transformações Químicas", "horas": 30, "tipo": "obrigatoria", "periodo": 2, "area": "EC", "prerequisitos": "QUI126" },
+    { "codigo": "MAC011", "nome": "Introdução à Engenharia Computacional", "horas": 30, "tipo": "obrigatoria", "periodo": 2, "area": "EC" },
+
+    { "codigo": "EST029", "nome": "Cálculo de Probabilidade I", "horas": 60, "tipo": "obrigatoria", "periodo": 3, "area": "EC", "prerequisitos": "MAT156" },
+    { "codigo": "DCC025", "nome": "Orientação a Objetos", "horas": 60, "tipo": "obrigatoria", "periodo": 3, "area": "EC", "prerequisitos": "DCCXX1" },
+    { "codigo": "FIS074", "nome": "Física II", "horas": 60, "tipo": "obrigatoria", "periodo": 3, "area": "EC", "prerequisitos": "FIS073 e MAT156" },
+    { "codigo": "MAC036", "nome": "Representação Gráfica e Modelagem Geométrica", "horas": 30, "tipo": "obrigatoria", "periodo": 3, "area": "EC", "prerequisitos": "MAT155" },
+    { "codigo": "MAT157", "nome": "Cálculo III", "horas": 60, "tipo": "obrigatoria", "periodo": 3, "area": "EC", "prerequisitos": "MAT156" },
+    { "codigo": "DCC013", "nome": "Estrutura de Dados", "horas": 60, "tipo": "obrigatoria", "periodo": 3, "area": "EC", "prerequisitos": "DCCXX1" },
+
+    { "codigo": "DCC012", "nome": "Estrutura de Dados II", "horas": 60, "tipo": "obrigatoria", "periodo": 4, "area": "EC", "prerequisitos": "DCC013" },
+    { "codigo": "DCC008", "nome": "Cálculo Numérico", "horas": 60, "tipo": "obrigatoria", "periodo": 4, "area": "EC", "prerequisitos": "DCC199 e MAT156" },
+    { "codigo": "MAT029", "nome": "Equações Diferenciais I", "horas": 60, "tipo": "obrigatoria", "periodo": 4, "area": "EC", "prerequisitos": "MAT156" },
+    { "codigo": "MAT158", "nome": "Álgebra Linear", "horas": 60, "tipo": "obrigatoria", "periodo": 4, "area": "EC", "prerequisitos": "MAT155" },
+    { "codigo": "MAC015", "nome": "Resistência dos Materiais", "horas": 60, "tipo": "obrigatoria", "periodo": 4, "area": "EC", "prerequisitos": "FIS073 e MAT157" },
+    { "codigo": "FIS075", "nome": "Física III", "horas": 60, "tipo": "obrigatoria", "periodo": 4, "area": "EC", "prerequisitos": "FIS074 e MAT157" },
+
+    { "codigo": "DCC059", "nome": "Teoria dos Grafos", "horas": 60, "tipo": "obrigatoria", "periodo": 5, "area": "EC", "prerequisitos": "DCC013" },
+    { "codigo": "DCC122", "nome": "Circuitos Digitais", "horas": 60, "tipo": "obrigatoria", "periodo": 5, "area": "EC" },
+    { "codigo": "FIS081", "nome": "Fenômenos de Transporte", "horas": 60, "tipo": "obrigatoria", "periodo": 5, "area": "EC", "prerequisitos": "FIS074" },
+    { "codigo": "MAC019", "nome": "Fundamentos de Mecânica das Estruturas", "horas": 60, "tipo": "obrigatoria", "periodo": 5, "area": "EC", "prerequisitos": "DCC008", "observacao": "Também referencia MAC010, fora deste catálogo." },
+    { "codigo": "MAC024", "nome": "Introdução à Modelagem Computacional", "horas": 60, "tipo": "obrigatoria", "periodo": 5, "area": "EC", "prerequisitos": "DCC008" },
+    { "codigo": "MAC026", "nome": "Introdução aos Métodos Discretos", "horas": 60, "tipo": "obrigatoria", "periodo": 5, "area": "EC", "prerequisitos": "DCC008 e MAT029" },
+
+    { "codigo": "DCC070", "nome": "Organização de Computadores", "horas": 60, "tipo": "obrigatoria", "periodo": 6, "area": "EC", "prerequisitos": "DCC122" },
+    { "codigo": "DCC117", "nome": "Modelagem de Sistemas", "horas": 60, "tipo": "obrigatoria", "periodo": 6, "area": "EC", "prerequisitos": "DCC025" },
+    { "codigo": "MAC008", "nome": "Introdução ao Método dos Elementos Finitos", "horas": 60, "tipo": "obrigatoria", "periodo": 6, "area": "EC", "prerequisitos": "MAC015" },
+    { "codigo": "MAC005", "nome": "Mecânica dos Sólidos I", "horas": 60, "tipo": "obrigatoria", "periodo": 6, "area": "EC", "prerequisitos": "MAC019" },
+
+    { "codigo": "DCC001", "nome": "Análise e Projeto de Algoritmos", "horas": 60, "tipo": "obrigatoria", "periodo": 7, "area": "EC", "prerequisitos": "DCC013" },
+    { "codigo": "DCC060", "nome": "Banco de Dados", "horas": 60, "tipo": "obrigatoria", "periodo": 7, "area": "EC", "prerequisitos": "DCC117" },
+    { "codigo": "DCC062", "nome": "Sistemas Operacionais", "horas": 60, "tipo": "obrigatoria", "periodo": 7, "area": "EC", "prerequisitos": "DCC070" },
+    { "codigo": "MAC037", "nome": "Tópicos Avançados em Modelagem Geométrica Computacional", "horas": 30, "tipo": "obrigatoria", "periodo": 7, "area": "EC", "prerequisitos": "MAC036" },
+
+    { "codigo": "DCC042", "nome": "Redes de Computadores", "horas": 60, "tipo": "obrigatoria", "periodo": 8, "area": "EC", "prerequisitos": "DCC070" },
+    { "codigo": "MAC035", "nome": "Trabalho Multidisciplinar", "horas": 30, "tipo": "obrigatoria", "periodo": 8, "area": "EC", "prerequisitos": "DCC008" },
+    { "codigo": "MAC034", "nome": "Métodos Computacionais Aplicados em Engenharia", "horas": 60, "tipo": "obrigatoria", "periodo": 8, "area": "EC", "prerequisitos": "MAC008 e MAC026", "observacao": "Cursada junto com MAC534 (Métodos Computacionais Aplicados em Engenharia - Prática)." },
+    { "codigo": "MAC534", "nome": "Métodos Computacionais Aplicados em Engenharia - Prática", "horas": 0, "tipo": "obrigatoria", "periodo": 8, "area": "EC", "prerequisitos": "MAC008 e MAC026", "observacao": "Componente prático de MAC034 (carga horária 0 na matriz)." },
+    { "codigo": "DCC163", "nome": "Pesquisa Operacional", "horas": 60, "tipo": "obrigatoria", "periodo": 8, "area": "EC", "prerequisitos": "MAT158" },
+
+    { "codigo": "DCC125", "nome": "Programação Paralela", "horas": 60, "tipo": "obrigatoria", "periodo": 9, "area": "EC", "prerequisitos": "DCC062" },
+    { "codigo": "DCC198", "nome": "Trabalho Multidisciplinar Aplicado", "horas": 30, "tipo": "obrigatoria", "periodo": 9, "area": "EC", "prerequisitos": "MAC035" },
+    { "codigo": "ESA002", "nome": "Ecologia e Preservação do Ambiente", "horas": 30, "tipo": "obrigatoria", "periodo": 9, "area": "EC", "prerequisitos": "QUI125" },
+    { "codigo": "MAC018", "nome": "Estágio em Engenharia Computacional", "horas": 170, "tipo": "obrigatoria", "periodo": 9, "area": "EC", "prerequisitos": "DCC059 e DCC122 e MAC019" },
+    { "codigo": "MACXX1", "nome": "Trabalho Final de Curso I", "horas": 30, "tipo": "obrigatoria", "periodo": 9, "area": "EC" },
+
+    { "codigo": "MACXX2", "nome": "Trabalho Final de Curso II", "horas": 30, "tipo": "obrigatoria", "periodo": 10, "area": "EC", "prerequisitos": "MACXX1" }
+  ]
+}
