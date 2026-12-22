@@ -1,0 +1,294 @@
+{
+  "schema": "preReq/grade@1",
+  "meta": {
+    "id": "ufjf-2027-1",
+    "titulo": "Turmas 2027/1 - Ciência da Computação",
+    "curso": "Ciência da Computação",
+    "instituicao": "UFJF",
+    "periodoLetivo": "2027/1"
+  },
+  "turmas": [
+    {
+      "codigo": "EXT099",
+      "disciplina": "Introdução à Extensão",
+      "turma": "A",
+      "docente": "Alessandreia Marta de Oliveira Julio",
+      "vagas": 5,
+      "horarios": [
+        {
+          "dia": "Sábado",
+          "inicio": "08:00",
+          "fim": "12:00",
+          "local": "EAD"
+        }
+      ]
+    },
+    {
+      "codigo": "DCC008",
+      "disciplina": "Cálculo Numérico",
+      "turma": "A",
+      "docente": "Ruy Freitas Reis",
+      "vagas": 0,
+      "horarios": [
+        {
+          "dia": "Segunda",
+          "inicio": "10:00",
+          "fim": "12:00",
+          "local": "Secretaria"
+        },
+        {
+          "dia": "Quinta",
+          "inicio": "10:00",
+          "fim": "12:00",
+          "local": "Secretaria"
+        }
+      ]
+    },
+    {
+      "codigo": "DCC008",
+      "disciplina": "Cálculo Numérico",
+      "turma": "B",
+      "docente": "José Jerônimo Camata",
+      "vagas": 0,
+      "horarios": [
+        {
+          "dia": "Segunda",
+          "inicio": "16:00",
+          "fim": "18:00",
+          "local": "Secretaria"
+        },
+        {
+          "dia": "Quinta",
+          "inicio": "16:00",
+          "fim": "18:00",
+          "local": "Secretaria"
+        }
+      ]
+    },
+    {
+      "codigo": "DCC008",
+      "disciplina": "Cálculo Numérico",
+      "turma": "C",
+      "docente": "Iury Higor Aguiar da Igreja",
+      "vagas": 2,
+      "horarios": [
+        {
+          "dia": "Segunda",
+          "inicio": "21:00",
+          "fim": "23:00",
+          "local": "Secretaria"
+        },
+        {
+          "dia": "Quinta",
+          "inicio": "21:00",
+          "fim": "23:00",
+          "local": "Secretaria"
+        }
+      ]
+    },
+    {
+      "codigo": "DCC012",
+      "disciplina": "Estrutura de Dados II",
+      "turma": "A",
+      "docente": "Pedro Henrique Gasparetto Lugão",
+      "vagas": 5,
+      "horarios": [
+        {
+          "dia": "Terça",
+          "inicio": "19:00",
+          "fim": "21:00",
+          "local": "Secretaria"
+        },
+        {
+          "dia": "Sexta",
+          "inicio": "21:00",
+          "fim": "23:00",
+          "local": "Secretaria"
+        }
+      ]
+    },
+    {
+      "codigo": "DCC059",
+      "disciplina": "Teoria dos Grafos",
+      "turma": "A",
+      "docente": "Luciana Brugiolo Gonçalves",
+      "vagas": 5,
+      "horarios": [
+        {
+          "dia": "Terça",
+          "inicio": "16:00",
+          "fim": "18:00",
+          "local": "Secretaria"
+        },
+        {
+          "dia": "Quinta",
+          "inicio": "16:00",
+          "fim": "18:00",
+          "local": "Secretaria"
+        }
+      ]
+    },
+    {
+      "codigo": "DCC065",
+      "disciplina": "Computação Gráfica",
+      "turma": "A",
+      "docente": "Rodrigo Luis de Souza da Silva",
+      "vagas": 15,
+      "horarios": [
+        {
+          "dia": "Quarta",
+          "inicio": "14:00",
+          "fim": "16:00",
+          "local": "L 205 DCC"
+        },
+        {
+          "dia": "Sexta",
+          "inicio": "14:00",
+          "fim": "16:00",
+          "local": "L 205 DCC"
+        }
+      ]
+    },
+    {
+      "codigo": "DCC070",
+      "disciplina": "Organização de Computadores",
+      "turma": "A",
+      "docente": "Luciano Jerez Chaves",
+      "vagas": 5,
+      "horarios": [
+        {
+          "dia": "Segunda",
+          "inicio": "19:00",
+          "fim": "21:00",
+          "local": "Secretaria"
+        },
+        {
+          "dia": "Quinta",
+          "inicio": "19:00",
+          "fim": "21:00",
+          "local": "Secretaria"
+        }
+      ]
+    },
+    {
+      "codigo": "DCC117",
+      "disciplina": "Modelagem de Sistemas",
+      "turma": "A",
+      "docente": "Fabricio Martins Mendonça",
+      "vagas": 5,
+      "horarios": [
+        {
+          "dia": "Segunda",
+          "inicio": "21:00",
+          "fim": "23:00",
+          "local": "Secretaria"
+        },
+        {
+          "dia": "Quarta",
+          "inicio": "19:00",
+          "fim": "21:00",
+          "local": "Secretaria"
+        }
+      ]
+    },
+    {
+      "codigo": "DCC163",
+      "disciplina": "Pesquisa Operacional",
+      "turma": "A",
+      "docente": "Carlos Cristiano Hasenclever Borges",
+      "vagas": 5,
+      "horarios": [
+        {
+          "dia": "Terça",
+          "inicio": "21:00",
+          "fim": "23:00",
+          "local": "Secretaria"
+        },
+        {
+          "dia": "Quarta",
+          "inicio": "19:00",
+          "fim": "21:00",
+          "local": "Secretaria"
+        }
+      ]
+    },
+    {
+      "codigo": "2054001",
+      "disciplina": "Computação e Sociedade (possível equivalente a Informática e Sociedade, a confirmar)",
+      "turma": "A",
+      "docente": "Edmar Welington Oliveira",
+      "vagas": 0,
+      "horarios": [
+        {
+          "dia": "Sexta",
+          "inicio": "08:00",
+          "fim": "10:00",
+          "local": "Secretaria"
+        }
+      ]
+    },
+    {
+      "codigo": "EST029",
+      "disciplina": "Cálculo de Probabilidades I",
+      "turma": "A",
+      "docente": "Tiago Maia Magalhães",
+      "vagas": 10,
+      "horarios": [
+        {
+          "dia": "Terça",
+          "inicio": "16:00",
+          "fim": "18:00",
+          "local": null
+        },
+        {
+          "dia": "Quinta",
+          "inicio": "16:00",
+          "fim": "18:00",
+          "local": null
+        }
+      ]
+    },
+    {
+      "codigo": "EST029",
+      "disciplina": "Cálculo de Probabilidades I",
+      "turma": "B",
+      "docente": "João Henrique Gonçalves Mazzeu",
+      "vagas": 10,
+      "horarios": [
+        {
+          "dia": "Terça",
+          "inicio": "21:00",
+          "fim": "23:00",
+          "local": null
+        },
+        {
+          "dia": "Quinta",
+          "inicio": "21:00",
+          "fim": "23:00",
+          "local": null
+        }
+      ]
+    },
+    {
+      "codigo": "ITN",
+      "disciplina": "Introdução à Teoria dos Números",
+      "turma": "A",
+      "docente": "Flaviana Andrea Ribeiro",
+      "vagas": 10,
+      "horarios": [
+        {
+          "dia": "Quarta",
+          "inicio": "10:00",
+          "fim": "12:00",
+          "local": null
+        },
+        {
+          "dia": "Sexta",
+          "inicio": "10:00",
+          "fim": "12:00",
+          "local": null
+        }
+      ]
+    }
+  ]
+}

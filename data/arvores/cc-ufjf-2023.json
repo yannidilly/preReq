@@ -1,0 +1,1266 @@
+{
+  "schema": "preReq/arvore@1",
+  "meta": {
+    "id": "cc-ufjf-2023",
+    "titulo": "Ciência da Computação Integral",
+    "curso": "Ciência da Computação",
+    "instituicao": "UFJF",
+    "versao": "Matriz 2023",
+    "fonte": "Matriz Curricular 2023 - Ciência da Computação Integral (UFJF) e planilha de disciplinas eletivas."
+  },
+  "config": {
+    "rotuloEletivas": "Eletivas",
+    "horasEletivasMeta": 240
+  },
+  "areas": [
+    {
+      "id": "FB",
+      "nome": "Básica",
+      "cor": "#2fb8c6"
+    },
+    {
+      "id": "FT",
+      "nome": "Tecnológica",
+      "cor": "#e8a33d"
+    },
+    {
+      "id": "FH",
+      "nome": "Humanística",
+      "cor": "#b07cf0"
+    },
+    {
+      "id": "FC",
+      "nome": "Complementar",
+      "cor": "#8891a3"
+    },
+    {
+      "id": "CG",
+      "nome": "Computação Gráfica",
+      "cor": "#ef6fa8"
+    },
+    {
+      "id": "DS",
+      "nome": "Desenvolvimento de Software",
+      "cor": "#5c7cfa"
+    },
+    {
+      "id": "TI",
+      "nome": "Gestão de TI",
+      "cor": "#ff8a3d"
+    },
+    {
+      "id": "IE",
+      "nome": "Informática na Educação",
+      "cor": "#b07cf0"
+    },
+    {
+      "id": "PM",
+      "nome": "Programação Matemática",
+      "cor": "#2fd7c4"
+    },
+    {
+      "id": "SC",
+      "nome": "Sistemas de Computação",
+      "cor": "#d1495b"
+    }
+  ],
+  "periodos": [
+    {
+      "numero": 1,
+      "horasRecomendadas": 360
+    },
+    {
+      "numero": 2,
+      "horasRecomendadas": 390
+    },
+    {
+      "numero": 3,
+      "horasRecomendadas": 390
+    },
+    {
+      "numero": 4,
+      "horasRecomendadas": 360
+    },
+    {
+      "numero": 5,
+      "horasRecomendadas": 330
+    },
+    {
+      "numero": 6,
+      "horasRecomendadas": 330
+    },
+    {
+      "numero": 7,
+      "horasRecomendadas": 330
+    },
+    {
+      "numero": 8,
+      "horasRecomendadas": 300
+    }
+  ],
+  "disciplinas": [
+    {
+      "codigo": "DCC199",
+      "nome": "Algoritmos",
+      "horas": 90,
+      "tipo": "obrigatoria",
+      "periodo": 1,
+      "area": "FB",
+      "observacao": "Inclui componente prática (DC5199, 0h)."
+    },
+    {
+      "codigo": "FIS122",
+      "nome": "Laboratório de Introdução às Ciências Físicas",
+      "horas": 30,
+      "tipo": "obrigatoria",
+      "periodo": 1,
+      "area": "FB"
+    },
+    {
+      "codigo": "ICE001",
+      "nome": "Introdução a Ciências Exatas",
+      "horas": 30,
+      "tipo": "obrigatoria",
+      "periodo": 1,
+      "area": "FB"
+    },
+    {
+      "codigo": "MAT154",
+      "nome": "Cálculo I",
+      "horas": 60,
+      "tipo": "obrigatoria",
+      "periodo": 1,
+      "area": "FB"
+    },
+    {
+      "codigo": "MAT155",
+      "nome": "Geometria Analítica e Sistemas Lineares",
+      "horas": 60,
+      "tipo": "obrigatoria",
+      "periodo": 1,
+      "area": "FB"
+    },
+    {
+      "codigo": "QUI125",
+      "nome": "Química Fundamental",
+      "horas": 60,
+      "tipo": "obrigatoria",
+      "periodo": 1,
+      "area": "FB"
+    },
+    {
+      "codigo": "QUI126",
+      "nome": "Laboratório de Química",
+      "horas": 30,
+      "tipo": "obrigatoria",
+      "periodo": 1,
+      "area": "FB"
+    },
+    {
+      "codigo": "DCC200",
+      "nome": "Algoritmos II",
+      "horas": 90,
+      "tipo": "obrigatoria",
+      "periodo": 2,
+      "area": "FB",
+      "prerequisitos": "DCC199",
+      "observacao": "Inclui componente prática (DC5200, 0h)."
+    },
+    {
+      "codigo": "EST028",
+      "nome": "Introdução à Estatística",
+      "horas": 60,
+      "tipo": "obrigatoria",
+      "periodo": 2,
+      "area": "FB",
+      "prerequisitos": "MAT154"
+    },
+    {
+      "codigo": "EXT099",
+      "nome": "Introdução à Extensão",
+      "horas": 60,
+      "tipo": "obrigatoria",
+      "periodo": 2,
+      "area": "FH"
+    },
+    {
+      "codigo": "FIS073",
+      "nome": "Física I",
+      "horas": 60,
+      "tipo": "obrigatoria",
+      "periodo": 2,
+      "area": "FB",
+      "prerequisitos": "MAT154"
+    },
+    {
+      "codigo": "FIS077",
+      "nome": "Laboratório de Física I",
+      "horas": 30,
+      "tipo": "obrigatoria",
+      "periodo": 2,
+      "area": "FB",
+      "prerequisitos": "FIS122"
+    },
+    {
+      "codigo": "MAT156",
+      "nome": "Cálculo II",
+      "horas": 60,
+      "tipo": "obrigatoria",
+      "periodo": 2,
+      "area": "FB",
+      "prerequisitos": "MAT154 e MAT155"
+    },
+    {
+      "codigo": "QUI168",
+      "nome": "Laboratório de Transformações Químicas",
+      "horas": 30,
+      "tipo": "obrigatoria",
+      "periodo": 2,
+      "area": "FB",
+      "prerequisitos": "QUI126"
+    },
+    {
+      "codigo": "DCC013",
+      "nome": "Estrutura de Dados",
+      "horas": 60,
+      "tipo": "obrigatoria",
+      "periodo": 3,
+      "area": "FB",
+      "prerequisitos": "DCC200"
+    },
+    {
+      "codigo": "DCC025",
+      "nome": "Orientação a Objetos",
+      "horas": 60,
+      "tipo": "obrigatoria",
+      "periodo": 3,
+      "area": "FB",
+      "prerequisitos": "DCC200"
+    },
+    {
+      "codigo": "DCC122",
+      "nome": "Circuitos Digitais",
+      "horas": 60,
+      "tipo": "obrigatoria",
+      "periodo": 3,
+      "area": "FT"
+    },
+    {
+      "codigo": "DCC160",
+      "nome": "Lógica e Fundamentos para a Computação",
+      "horas": 60,
+      "tipo": "obrigatoria",
+      "periodo": 3,
+      "area": "FB"
+    },
+    {
+      "codigo": "DCC202",
+      "nome": "Desenvolvimento Web",
+      "horas": 30,
+      "tipo": "obrigatoria",
+      "periodo": 3,
+      "area": "FB"
+    },
+    {
+      "codigo": "MAT143",
+      "nome": "Introdução à Teoria dos Números",
+      "horas": 60,
+      "tipo": "obrigatoria",
+      "periodo": 3,
+      "area": "FT"
+    },
+    {
+      "codigo": "MAT157",
+      "nome": "Cálculo III",
+      "horas": 60,
+      "tipo": "obrigatoria",
+      "periodo": 3,
+      "area": "FB",
+      "prerequisitos": "MAT156"
+    },
+    {
+      "codigo": "DCC008",
+      "nome": "Cálculo Numérico",
+      "horas": 60,
+      "tipo": "obrigatoria",
+      "periodo": 4,
+      "area": "FC",
+      "prerequisitos": "DCC199 e MAT156"
+    },
+    {
+      "codigo": "DCC012",
+      "nome": "Estrutura de Dados II",
+      "horas": 60,
+      "tipo": "obrigatoria",
+      "periodo": 4,
+      "area": "FB",
+      "prerequisitos": "DCC013"
+    },
+    {
+      "codigo": "DCC070",
+      "nome": "Organização de Computadores",
+      "horas": 60,
+      "tipo": "obrigatoria",
+      "periodo": 4,
+      "area": "FT",
+      "prerequisitos": "DCC122"
+    },
+    {
+      "codigo": "DCC117",
+      "nome": "Modelagem de Sistemas",
+      "horas": 60,
+      "tipo": "obrigatoria",
+      "periodo": 4,
+      "area": "FT",
+      "prerequisitos": "DCC025"
+    },
+    {
+      "codigo": "MAT029",
+      "nome": "Equações Diferenciais I",
+      "horas": 60,
+      "tipo": "obrigatoria",
+      "periodo": 4,
+      "area": "FC",
+      "prerequisitos": "MAT156"
+    },
+    {
+      "codigo": "MAT158",
+      "nome": "Álgebra Linear",
+      "horas": 60,
+      "tipo": "obrigatoria",
+      "periodo": 4,
+      "area": "FT"
+    },
+    {
+      "codigo": "DCC059",
+      "nome": "Teoria dos Grafos",
+      "horas": 60,
+      "tipo": "obrigatoria",
+      "periodo": 5,
+      "area": "FT",
+      "prerequisitos": "DCC013"
+    },
+    {
+      "codigo": "DCC060",
+      "nome": "Banco de Dados",
+      "horas": 60,
+      "tipo": "obrigatoria",
+      "periodo": 5,
+      "area": "FT",
+      "prerequisitos": "DCC012 e DCC117"
+    },
+    {
+      "codigo": "DCC061",
+      "nome": "Engenharia de Software",
+      "horas": 60,
+      "tipo": "obrigatoria",
+      "periodo": 5,
+      "area": "FT",
+      "prerequisitos": "DCC117"
+    },
+    {
+      "codigo": "DCC062",
+      "nome": "Sistemas Operacionais",
+      "horas": 60,
+      "tipo": "obrigatoria",
+      "periodo": 5,
+      "area": "FT",
+      "prerequisitos": "DCC070"
+    },
+    {
+      "codigo": "DCC065",
+      "nome": "Computação Gráfica",
+      "horas": 60,
+      "tipo": "obrigatoria",
+      "periodo": 5,
+      "area": "FT",
+      "prerequisitos": "DCC199 e MAT158"
+    },
+    {
+      "codigo": "DCC203",
+      "nome": "Metodologia Científica",
+      "horas": 30,
+      "tipo": "obrigatoria",
+      "periodo": 5,
+      "area": "FH",
+      "prerequisitos": "DCC200"
+    },
+    {
+      "codigo": "DCC019",
+      "nome": "Linguagem de Programação",
+      "horas": 60,
+      "tipo": "obrigatoria",
+      "periodo": 6,
+      "area": "FT",
+      "prerequisitos": "DCC012 e DCC025"
+    },
+    {
+      "codigo": "DCC042",
+      "nome": "Redes de Computadores",
+      "horas": 60,
+      "tipo": "obrigatoria",
+      "periodo": 6,
+      "area": "FT",
+      "prerequisitos": "DCC070"
+    },
+    {
+      "codigo": "DCC063",
+      "nome": "Linguagens Formais e Autômatos",
+      "horas": 60,
+      "tipo": "obrigatoria",
+      "periodo": 6,
+      "area": "FT",
+      "prerequisitos": "DCC013 e MAT143"
+    },
+    {
+      "codigo": "DCC163",
+      "nome": "Pesquisa Operacional",
+      "horas": 60,
+      "tipo": "obrigatoria",
+      "periodo": 6,
+      "area": "FT",
+      "prerequisitos": "MAT158"
+    },
+    {
+      "codigo": "DCC174",
+      "nome": "Interação Humano-Computador",
+      "horas": 60,
+      "tipo": "obrigatoria",
+      "periodo": 6,
+      "area": "FT",
+      "prerequisitos": "DCC061"
+    },
+    {
+      "codigo": "EADDCC044",
+      "nome": "Informática e Sociedade",
+      "horas": 30,
+      "tipo": "obrigatoria",
+      "periodo": 6,
+      "area": "FH"
+    },
+    {
+      "codigo": "DCC001",
+      "nome": "Análise e Projeto de Algoritmos",
+      "horas": 60,
+      "tipo": "obrigatoria",
+      "periodo": 7,
+      "area": "FT",
+      "prerequisitos": "DCC013 e MAT143"
+    },
+    {
+      "codigo": "DCC014",
+      "nome": "Inteligência Artificial",
+      "horas": 60,
+      "tipo": "obrigatoria",
+      "periodo": 7,
+      "area": "FT",
+      "prerequisitos": "DCC059 e DCC160 e EST028"
+    },
+    {
+      "codigo": "DCC055",
+      "nome": "Teoria da Computação",
+      "horas": 60,
+      "tipo": "obrigatoria",
+      "periodo": 7,
+      "area": "FT",
+      "prerequisitos": "DCC063"
+    },
+    {
+      "codigo": "DCC075",
+      "nome": "Segurança em Sistemas de Computação",
+      "horas": 60,
+      "tipo": "obrigatoria",
+      "periodo": 7,
+      "area": "FT",
+      "prerequisitos": "DCC042"
+    },
+    {
+      "codigo": "DCC204",
+      "nome": "Trabalho de Conclusão de Curso I",
+      "horas": 30,
+      "tipo": "obrigatoria",
+      "periodo": 7,
+      "area": "FH",
+      "prerequisitos": "DCC203 e 1560h"
+    },
+    {
+      "codigo": "EST029",
+      "nome": "Cálculo de Probabilidade I",
+      "horas": 60,
+      "tipo": "obrigatoria",
+      "periodo": 7,
+      "area": "FT",
+      "prerequisitos": "MAT156"
+    },
+    {
+      "codigo": "DCC045",
+      "nome": "Teoria dos Compiladores",
+      "horas": 60,
+      "tipo": "obrigatoria",
+      "periodo": 8,
+      "area": "FT",
+      "prerequisitos": "DCC063"
+    },
+    {
+      "codigo": "DCC064",
+      "nome": "Sistemas Distribuídos",
+      "horas": 60,
+      "tipo": "obrigatoria",
+      "periodo": 8,
+      "area": "FT",
+      "prerequisitos": "DCC062"
+    },
+    {
+      "codigo": "DCC205",
+      "nome": "Trabalho de Conclusão de Curso II",
+      "horas": 60,
+      "tipo": "obrigatoria",
+      "periodo": 8,
+      "area": "FH",
+      "prerequisitos": "DCC204"
+    },
+    {
+      "codigo": "DCC066",
+      "nome": "Processamento de Imagens",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "CG",
+      "prerequisitos": "DCC199 e MAT158"
+    },
+    {
+      "codigo": "DCC129",
+      "nome": "Realidade Virtual e Aumentada",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "CG",
+      "prerequisitos": "DCC199 e MAT158"
+    },
+    {
+      "codigo": "DCC148",
+      "nome": "Desenvolvimento de Jogos",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "CG",
+      "prerequisitos": "DCC025 e MAT155"
+    },
+    {
+      "codigo": "DCC191",
+      "nome": "Visualização Científica",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "CG",
+      "prerequisitos": "DCC199 e MAT156"
+    },
+    {
+      "codigo": "DCC197",
+      "nome": "Visão Computacional",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "CG",
+      "prerequisitos": "DCC013"
+    },
+    {
+      "codigo": "DCC077",
+      "nome": "Aspectos Avançados em Banco de Dados",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "DS",
+      "prerequisitos": "DCC060"
+    },
+    {
+      "codigo": "DCC078",
+      "nome": "Aspectos Avançados em Engenharia de Software",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "DS",
+      "prerequisitos": "DCC061"
+    },
+    {
+      "codigo": "DCC080",
+      "nome": "Laboratório Integrado de Desenvolvimento de Software",
+      "horas": 30,
+      "tipo": "eletiva",
+      "area": "DS",
+      "prerequisitos": "DCC060 e DCC061"
+    },
+    {
+      "codigo": "DCC083",
+      "nome": "Qualidade de Software",
+      "horas": 30,
+      "tipo": "eletiva",
+      "area": "DS",
+      "prerequisitos": "DCC061"
+    },
+    {
+      "codigo": "DCC093",
+      "nome": "Tópicos em Desenvolvimento de Software I",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "DS",
+      "prerequisitoVariavel": true
+    },
+    {
+      "codigo": "DCC094",
+      "nome": "Tópicos em Desenvolvimento de Software II",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "DS",
+      "prerequisitoVariavel": true
+    },
+    {
+      "codigo": "DCC127",
+      "nome": "Mineração de Dados",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "DS",
+      "prerequisitos": "DCC013",
+      "observacao": "Também referencia DCC107, fora deste catálogo."
+    },
+    {
+      "codigo": "DCC132",
+      "nome": "Engenharia de Software Experimental",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "DS",
+      "prerequisitos": "DCC061"
+    },
+    {
+      "codigo": "DCC138",
+      "nome": "Tópicos de Linguagem Programação I",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "DS",
+      "prerequisitoVariavel": true
+    },
+    {
+      "codigo": "DCC139",
+      "nome": "Tópicos de Linguagem Programação II",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "DS",
+      "prerequisitoVariavel": true
+    },
+    {
+      "codigo": "DCC143",
+      "nome": "Administração de Dados",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "DS",
+      "prerequisitos": "DCC060"
+    },
+    {
+      "codigo": "DCC147",
+      "nome": "Data Warehouse",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "DS",
+      "prerequisitos": "DCC060"
+    },
+    {
+      "codigo": "DCC149",
+      "nome": "Engenharia de Requisitos",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "DS",
+      "prerequisitos": "DCC117"
+    },
+    {
+      "codigo": "DCC153",
+      "nome": "Gerência de Configuração de Software",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "DS",
+      "prerequisitos": "DCC061"
+    },
+    {
+      "codigo": "DCC164",
+      "nome": "Recuperação da Informação",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "DS",
+      "prerequisitos": "DCC060"
+    },
+    {
+      "codigo": "DCC168",
+      "nome": "Teste de Software",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "DS",
+      "prerequisitos": "DCC061"
+    },
+    {
+      "codigo": "DCC176",
+      "nome": "Sistemas Colaborativos",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "DS",
+      "prerequisitos": "DCC117"
+    },
+    {
+      "codigo": "DCC206",
+      "nome": "Desenvolvimento Web II",
+      "horas": 30,
+      "tipo": "eletiva",
+      "area": "DS",
+      "prerequisitos": "DCC202"
+    },
+    {
+      "codigo": "DCC207",
+      "nome": "Desenvolvimento Web Front-End",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "DS",
+      "prerequisitos": "DCC206"
+    },
+    {
+      "codigo": "DCC208",
+      "nome": "Desenvolvimento Web Back-End",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "DS",
+      "prerequisitos": "DCC117 e DCC206"
+    },
+    {
+      "codigo": "DCC209",
+      "nome": "Desenvolvimento para Dispositivos Móveis",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "DS",
+      "prerequisitos": "DCC207"
+    },
+    {
+      "codigo": "DCC088",
+      "nome": "Gestão da Tecnologia e Inovação Tecnológica",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "TI",
+      "prerequisitos": "DCC210"
+    },
+    {
+      "codigo": "DCC133",
+      "nome": "Introdução à Sistemas de Informação",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "TI"
+    },
+    {
+      "codigo": "DCC145",
+      "nome": "Aspectos Organizacionais de Sistemas de Informação",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "TI",
+      "prerequisitos": "DCC133"
+    },
+    {
+      "codigo": "DCC154",
+      "nome": "Gerência de Projetos",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "TI",
+      "prerequisitos": "DCC061"
+    },
+    {
+      "codigo": "DCC155",
+      "nome": "Gestão do Conhecimento",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "TI",
+      "prerequisitos": "DCC117",
+      "observacao": "Também referencia CAD076, fora deste catálogo."
+    },
+    {
+      "codigo": "DCC161",
+      "nome": "Modelagem de Negócio",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "TI",
+      "prerequisitos": "DCC117"
+    },
+    {
+      "codigo": "DCC165",
+      "nome": "Segurança e Auditoria de Sistemas",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "TI",
+      "prerequisitos": "DCC133"
+    },
+    {
+      "codigo": "DCC210",
+      "nome": "Empreendedorismo Tecnológico",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "TI",
+      "prerequisitos": "CAD014 e DCC117"
+    },
+    {
+      "codigo": "DCC086",
+      "nome": "Informática na Educação",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "IE"
+    },
+    {
+      "codigo": "DCC095",
+      "nome": "Tópicos em Ciência, Tecnologia e Sociedade I",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "IE",
+      "prerequisitoVariavel": true
+    },
+    {
+      "codigo": "DCC096",
+      "nome": "Tópicos em Ciência, Tecnologia e Sociedade II",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "IE",
+      "prerequisitoVariavel": true
+    },
+    {
+      "codigo": "DCC124",
+      "nome": "Ambientes Virtuais de Aprendizagem",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "IE"
+    },
+    {
+      "codigo": "EADDCC037",
+      "nome": "Projeto de Software Educacional",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "IE",
+      "prerequisitos": "DCC061"
+    },
+    {
+      "codigo": "EADDCC043",
+      "nome": "Avaliação de Software Educacional",
+      "horas": 30,
+      "tipo": "eletiva",
+      "area": "IE"
+    },
+    {
+      "codigo": "EADDCC048",
+      "nome": "Objetos de Aprendizagem",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "IE",
+      "prerequisitos": "EADDCC037"
+    },
+    {
+      "codigo": "DCC067",
+      "nome": "Computação Evolucionista",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "PM",
+      "prerequisitos": "DCC059"
+    },
+    {
+      "codigo": "DCC068",
+      "nome": "Redes Neurais Artificiais",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "PM",
+      "prerequisitos": "DCC059"
+    },
+    {
+      "codigo": "DCC069",
+      "nome": "Programação Não Linear",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "PM",
+      "prerequisitos": "DCC163"
+    },
+    {
+      "codigo": "DCC073",
+      "nome": "Teoria de Filas",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "PM",
+      "prerequisitos": "EST028"
+    },
+    {
+      "codigo": "DCC076",
+      "nome": "Programação em Lógica",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "PM",
+      "prerequisitos": "DCC160"
+    },
+    {
+      "codigo": "DCC089",
+      "nome": "Tópicos em Computação Científica I",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "PM",
+      "prerequisitoVariavel": true
+    },
+    {
+      "codigo": "DCC090",
+      "nome": "Tópicos em Computação Científica II",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "PM",
+      "prerequisitoVariavel": true
+    },
+    {
+      "codigo": "DCC136",
+      "nome": "Inteligência Computacional",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "PM",
+      "prerequisitos": "DCC059"
+    },
+    {
+      "codigo": "DCC137",
+      "nome": "Sistemas Nebulosos",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "PM",
+      "prerequisitos": "DCC199"
+    },
+    {
+      "codigo": "DCC140",
+      "nome": "Tópicos em Inteligência Computacional I",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "PM",
+      "prerequisitoVariavel": true
+    },
+    {
+      "codigo": "DCC141",
+      "nome": "Tópicos em Inteligência Computacional II",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "PM",
+      "prerequisitoVariavel": true
+    },
+    {
+      "codigo": "DCC142",
+      "nome": "Análise e Projeto de Algoritmos II",
+      "horas": 30,
+      "tipo": "eletiva",
+      "area": "PM",
+      "prerequisitos": "DCC001"
+    },
+    {
+      "codigo": "DCC166",
+      "nome": "Sistemas de Apoio à Decisão",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "PM",
+      "prerequisitos": "DCC014"
+    },
+    {
+      "codigo": "DCC167",
+      "nome": "Sistemas Inteligentes",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "PM",
+      "prerequisitos": "DCC014"
+    },
+    {
+      "codigo": "DCC172",
+      "nome": "Programação Competitiva",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "PM",
+      "prerequisitos": "DCC013"
+    },
+    {
+      "codigo": "DCC173",
+      "nome": "Análise Numérica",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "PM",
+      "prerequisitos": "DCC008"
+    },
+    {
+      "codigo": "DCC177",
+      "nome": "Pesquisa Operacional II",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "PM",
+      "prerequisitos": "DCC163"
+    },
+    {
+      "codigo": "DCC178",
+      "nome": "Pesquisa Operacional III",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "PM",
+      "prerequisitos": "DCC173"
+    },
+    {
+      "codigo": "DCC190",
+      "nome": "Solução Numérica de Equações Diferenciais",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "PM",
+      "prerequisitos": "DCC008"
+    },
+    {
+      "codigo": "DCC033",
+      "nome": "Fluxo em Redes",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "SC",
+      "prerequisitos": "DCC059"
+    },
+    {
+      "codigo": "DCC037",
+      "nome": "Laboratório de Organização de Computadores",
+      "horas": 30,
+      "tipo": "eletiva",
+      "area": "SC",
+      "prerequisitos": "DCC070"
+    },
+    {
+      "codigo": "DCC057",
+      "nome": "Arquitetura de Computadores",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "SC",
+      "prerequisitos": "DCC070"
+    },
+    {
+      "codigo": "DCC071",
+      "nome": "Laboratório de Sistemas Operacionais",
+      "horas": 30,
+      "tipo": "eletiva",
+      "area": "SC",
+      "prerequisitos": "DCC062"
+    },
+    {
+      "codigo": "DCC072",
+      "nome": "Laboratório de Redes de Computadores",
+      "horas": 30,
+      "tipo": "eletiva",
+      "area": "SC",
+      "prerequisitos": "DCC042"
+    },
+    {
+      "codigo": "DCC074",
+      "nome": "Avaliação de Desempenho de Sistemas",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "SC",
+      "prerequisitos": "EST029"
+    },
+    {
+      "codigo": "DCC082",
+      "nome": "Sistemas Multimídia",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "SC",
+      "prerequisitos": "DCC042 e DCC062"
+    },
+    {
+      "codigo": "DCC091",
+      "nome": "Tópicos em Redes e Processamento Distribuído I",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "SC",
+      "prerequisitoVariavel": true
+    },
+    {
+      "codigo": "DCC092",
+      "nome": "Tópicos em Redes e Processamento Distribuído II",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "SC",
+      "prerequisitoVariavel": true
+    },
+    {
+      "codigo": "DCC125",
+      "nome": "Programação Paralela",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "SC",
+      "prerequisitos": "DCC062"
+    },
+    {
+      "codigo": "DCC126",
+      "nome": "TV Digital",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "SC",
+      "prerequisitos": "DCC042"
+    },
+    {
+      "codigo": "DCC128",
+      "nome": "Gerência de Redes",
+      "horas": 30,
+      "tipo": "eletiva",
+      "area": "SC",
+      "prerequisitos": "DCC042"
+    },
+    {
+      "codigo": "DCC130",
+      "nome": "Computação Móvel, Ubíqua e Pervasiva",
+      "horas": 30,
+      "tipo": "eletiva",
+      "area": "SC",
+      "prerequisitos": "DCC042"
+    },
+    {
+      "codigo": "DCC131",
+      "nome": "Projeto de Redes de Computadores",
+      "horas": 30,
+      "tipo": "eletiva",
+      "area": "SC",
+      "prerequisitos": "DCC042"
+    },
+    {
+      "codigo": "DCC144",
+      "nome": "Administração de Redes",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "SC",
+      "prerequisitos": "DCC042"
+    },
+    {
+      "codigo": "DCC097",
+      "nome": "Seminário em Computação I",
+      "horas": 30,
+      "tipo": "eletiva",
+      "area": "FC",
+      "prerequisitoVariavel": true
+    },
+    {
+      "codigo": "DCC098",
+      "nome": "Seminário em Computação II",
+      "horas": 30,
+      "tipo": "eletiva",
+      "area": "FC",
+      "prerequisitoVariavel": true
+    },
+    {
+      "codigo": "DCC099",
+      "nome": "Seminário em Computação III",
+      "horas": 30,
+      "tipo": "eletiva",
+      "area": "FC",
+      "prerequisitoVariavel": true
+    },
+    {
+      "codigo": "DCC100",
+      "nome": "Seminário em Computação IV",
+      "horas": 30,
+      "tipo": "eletiva",
+      "area": "FC",
+      "prerequisitoVariavel": true
+    },
+    {
+      "codigo": "DCC101",
+      "nome": "Seminário em Computação V",
+      "horas": 30,
+      "tipo": "eletiva",
+      "area": "FC",
+      "prerequisitoVariavel": true
+    },
+    {
+      "codigo": "DCC102",
+      "nome": "Seminário em Computação VI",
+      "horas": 30,
+      "tipo": "eletiva",
+      "area": "FC",
+      "prerequisitoVariavel": true
+    },
+    {
+      "codigo": "DCC103",
+      "nome": "Seminário em Computação VII",
+      "horas": 30,
+      "tipo": "eletiva",
+      "area": "FC",
+      "prerequisitoVariavel": true
+    },
+    {
+      "codigo": "DCC104",
+      "nome": "Seminário em Computação VIII",
+      "horas": 30,
+      "tipo": "eletiva",
+      "area": "FC",
+      "prerequisitoVariavel": true
+    },
+    {
+      "codigo": "DCC105",
+      "nome": "Seminário em Computação IX",
+      "horas": 30,
+      "tipo": "eletiva",
+      "area": "FC",
+      "prerequisitoVariavel": true
+    },
+    {
+      "codigo": "EADDCC049",
+      "nome": "Aspectos Legais da Informática",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "FC"
+    },
+    {
+      "codigo": "CAD014",
+      "nome": "Administração e Organização de Empresas",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "FC"
+    },
+    {
+      "codigo": "ECO034",
+      "nome": "Economia",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "FC"
+    },
+    {
+      "codigo": "EST030",
+      "nome": "Análise Exploratória de Dados",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "FC",
+      "prerequisitos": "EST029"
+    },
+    {
+      "codigo": "FIN001",
+      "nome": "Contabilidade Geral e Introdutória",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "FC"
+    },
+    {
+      "codigo": "FIS074",
+      "nome": "Física II",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "FC",
+      "prerequisitos": "FIS073 e MAT156"
+    },
+    {
+      "codigo": "FIS075",
+      "nome": "Física III",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "FC",
+      "prerequisitos": "FIS074 e MAT157"
+    },
+    {
+      "codigo": "MAC011",
+      "nome": "Introdução à Engenharia Computacional",
+      "horas": 30,
+      "tipo": "eletiva",
+      "area": "FC"
+    },
+    {
+      "codigo": "MAC036",
+      "nome": "Representação Gráfica e Modelagem Geométrica",
+      "horas": 30,
+      "tipo": "eletiva",
+      "area": "FC"
+    },
+    {
+      "codigo": "MAT013",
+      "nome": "Matemática Financeira",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "FC"
+    }
+  ]
+}

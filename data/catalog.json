@@ -1,0 +1,43 @@
+{
+  "schema": "preReq/catalogo@2",
+  "itens": [
+    {
+      "tipo": "arvore",
+      "id": "cc-ufjf-2023",
+      "titulo": "Ciência da Computação Integral",
+      "instituicao": "UFJF",
+      "curso": "Ciência da Computação",
+      "subtitulo": "Matriz 2023",
+      "resumo": {
+        "obrigatorias": 48,
+        "eletivas": 94,
+        "rotuloEletivas": "Eletivas"
+      }
+    },
+    {
+      "tipo": "grade",
+      "id": "ufjf-2027-1",
+      "titulo": "Turmas 2027/1 - Ciência da Computação",
+      "instituicao": "UFJF",
+      "curso": "Ciência da Computação",
+      "subtitulo": "2027/1",
+      "resumo": {
+        "disciplinas": 11,
+        "turmas": 14
+      }
+    },
+    {
+      "tipo": "arvore",
+      "id": "cb-ufv",
+      "titulo": "Licenciatura em Ciências Biológicas",
+      "instituicao": "UFV",
+      "curso": "Ciências Biológicas",
+      "subtitulo": "Licenciatura · Catálogo 2026 (Viçosa)",
+      "resumo": {
+        "obrigatorias": 47,
+        "eletivas": 153,
+        "rotuloEletivas": "Optativas"
+      }
+    }
+  ]
+}

@@ -1,0 +1,1729 @@
+{
+  "schema": "preReq/arvore@1",
+  "meta": {
+    "id": "cb-ufv",
+    "titulo": "Licenciatura em Ciências Biológicas",
+    "curso": "Ciências Biológicas",
+    "instituicao": "UFV",
+    "versao": "Licenciatura · Catálogo 2026 (Viçosa)",
+    "fonte": "Catálogo de Graduação da UFV - Licenciatura em Ciências Biológicas (campus Viçosa)."
+  },
+  "config": {
+    "rotuloEletivas": "Optativas",
+    "horasEletivasMeta": 500
+  },
+  "areas": [
+    {
+      "id": "BAN",
+      "nome": "BAN",
+      "cor": "#d85a5c"
+    },
+    {
+      "id": "BIO",
+      "nome": "BIO",
+      "cor": "#6b5ad8"
+    },
+    {
+      "id": "CCB",
+      "nome": "CCB",
+      "cor": "#c35ad8"
+    },
+    {
+      "id": "QUI",
+      "nome": "QUI",
+      "cor": "#975ad8"
+    },
+    {
+      "id": "BQI",
+      "nome": "BQI",
+      "cor": "#5ad86f"
+    },
+    {
+      "id": "BVE",
+      "nome": "BVE",
+      "cor": "#b05ad8"
+    },
+    {
+      "id": "EDU",
+      "nome": "EDU",
+      "cor": "#80d85a"
+    },
+    {
+      "id": "MAT",
+      "nome": "MAT",
+      "cor": "#5ad87b"
+    },
+    {
+      "id": "EST",
+      "nome": "EST",
+      "cor": "#5aa1d8"
+    },
+    {
+      "id": "FIS",
+      "nome": "FIS",
+      "cor": "#5ad87b"
+    },
+    {
+      "id": "MBI",
+      "nome": "MBI",
+      "cor": "#5ad8a6"
+    },
+    {
+      "id": "LET",
+      "nome": "LET",
+      "cor": "#d8825a"
+    },
+    {
+      "id": "NUT",
+      "nome": "NUT",
+      "cor": "#a85ad8"
+    },
+    {
+      "id": "ADM",
+      "nome": "ADM",
+      "cor": "#5a99d8"
+    },
+    {
+      "id": "CIS",
+      "nome": "CIS",
+      "cor": "#5ad875"
+    },
+    {
+      "id": "COM",
+      "nome": "COM",
+      "cor": "#d85abd"
+    },
+    {
+      "id": "DIR",
+      "nome": "DIR",
+      "cor": "#d8755a"
+    },
+    {
+      "id": "EAB",
+      "nome": "EAB",
+      "cor": "#d85a6f"
+    },
+    {
+      "id": "EFG",
+      "nome": "EFG",
+      "cor": "#5ad899"
+    },
+    {
+      "id": "ENF",
+      "nome": "ENF",
+      "cor": "#d8a85a"
+    },
+    {
+      "id": "ENT",
+      "nome": "ENT",
+      "cor": "#d8c55a"
+    },
+    {
+      "id": "ERU",
+      "nome": "ERU",
+      "cor": "#5ad8d0"
+    },
+    {
+      "id": "FIP",
+      "nome": "FIP",
+      "cor": "#5ad875"
+    },
+    {
+      "id": "FIT",
+      "nome": "FIT",
+      "cor": "#5ad87e"
+    },
+    {
+      "id": "GEO",
+      "nome": "GEO",
+      "cor": "#6d5ad8"
+    },
+    {
+      "id": "INF",
+      "nome": "INF",
+      "cor": "#b05ad8"
+    },
+    {
+      "id": "PRE",
+      "nome": "PRE",
+      "cor": "#c55ad8"
+    },
+    {
+      "id": "SOL",
+      "nome": "SOL",
+      "cor": "#5a9dd8"
+    },
+    {
+      "id": "TAL",
+      "nome": "TAL",
+      "cor": "#d8795a"
+    }
+  ],
+  "disciplinas": [
+    {
+      "codigo": "BAN200",
+      "nome": "Zoologia dos Invertebrados I",
+      "horas": 60,
+      "tipo": "obrigatoria",
+      "periodo": 1,
+      "area": "BAN",
+      "prerequisitos": "BIO111* e BIO112*"
+    },
+    {
+      "codigo": "BIO105",
+      "nome": "Seminário de Integração e Reflexão",
+      "horas": 15,
+      "tipo": "obrigatoria",
+      "periodo": 1,
+      "area": "BIO"
+    },
+    {
+      "codigo": "BIO111",
+      "nome": "Biologia da Célula Eucariota",
+      "horas": 30,
+      "tipo": "obrigatoria",
+      "periodo": 1,
+      "area": "BIO",
+      "prerequisitos": "BIO112*"
+    },
+    {
+      "codigo": "BIO112",
+      "nome": "Laboratório de Biologia Celular",
+      "horas": 30,
+      "tipo": "obrigatoria",
+      "periodo": 1,
+      "area": "BIO",
+      "prerequisitos": "BIO111* ou BIO113*"
+    },
+    {
+      "codigo": "CCB110",
+      "nome": "Noções de Taxonomia e Sistemática Biológica",
+      "horas": 30,
+      "tipo": "obrigatoria",
+      "periodo": 1,
+      "area": "CCB"
+    },
+    {
+      "codigo": "QUI100",
+      "nome": "Química Geral",
+      "horas": 45,
+      "tipo": "obrigatoria",
+      "periodo": 1,
+      "area": "QUI"
+    },
+    {
+      "codigo": "BAN201",
+      "nome": "Zoologia dos Invertebrados II",
+      "horas": 60,
+      "tipo": "obrigatoria",
+      "periodo": 2,
+      "area": "BAN",
+      "prerequisitos": "BAN200"
+    },
+    {
+      "codigo": "BQI101",
+      "nome": "Laboratório de Bioquímica I",
+      "horas": 30,
+      "tipo": "obrigatoria",
+      "periodo": 2,
+      "area": "BQI",
+      "prerequisitos": "BQI100* ou BQI103* ou BQI200*"
+    },
+    {
+      "codigo": "BQI103",
+      "nome": "Bioquímica I",
+      "horas": 75,
+      "tipo": "obrigatoria",
+      "periodo": 2,
+      "area": "BQI"
+    },
+    {
+      "codigo": "BVE202",
+      "nome": "Biologia e Ecologia de Algas e Briófitas",
+      "horas": 45,
+      "tipo": "obrigatoria",
+      "periodo": 2,
+      "area": "BVE"
+    },
+    {
+      "codigo": "EDU117",
+      "nome": "Psicologia do Desenvolvimento da Aprendizagem",
+      "horas": 60,
+      "tipo": "obrigatoria",
+      "periodo": 2,
+      "area": "EDU"
+    },
+    {
+      "codigo": "QUI107",
+      "nome": "Laboratório de Química Geral",
+      "horas": 30,
+      "tipo": "obrigatoria",
+      "periodo": 2,
+      "area": "QUI",
+      "prerequisitos": "QUI100* ou QUI121*"
+    },
+    {
+      "codigo": "BAN202",
+      "nome": "Zoologia dos Cordados I",
+      "horas": 60,
+      "tipo": "obrigatoria",
+      "periodo": 3,
+      "area": "BAN",
+      "prerequisitos": "BAN201"
+    },
+    {
+      "codigo": "BIO221",
+      "nome": "Histologia Básica",
+      "horas": 60,
+      "tipo": "obrigatoria",
+      "periodo": 3,
+      "area": "BIO",
+      "prerequisitos": "BIO111 e BIO112"
+    },
+    {
+      "codigo": "BVE213",
+      "nome": "Plantas Vasculares: Células e Tecidos",
+      "horas": 30,
+      "tipo": "obrigatoria",
+      "periodo": 3,
+      "area": "BVE",
+      "prerequisitos": "BIO111 e BIO112"
+    },
+    {
+      "codigo": "EDU144",
+      "nome": "Estrutura e Funcionamento do Ensino Fundamental e Médio",
+      "horas": 60,
+      "tipo": "obrigatoria",
+      "periodo": 3,
+      "area": "EDU"
+    },
+    {
+      "codigo": "MAT146",
+      "nome": "Cálculo I",
+      "horas": 60,
+      "tipo": "obrigatoria",
+      "periodo": 3,
+      "area": "MAT"
+    },
+    {
+      "codigo": "BAN203",
+      "nome": "Zoologia dos Cordados II",
+      "horas": 60,
+      "tipo": "obrigatoria",
+      "periodo": 4,
+      "area": "BAN",
+      "prerequisitos": "BAN202"
+    },
+    {
+      "codigo": "BIO222",
+      "nome": "Embriologia Básica",
+      "horas": 60,
+      "tipo": "obrigatoria",
+      "periodo": 4,
+      "area": "BIO",
+      "prerequisitos": "BIO221"
+    },
+    {
+      "codigo": "BVE214",
+      "nome": "Plantas Vasculares: Biologia e Anatomia",
+      "horas": 60,
+      "tipo": "obrigatoria",
+      "periodo": 4,
+      "area": "BVE",
+      "prerequisitos": "BVE213"
+    },
+    {
+      "codigo": "EDU155",
+      "nome": "Didática",
+      "horas": 60,
+      "tipo": "obrigatoria",
+      "periodo": 4,
+      "area": "EDU",
+      "prerequisitos": "EDU117"
+    },
+    {
+      "codigo": "EST105",
+      "nome": "Iniciação à Estatística",
+      "horas": 60,
+      "tipo": "obrigatoria",
+      "periodo": 4,
+      "area": "EST",
+      "prerequisitos": "MAT140 ou MAT141 ou MAT146"
+    },
+    {
+      "codigo": "BAN234",
+      "nome": "Fisiologia Animal",
+      "horas": 60,
+      "tipo": "obrigatoria",
+      "periodo": 5,
+      "area": "BAN",
+      "prerequisitos": "BAN203 e (BQI103 ou BQI100)"
+    },
+    {
+      "codigo": "BIO240",
+      "nome": "Genética",
+      "horas": 60,
+      "tipo": "obrigatoria",
+      "periodo": 5,
+      "area": "BIO",
+      "prerequisitos": "(BIO111 ou BIO113) e BIO112"
+    },
+    {
+      "codigo": "BVE230",
+      "nome": "Organografia e Sistemática das Espermatófitas",
+      "horas": 75,
+      "tipo": "obrigatoria",
+      "periodo": 5,
+      "area": "BVE"
+    },
+    {
+      "codigo": "FIS101",
+      "nome": "Fundamentos de Física para Ciências Biológicas",
+      "horas": 60,
+      "tipo": "obrigatoria",
+      "periodo": 5,
+      "area": "FIS",
+      "prerequisitos": "MAT146"
+    },
+    {
+      "codigo": "MBI103",
+      "nome": "Microbiologia Geral",
+      "horas": 30,
+      "tipo": "obrigatoria",
+      "periodo": 5,
+      "area": "MBI",
+      "prerequisitos": "(((BIO111 ou BIO113) e BIO112) ou BIO120) e (BQI100 ou BQI103 ou BQI211)"
+    },
+    {
+      "codigo": "MBI104",
+      "nome": "Práticas em Microbiologia",
+      "horas": 30,
+      "tipo": "obrigatoria",
+      "periodo": 5,
+      "area": "MBI",
+      "prerequisitos": "MBI103*"
+    },
+    {
+      "codigo": "BAN210",
+      "nome": "Anatomia Humana",
+      "horas": 60,
+      "tipo": "obrigatoria",
+      "periodo": 6,
+      "area": "BAN",
+      "prerequisitos": "(BIO111* e BIO112*) ou BIO120*"
+    },
+    {
+      "codigo": "BAN281",
+      "nome": "Fundamentos de Geologia e Paleontologia",
+      "horas": 60,
+      "tipo": "obrigatoria",
+      "periodo": 6,
+      "area": "BAN",
+      "prerequisitos": "BAN203 e BVE230* e BIO340*"
+    },
+    {
+      "codigo": "BIO340",
+      "nome": "Evolução Orgânica",
+      "horas": 60,
+      "tipo": "obrigatoria",
+      "periodo": 6,
+      "area": "BIO",
+      "prerequisitos": "BIO240"
+    },
+    {
+      "codigo": "BIO480",
+      "nome": "Metodologia do Ensino de Ciências e Biologia I",
+      "horas": 90,
+      "tipo": "obrigatoria",
+      "periodo": 6,
+      "area": "BIO",
+      "prerequisitos": "EDU155"
+    },
+    {
+      "codigo": "FIS198",
+      "nome": "Conceitos de Astronomia para Professores do Ensino Fundamental",
+      "horas": 30,
+      "tipo": "obrigatoria",
+      "periodo": 6,
+      "area": "FIS"
+    },
+    {
+      "codigo": "MBI301",
+      "nome": "Biologia de Fungos",
+      "horas": 30,
+      "tipo": "obrigatoria",
+      "periodo": 6,
+      "area": "MBI",
+      "prerequisitos": "MBI102 ou (MBI103 e MBI104)"
+    },
+    {
+      "codigo": "BIO251",
+      "nome": "Fundamentos de Imunologia",
+      "horas": 30,
+      "tipo": "obrigatoria",
+      "periodo": 7,
+      "area": "BIO",
+      "prerequisitos": "MBI103* ou BQI103*"
+    },
+    {
+      "codigo": "BIO481",
+      "nome": "Metodologia do Ensino de Ciências e Biologia II",
+      "horas": 90,
+      "tipo": "obrigatoria",
+      "periodo": 7,
+      "area": "BIO",
+      "prerequisitos": "BIO480"
+    },
+    {
+      "codigo": "BIO483",
+      "nome": "Estágio Supervisionado em Educação em Ciências",
+      "horas": 135,
+      "tipo": "obrigatoria",
+      "periodo": 7,
+      "area": "BIO",
+      "prerequisitos": "BIO480"
+    },
+    {
+      "codigo": "BVE270",
+      "nome": "Fisiologia Vegetal",
+      "horas": 90,
+      "tipo": "obrigatoria",
+      "periodo": 7,
+      "area": "BVE",
+      "prerequisitos": "(BVE210 ou BVE212 ou (BVE213 e BVE214)) e (BQI100 ou BQI103 ou BQI211)"
+    },
+    {
+      "codigo": "CCB335",
+      "nome": "Ecologia e Biogeografia",
+      "horas": 60,
+      "tipo": "obrigatoria",
+      "periodo": 7,
+      "area": "CCB"
+    },
+    {
+      "codigo": "BIO311",
+      "nome": "Biologia Molecular I",
+      "horas": 60,
+      "tipo": "obrigatoria",
+      "periodo": 8,
+      "area": "BIO",
+      "prerequisitos": "(BIO111 ou BIO113) e (BQI100 ou BQI103 ou BQI211)"
+    },
+    {
+      "codigo": "BIO484",
+      "nome": "Estágio Supervisionado em Educação em Biologia",
+      "horas": 135,
+      "tipo": "obrigatoria",
+      "periodo": 8,
+      "area": "BIO",
+      "prerequisitos": "BIO481 e BIO483"
+    },
+    {
+      "codigo": "EDU236",
+      "nome": "Sociologia da Educação",
+      "horas": 60,
+      "tipo": "obrigatoria",
+      "periodo": 8,
+      "area": "EDU"
+    },
+    {
+      "codigo": "LET290",
+      "nome": "Língua Brasileira de Sinais (Libras)",
+      "horas": 45,
+      "tipo": "obrigatoria",
+      "periodo": 8,
+      "area": "LET"
+    },
+    {
+      "codigo": "BIO336",
+      "nome": "Práticas em Ecologia",
+      "horas": 30,
+      "tipo": "obrigatoria",
+      "periodo": 9,
+      "area": "BIO",
+      "prerequisitos": "BIO340 e CCB335*"
+    },
+    {
+      "codigo": "NUT490",
+      "nome": "Bioética",
+      "horas": 30,
+      "tipo": "obrigatoria",
+      "periodo": 9,
+      "area": "NUT"
+    },
+    {
+      "codigo": "BIO485",
+      "nome": "Estágio Supervisionado em Educação para Diversidade Social",
+      "horas": 135,
+      "tipo": "obrigatoria",
+      "periodo": 10,
+      "area": "BIO",
+      "prerequisitos": "BIO484"
+    },
+    {
+      "codigo": "EDU227",
+      "nome": "Concepção Filosófica da Educação",
+      "horas": 60,
+      "tipo": "obrigatoria",
+      "periodo": 10,
+      "area": "EDU"
+    },
+    {
+      "codigo": "ADM100",
+      "nome": "Introdução à Administração",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "ADM"
+    },
+    {
+      "codigo": "ADM392",
+      "nome": "Empreendedorismo",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "ADM"
+    },
+    {
+      "codigo": "BAN205",
+      "nome": "Técnica de Coleta de Vertebrados",
+      "horas": 90,
+      "tipo": "eletiva",
+      "area": "BAN",
+      "prerequisitos": "BAN203*"
+    },
+    {
+      "codigo": "BAN207",
+      "nome": "Mastozoologia",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "BAN",
+      "prerequisitos": "BAN203 ou BAN100"
+    },
+    {
+      "codigo": "BAN208",
+      "nome": "Ornitologia",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "BAN",
+      "prerequisitos": "BAN100 ou BAN203"
+    },
+    {
+      "codigo": "BAN209",
+      "nome": "Caça e Conservação",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "BAN"
+    },
+    {
+      "codigo": "BAN217",
+      "nome": "Anatomia Comparada dos Cordados",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "BAN",
+      "prerequisitos": "BAN203"
+    },
+    {
+      "codigo": "BAN232",
+      "nome": "Fisiologia Humana",
+      "horas": 75,
+      "tipo": "eletiva",
+      "area": "BAN",
+      "prerequisitos": "(BAN210 ou EFG102*) e (BQI100 ou BQI103 ou BQI211) e (BIO220* ou BIO221*)"
+    },
+    {
+      "codigo": "BAN237",
+      "nome": "Fisiologia Animal Comparativa",
+      "horas": 90,
+      "tipo": "eletiva",
+      "area": "BAN",
+      "prerequisitos": "BAN234"
+    },
+    {
+      "codigo": "BAN240",
+      "nome": "Patologia Geral",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "BAN",
+      "prerequisitos": "BAN232"
+    },
+    {
+      "codigo": "BAN300",
+      "nome": "Comportamento Animal",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "BAN"
+    },
+    {
+      "codigo": "BAN315",
+      "nome": "Ictiologia",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "BAN",
+      "prerequisitos": "BAN202"
+    },
+    {
+      "codigo": "BAN350",
+      "nome": "Ictiologia, Limnologia e Piscicultura",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "BAN"
+    },
+    {
+      "codigo": "BAN450",
+      "nome": "Ecofisiologia de Anfíbios",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "BAN"
+    },
+    {
+      "codigo": "BAN460",
+      "nome": "Ranicultura",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "BAN"
+    },
+    {
+      "codigo": "BAN461",
+      "nome": "Tópicos Especiais I",
+      "horas": 0,
+      "tipo": "eletiva",
+      "area": "BAN"
+    },
+    {
+      "codigo": "BAN462",
+      "nome": "Tópicos Especiais II",
+      "horas": 0,
+      "tipo": "eletiva",
+      "area": "BAN"
+    },
+    {
+      "codigo": "BAN463",
+      "nome": "Tópicos Especiais III",
+      "horas": 0,
+      "tipo": "eletiva",
+      "area": "BAN"
+    },
+    {
+      "codigo": "BAN470",
+      "nome": "Projetos de Práticas Didáticas em Biologia Animal",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "BAN",
+      "prerequisitos": "BIO480 e BAN203"
+    },
+    {
+      "codigo": "BAN471",
+      "nome": "Projetos de Extensão em Biologia Animal",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "BAN",
+      "prerequisitos": "BAN203 e BAN234"
+    },
+    {
+      "codigo": "BIO134",
+      "nome": "Fundamentos em Ecologia",
+      "horas": 45,
+      "tipo": "eletiva",
+      "area": "BIO"
+    },
+    {
+      "codigo": "BIO200",
+      "nome": "Biofísica",
+      "horas": 75,
+      "tipo": "eletiva",
+      "area": "BIO",
+      "prerequisitos": "BIO111* e BIO112*"
+    },
+    {
+      "codigo": "BIO241",
+      "nome": "Laboratório de Genética Básica",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "BIO",
+      "prerequisitos": "BIO240*"
+    },
+    {
+      "codigo": "BIO243",
+      "nome": "Genética de Populações",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "BIO",
+      "prerequisitos": "BIO240"
+    },
+    {
+      "codigo": "BIO244",
+      "nome": "Genética Humana",
+      "horas": 45,
+      "tipo": "eletiva",
+      "area": "BIO"
+    },
+    {
+      "codigo": "BIO250",
+      "nome": "Imunologia",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "BIO",
+      "prerequisitos": "MBI103 ou BQI103 ou (MED101 e MED131)"
+    },
+    {
+      "codigo": "BIO270",
+      "nome": "Virologia Geral e Molecular",
+      "horas": 90,
+      "tipo": "eletiva",
+      "area": "BIO"
+    },
+    {
+      "codigo": "BIO300",
+      "nome": "Impactos Biológicos da Poluição Ambiental",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "BIO"
+    },
+    {
+      "codigo": "BIO312",
+      "nome": "Biologia Molecular II",
+      "horas": 90,
+      "tipo": "eletiva",
+      "area": "BIO",
+      "prerequisitos": "BIO311"
+    },
+    {
+      "codigo": "BIO331",
+      "nome": "Biodiversidade",
+      "horas": 75,
+      "tipo": "eletiva",
+      "area": "BIO",
+      "prerequisitos": "BIO335 ou CCB335"
+    },
+    {
+      "codigo": "BIO333",
+      "nome": "Ecologia de Campo",
+      "horas": 90,
+      "tipo": "eletiva",
+      "area": "BIO",
+      "prerequisitos": "(BIO335 ou CCB335) e BIO336"
+    },
+    {
+      "codigo": "BIO334",
+      "nome": "Ecologia de Populações",
+      "horas": 75,
+      "tipo": "eletiva",
+      "area": "BIO",
+      "prerequisitos": "(BIO335 ou CCB335) e BIO336"
+    },
+    {
+      "codigo": "BIO342",
+      "nome": "Genética Quantitativa",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "BIO",
+      "prerequisitos": "BIO240 e EST105"
+    },
+    {
+      "codigo": "BIO343",
+      "nome": "Genética do Comportamento",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "BIO",
+      "prerequisitos": "BIO240 ou BIO244"
+    },
+    {
+      "codigo": "BIO344",
+      "nome": "Genotoxicidade",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "BIO",
+      "prerequisitos": "BIO240"
+    },
+    {
+      "codigo": "BIO411",
+      "nome": "Biologia Celular II",
+      "horas": 30,
+      "tipo": "eletiva",
+      "area": "BIO",
+      "prerequisitos": "BIO111 e BIO112"
+    },
+    {
+      "codigo": "BIO420",
+      "nome": "Histologia Especial",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "BIO",
+      "prerequisitos": "BIO220 ou BIO221"
+    },
+    {
+      "codigo": "BIO421",
+      "nome": "Biologia do Desenvolvimento",
+      "horas": 45,
+      "tipo": "eletiva",
+      "area": "BIO",
+      "prerequisitos": "BIO311"
+    },
+    {
+      "codigo": "BIO440",
+      "nome": "Genética da Conservação da Biodiversidade Vegetal",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "BIO",
+      "prerequisitos": "BIO240"
+    },
+    {
+      "codigo": "BIO442",
+      "nome": "Citogenética",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "BIO",
+      "prerequisitos": "BIO240"
+    },
+    {
+      "codigo": "BIO461",
+      "nome": "Tópicos em Biologia I",
+      "horas": 15,
+      "tipo": "eletiva",
+      "area": "BIO"
+    },
+    {
+      "codigo": "BIO462",
+      "nome": "Tópicos em Biologia II",
+      "horas": 30,
+      "tipo": "eletiva",
+      "area": "BIO"
+    },
+    {
+      "codigo": "BIO463",
+      "nome": "Tópicos em Biologia III",
+      "horas": 45,
+      "tipo": "eletiva",
+      "area": "BIO"
+    },
+    {
+      "codigo": "BIO470",
+      "nome": "Projetos de Práticas Didáticas em Biologia Celular, Embriologia e Histologia",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "BIO",
+      "prerequisitos": "BIO221 e BIO222 e BIO480"
+    },
+    {
+      "codigo": "BIO471",
+      "nome": "Projetos de Práticas Didáticas em Ecologia e Evolução",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "BIO",
+      "prerequisitos": "BIO340*"
+    },
+    {
+      "codigo": "BIO472",
+      "nome": "Projetos de Práticas Didáticas em Genética e Biologia Molecular",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "BIO",
+      "prerequisitos": "BIO480 e BIO240"
+    },
+    {
+      "codigo": "BIO473",
+      "nome": "Projetos de Extensão em Biologia Geral",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "BIO"
+    },
+    {
+      "codigo": "BIO498",
+      "nome": "Estágio Curricular",
+      "horas": 360,
+      "tipo": "eletiva",
+      "area": "BIO",
+      "prerequisitos": "1500h"
+    },
+    {
+      "codigo": "BQI211",
+      "nome": "Bioquímica Metabólica e Bioenergética",
+      "horas": 90,
+      "tipo": "eletiva",
+      "area": "BQI",
+      "prerequisitos": "BQI200 ou BQI100 ou BQI103"
+    },
+    {
+      "codigo": "BQI220",
+      "nome": "Enzimologia",
+      "horas": 45,
+      "tipo": "eletiva",
+      "area": "BQI",
+      "prerequisitos": "BQI100 ou BQI103 ou BQI200"
+    },
+    {
+      "codigo": "BQI230",
+      "nome": "Bioquímica Celular",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "BQI",
+      "prerequisitos": "BQI100 ou BQI103 ou BQI211"
+    },
+    {
+      "codigo": "BQI241",
+      "nome": "Bioquímica Fisiológica",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "BQI",
+      "prerequisitos": "BQI100 ou BQI103 ou BQI211"
+    },
+    {
+      "codigo": "BQI406",
+      "nome": "Bioquímica e Toxicologia Forenses",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "BQI",
+      "prerequisitos": "(BQI211 ou BQI100 ou BQI103) e (BQI230 ou BIO311) e (QUI100 ou (QUI121 e QUI107))"
+    },
+    {
+      "codigo": "BQI460",
+      "nome": "Bioinformática",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "BQI",
+      "prerequisitos": "BIO311* ou BQI430*"
+    },
+    {
+      "codigo": "BVE240",
+      "nome": "Ecologia Vegetal",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "BVE",
+      "prerequisitos": "BIO111 e BIO112"
+    },
+    {
+      "codigo": "BVE271",
+      "nome": "Ecofisiologia da Produção Vegetal",
+      "horas": 45,
+      "tipo": "eletiva",
+      "area": "BVE",
+      "prerequisitos": "BVE270"
+    },
+    {
+      "codigo": "BVE300",
+      "nome": "Biologia de Criptógamas",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "BVE",
+      "prerequisitos": "BVE202"
+    },
+    {
+      "codigo": "BVE310",
+      "nome": "Diversidade Estrutural em Plantas",
+      "horas": 75,
+      "tipo": "eletiva",
+      "area": "BVE",
+      "prerequisitos": "BVE212 ou BVE214"
+    },
+    {
+      "codigo": "BVE319",
+      "nome": "Cultura de Tecidos Vegetais",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "BVE",
+      "prerequisitos": "(BVE210 ou BVE212 ou BVE214) e BVE270"
+    },
+    {
+      "codigo": "BVE330",
+      "nome": "Taxonomia Experimental de Plantas",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "BVE",
+      "prerequisitos": "BVE230"
+    },
+    {
+      "codigo": "BVE331",
+      "nome": "Sistemática Evolutiva das Angiospermas",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "BVE",
+      "prerequisitos": "BIO340 e BVE230"
+    },
+    {
+      "codigo": "BVE370",
+      "nome": "Fisiologia do Estresse em Plantas",
+      "horas": 45,
+      "tipo": "eletiva",
+      "area": "BVE",
+      "prerequisitos": "BVE270"
+    },
+    {
+      "codigo": "BVE371",
+      "nome": "Controle de Processos Fisiológicos em Plantas",
+      "horas": 45,
+      "tipo": "eletiva",
+      "area": "BVE",
+      "prerequisitos": "BVE270 e BIO311"
+    },
+    {
+      "codigo": "BVE400",
+      "nome": "Seminário em Botânica",
+      "horas": 15,
+      "tipo": "eletiva",
+      "area": "BVE"
+    },
+    {
+      "codigo": "BVE430",
+      "nome": "Projetos de Extensão em Educação Ambiental e Sistemática Vegetal",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "BVE",
+      "prerequisitos": "BVE202 ou BVE230"
+    },
+    {
+      "codigo": "BVE444",
+      "nome": "O Mundo Microscópico das Plantas e os Serviços Ecossistêmicos",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "BVE"
+    },
+    {
+      "codigo": "BVE445",
+      "nome": "Vegetações Brasileiras",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "BVE"
+    },
+    {
+      "codigo": "BVE470",
+      "nome": "Projetos de Práticas Didáticas em Biologia Vegetal",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "BVE",
+      "prerequisitos": "BIO480 e BVE230 e BVE214 e BVE270"
+    },
+    {
+      "codigo": "CCB170",
+      "nome": "Introdução à Extensão Universitária",
+      "horas": 30,
+      "tipo": "eletiva",
+      "area": "CCB"
+    },
+    {
+      "codigo": "CCB470",
+      "nome": "Atividades de Extensão para Ciências Biológicas",
+      "horas": 180,
+      "tipo": "eletiva",
+      "area": "CCB"
+    },
+    {
+      "codigo": "CCB480",
+      "nome": "Atividades Complementares para Ciências Biológicas I",
+      "horas": 90,
+      "tipo": "eletiva",
+      "area": "CCB"
+    },
+    {
+      "codigo": "CCB481",
+      "nome": "Atividades Complementares para Ciências Biológicas II",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "CCB"
+    },
+    {
+      "codigo": "CCB482",
+      "nome": "Atividades Complementares para Ciências Biológicas III",
+      "horas": 30,
+      "tipo": "eletiva",
+      "area": "CCB"
+    },
+    {
+      "codigo": "CIS214",
+      "nome": "Sociologia",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "CIS"
+    },
+    {
+      "codigo": "CIS234",
+      "nome": "Antropologia",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "CIS"
+    },
+    {
+      "codigo": "COM261",
+      "nome": "Fotografia",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "COM"
+    },
+    {
+      "codigo": "DIR130",
+      "nome": "Instituições de Direito",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "DIR"
+    },
+    {
+      "codigo": "DIR140",
+      "nome": "Legislação Ambiental I",
+      "horas": 30,
+      "tipo": "eletiva",
+      "area": "DIR",
+      "prerequisitos": "DIR130 ou DIR138"
+    },
+    {
+      "codigo": "EAB340",
+      "nome": "Gerenciamento de Resíduos Sólidos",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "EAB",
+      "prerequisitos": "CIV336 ou CIV332 ou EAB343* ou ENF388 ou ENQ270"
+    },
+    {
+      "codigo": "EAB342",
+      "nome": "Introdução ao Tratamento de Águas Residuárias",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "EAB",
+      "prerequisitos": "(EAB341 e MAT147 e BQI100) ou (EAB345 e EAB349) ou MBI460"
+    },
+    {
+      "codigo": "EDU127",
+      "nome": "Filosofia da Ciência",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "EDU"
+    },
+    {
+      "codigo": "EDU133",
+      "nome": "Educação e Realidade Brasileira",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "EDU"
+    },
+    {
+      "codigo": "EDU154",
+      "nome": "Educação CTS",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "EDU"
+    },
+    {
+      "codigo": "EDU156",
+      "nome": "Neuroeducação: Contribuições das Neurociências para a Prática Pedagógica",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "EDU"
+    },
+    {
+      "codigo": "EDU191",
+      "nome": "Infância e Adolescência no Brasil",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "EDU"
+    },
+    {
+      "codigo": "EDU195",
+      "nome": "Eticidade para Educadores",
+      "horas": 75,
+      "tipo": "eletiva",
+      "area": "EDU"
+    },
+    {
+      "codigo": "EDU223",
+      "nome": "História da Educação Brasileira",
+      "horas": 90,
+      "tipo": "eletiva",
+      "area": "EDU"
+    },
+    {
+      "codigo": "EDU240",
+      "nome": "Economia e Educação",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "EDU"
+    },
+    {
+      "codigo": "EDU292",
+      "nome": "Estudos do Cotidiano Escolar",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "EDU"
+    },
+    {
+      "codigo": "EDU332",
+      "nome": "Corpo, Gênero, Sexualidade e Educação",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "EDU"
+    },
+    {
+      "codigo": "EDU350",
+      "nome": "Tecnologias na Educação",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "EDU"
+    },
+    {
+      "codigo": "EDU387",
+      "nome": "Pesquisa Social em Educação",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "EDU"
+    },
+    {
+      "codigo": "EDU389",
+      "nome": "Metodologias Investigativas na Formação de Professores",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "EDU"
+    },
+    {
+      "codigo": "EDU432",
+      "nome": "Geopolítica Internacional e Educação Brasileira",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "EDU"
+    },
+    {
+      "codigo": "EDU433",
+      "nome": "Relações Raciais no Brasil Contemporâneo e Educação",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "EDU"
+    },
+    {
+      "codigo": "EDU434",
+      "nome": "Educação Integral e(m) Tempo Integral no Brasil",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "EDU"
+    },
+    {
+      "codigo": "EDU435",
+      "nome": "Inclusão e Aprendizagem",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "EDU"
+    },
+    {
+      "codigo": "EDU448",
+      "nome": "Educação de Nível Médio no Brasil: História e Políticas",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "EDU"
+    },
+    {
+      "codigo": "EDU495",
+      "nome": "EJA e Diversidade",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "EDU"
+    },
+    {
+      "codigo": "EFG116",
+      "nome": "Parasitologia Humana",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "EFG"
+    },
+    {
+      "codigo": "ENF300",
+      "nome": "Dendrologia",
+      "horas": 75,
+      "tipo": "eletiva",
+      "area": "ENF",
+      "prerequisitos": "BVE230"
+    },
+    {
+      "codigo": "ENF305",
+      "nome": "Ecologia e Restauração Florestal",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "ENF",
+      "prerequisitos": "(((BIO335 ou CCB335) e BIO336) ou BIO131) e BVE270*"
+    },
+    {
+      "codigo": "ENF386",
+      "nome": "Educação e Interpretação Ambiental",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "ENF"
+    },
+    {
+      "codigo": "ENF388",
+      "nome": "Gestão Ambiental",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "ENF"
+    },
+    {
+      "codigo": "ENF389",
+      "nome": "Manejo de Fauna Silvestre",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "ENF",
+      "prerequisitos": "ENF305 ou BIO131 ou BIO134"
+    },
+    {
+      "codigo": "ENF391",
+      "nome": "Recuperação de Áreas Degradadas",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "ENF",
+      "prerequisitos": "SOL215 ou (BIO131 e SOL380) ou BIO336 ou SOL491 ou SOL375"
+    },
+    {
+      "codigo": "ENF482",
+      "nome": "Unidades de Conservação",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "ENF"
+    },
+    {
+      "codigo": "ENT160",
+      "nome": "Entomologia Geral",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "ENT",
+      "prerequisitos": "BAN100 ou BAN200"
+    },
+    {
+      "codigo": "ENT366",
+      "nome": "Biologia e Controle de Formigas Cortadeiras",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "ENT",
+      "prerequisitos": "ENT160 ou BAN201 ou ENT367"
+    },
+    {
+      "codigo": "ENT369",
+      "nome": "Fundamentos de Ecotoxicologia",
+      "horas": 45,
+      "tipo": "eletiva",
+      "area": "ENT",
+      "prerequisitos": "(BIO111 ou BIO113) e BIO112 e QUI138 e (EST103 ou EST105 ou EST106)"
+    },
+    {
+      "codigo": "ENT375",
+      "nome": "Apicultura",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "ENT"
+    },
+    {
+      "codigo": "ERU324",
+      "nome": "Metodologia de Pesquisa",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "ERU"
+    },
+    {
+      "codigo": "EST220",
+      "nome": "Estatística Experimental",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "EST",
+      "prerequisitos": "EST103 ou EST105 ou EST106"
+    },
+    {
+      "codigo": "FIP310",
+      "nome": "Micologia",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "FIP"
+    },
+    {
+      "codigo": "FIS191",
+      "nome": "Introdução à Mecânica",
+      "horas": 45,
+      "tipo": "eletiva",
+      "area": "FIS",
+      "prerequisitos": "MAT140* ou MAT146*"
+    },
+    {
+      "codigo": "FIS192",
+      "nome": "Introdução às Ondas e à Ótica",
+      "horas": 45,
+      "tipo": "eletiva",
+      "area": "FIS",
+      "prerequisitos": "FIS201 ou FIS191"
+    },
+    {
+      "codigo": "FIS193",
+      "nome": "Introdução aos Fluidos e à Termodinâmica",
+      "horas": 45,
+      "tipo": "eletiva",
+      "area": "FIS",
+      "prerequisitos": "FIS191*"
+    },
+    {
+      "codigo": "FIS194",
+      "nome": "Introdução ao Eletromagnetismo",
+      "horas": 45,
+      "tipo": "eletiva",
+      "area": "FIS",
+      "prerequisitos": "FIS191* ou FIS201"
+    },
+    {
+      "codigo": "FIS494",
+      "nome": "Fundamentos do Mergulho Autônomo (SCUBA)",
+      "horas": 90,
+      "tipo": "eletiva",
+      "area": "FIS",
+      "prerequisitos": "GEO490"
+    },
+    {
+      "codigo": "FIT370",
+      "nome": "Melhoramento de Plantas",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "FIT",
+      "prerequisitos": "BIO240 e EST220"
+    },
+    {
+      "codigo": "FIT464",
+      "nome": "Plantas Medicinais e Aromáticas",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "FIT",
+      "prerequisitos": "BVE270 ou BQI247"
+    },
+    {
+      "codigo": "FIT469",
+      "nome": "Fundamentos das Ultradiluições",
+      "horas": 45,
+      "tipo": "eletiva",
+      "area": "FIT"
+    },
+    {
+      "codigo": "GEO250",
+      "nome": "Biogeografia e Transformação da Paisagem",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "GEO"
+    },
+    {
+      "codigo": "GEO377",
+      "nome": "Cartografia Escolar",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "GEO"
+    },
+    {
+      "codigo": "GEO490",
+      "nome": "Fundamentos do Mergulho Livre",
+      "horas": 90,
+      "tipo": "eletiva",
+      "area": "GEO"
+    },
+    {
+      "codigo": "INF100",
+      "nome": "Introdução à Programação I",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "INF"
+    },
+    {
+      "codigo": "INF103",
+      "nome": "Introdução à Informática",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "INF"
+    },
+    {
+      "codigo": "INF121",
+      "nome": "Inteligência Artificial Aplicada I",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "INF",
+      "prerequisitos": "(INF100 ou INF116 ou ENG390) e (EST100 ou EST105 ou EST106)"
+    },
+    {
+      "codigo": "LET215",
+      "nome": "Inglês I",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "LET"
+    },
+    {
+      "codigo": "MAT101",
+      "nome": "Matemática Básica",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "MAT"
+    },
+    {
+      "codigo": "MBI130",
+      "nome": "Microbiologia dos Alimentos",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "MBI",
+      "prerequisitos": "MBI102 ou (MBI103 e MBI104)"
+    },
+    {
+      "codigo": "MBI150",
+      "nome": "Microbiologia do Solo",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "MBI",
+      "prerequisitos": "MBI102 ou (MBI103 e MBI104)"
+    },
+    {
+      "codigo": "MBI300",
+      "nome": "Bacteriologia Geral",
+      "horas": 45,
+      "tipo": "eletiva",
+      "area": "MBI",
+      "prerequisitos": "MBI102 ou (MBI103 e MBI104)"
+    },
+    {
+      "codigo": "MBI302",
+      "nome": "Práticas em Biologia de Fungos",
+      "horas": 30,
+      "tipo": "eletiva",
+      "area": "MBI",
+      "prerequisitos": "MBI301*"
+    },
+    {
+      "codigo": "MBI310",
+      "nome": "Fisiologia de Microrganismos",
+      "horas": 45,
+      "tipo": "eletiva",
+      "area": "MBI",
+      "prerequisitos": "MBI102 ou MBI103"
+    },
+    {
+      "codigo": "MBI390",
+      "nome": "Laboratório de Fisiologia e Genética de Microrganismos",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "MBI",
+      "prerequisitos": "MBI310 ou (MBI320 e MBI104)"
+    },
+    {
+      "codigo": "MBI410",
+      "nome": "Fisiologia de Cianobactérias",
+      "horas": 45,
+      "tipo": "eletiva",
+      "area": "MBI",
+      "prerequisitos": "MBI102 ou (MBI103 e MBI104)"
+    },
+    {
+      "codigo": "MBI440",
+      "nome": "Microbiologia Industrial e Biotecnologia",
+      "horas": 45,
+      "tipo": "eletiva",
+      "area": "MBI",
+      "prerequisitos": "MBI102 ou MBI103"
+    },
+    {
+      "codigo": "MBI460",
+      "nome": "Microbiologia Ambiental",
+      "horas": 45,
+      "tipo": "eletiva",
+      "area": "MBI",
+      "prerequisitos": "MBI102 ou MBI103"
+    },
+    {
+      "codigo": "MBI461",
+      "nome": "Biotecnologia Ambiental",
+      "horas": 30,
+      "tipo": "eletiva",
+      "area": "MBI",
+      "prerequisitos": "MBI102 ou MBI103"
+    },
+    {
+      "codigo": "MBI462",
+      "nome": "Microbiologia de Águas e Efluentes",
+      "horas": 45,
+      "tipo": "eletiva",
+      "area": "MBI",
+      "prerequisitos": "MBI102 ou (MBI103 e MBI104)"
+    },
+    {
+      "codigo": "MBI470",
+      "nome": "Projetos de Práticas Didáticas em Microbiologia",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "MBI",
+      "prerequisitos": "BIO480 e (MBI103 e MBI104)"
+    },
+    {
+      "codigo": "MBI471",
+      "nome": "Projetos de Extensão em Microbiologia",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "MBI",
+      "prerequisitos": "MBI102 ou (MBI103 e MBI104)"
+    },
+    {
+      "codigo": "MBI480",
+      "nome": "Microbiologia Médica",
+      "horas": 45,
+      "tipo": "eletiva",
+      "area": "MBI",
+      "prerequisitos": "MBI102 ou (MBI103 e MBI104)"
+    },
+    {
+      "codigo": "MBI481",
+      "nome": "Diagnóstico Laboratorial na Microbiologia Clínica",
+      "horas": 45,
+      "tipo": "eletiva",
+      "area": "MBI",
+      "prerequisitos": "MBI102 ou (MBI103 e MBI104) ou MED211"
+    },
+    {
+      "codigo": "PRE431",
+      "nome": "Encontro de Saberes e Práticas Educativas",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "PRE"
+    },
+    {
+      "codigo": "QUI112",
+      "nome": "Química Analítica Aplicada",
+      "horas": 45,
+      "tipo": "eletiva",
+      "area": "QUI",
+      "prerequisitos": "QUI100 ou (QUI121 e QUI107)"
+    },
+    {
+      "codigo": "QUI119",
+      "nome": "Laboratório de Química Analítica Aplicada",
+      "horas": 30,
+      "tipo": "eletiva",
+      "area": "QUI",
+      "prerequisitos": "QUI112*"
+    },
+    {
+      "codigo": "QUI138",
+      "nome": "Fundamentos de Química Orgânica",
+      "horas": 45,
+      "tipo": "eletiva",
+      "area": "QUI"
+    },
+    {
+      "codigo": "QUI139",
+      "nome": "Laboratório de Química Orgânica",
+      "horas": 30,
+      "tipo": "eletiva",
+      "area": "QUI",
+      "prerequisitos": "QUI138*"
+    },
+    {
+      "codigo": "SOL215",
+      "nome": "Geologia e Pedologia",
+      "horas": 75,
+      "tipo": "eletiva",
+      "area": "SOL",
+      "prerequisitos": "QUI100 ou (QUI121 e (QUI107 ou QUI104))"
+    },
+    {
+      "codigo": "SOL220",
+      "nome": "Gênese do Solo",
+      "horas": 60,
+      "tipo": "eletiva",
+      "area": "SOL"
+    },
+    {
+      "codigo": "TAL414",
+      "nome": "Microbiologia do Leite e Derivados",
+      "horas": 90,
+      "tipo": "eletiva",
+      "area": "TAL",
+      "prerequisitos": "MBI103* e MBI104*"
+    }
+  ]
+}

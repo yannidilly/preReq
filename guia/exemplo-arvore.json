@@ -1,0 +1,43 @@
+{
+  "schema": "preReq/arvore@1",
+  "meta": {
+    "id": "exemplo-curso",
+    "titulo": "Curso de Exemplo (dados fictícios)",
+    "curso": "Tecnologia de Exemplo",
+    "instituicao": "Instituto Exemplo",
+    "versao": "Matriz 2025",
+    "fonte": "Arquivo de exemplo com dados inventados, só para mostrar o formato."
+  },
+  "config": {
+    "rotuloEletivas": "Optativas",
+    "horasEletivasMeta": 120
+  },
+  "areas": [
+    { "id": "BAS", "nome": "Básica", "cor": "#2fb8c6" },
+    { "id": "TEC", "nome": "Tecnológica", "cor": "#e8a33d" },
+    { "id": "HUM", "nome": "Humanística", "cor": "#b07cf0" },
+    { "id": "OPT", "nome": "Optativas livres", "cor": "#ef6fa8" }
+  ],
+  "periodos": [
+    { "numero": 1, "horasRecomendadas": 150 },
+    { "numero": 2, "horasRecomendadas": 150 },
+    { "numero": 3, "horasRecomendadas": 120 }
+  ],
+  "disciplinas": [
+    { "codigo": "EXE101", "nome": "Introdução à Programação", "horas": 60, "tipo": "obrigatoria", "periodo": 1, "area": "BAS" },
+    { "codigo": "EXE102", "nome": "Matemática Básica", "horas": 60, "tipo": "obrigatoria", "periodo": 1, "area": "BAS" },
+    { "codigo": "EXE103", "nome": "Laboratório de Programação", "horas": 30, "tipo": "obrigatoria", "periodo": 1, "area": "BAS", "prerequisitos": "EXE101*", "observacao": "Correquisito: pode ser cursada junto com Introdução à Programação." },
+
+    { "codigo": "EXE201", "nome": "Estruturas de Dados", "horas": 60, "tipo": "obrigatoria", "periodo": 2, "area": "TEC", "prerequisitos": "EXE101" },
+    { "codigo": "EXE202", "nome": "Cálculo", "horas": 60, "tipo": "obrigatoria", "periodo": 2, "area": "BAS", "prerequisitos": "EXE102" },
+    { "codigo": "EXE203", "nome": "Ética e Sociedade", "horas": 30, "tipo": "obrigatoria", "periodo": 2, "area": "HUM" },
+
+    { "codigo": "EXE301", "nome": "Banco de Dados", "horas": 60, "tipo": "obrigatoria", "periodo": 3, "area": "TEC", "prerequisitos": "EXE201 e (EXE102 ou EXE202)", "observacao": "Exemplo de 'e' com 'ou' entre parênteses." },
+    { "codigo": "EXE302", "nome": "Projeto Integrador I", "horas": 60, "tipo": "obrigatoria", "periodo": 3, "area": "TEC", "prerequisitos": "EXE201 e 150h", "observacao": "Exige também 150 horas cursadas no total (sintaxe 150h)." },
+
+    { "codigo": "OPT001", "nome": "Computação Gráfica", "horas": 60, "tipo": "eletiva", "area": "OPT", "prerequisitos": "EXE202" },
+    { "codigo": "OPT002", "nome": "Jogos Digitais", "horas": 60, "tipo": "eletiva", "area": "OPT", "prerequisitos": "EXE201 e OPT001" },
+    { "codigo": "OPT003", "nome": "Tópicos Especiais I", "horas": 30, "tipo": "eletiva", "area": "OPT", "prerequisitoVariavel": true, "observacao": "O pré-requisito muda a cada oferta." },
+    { "codigo": "OPT004", "nome": "Empreendedorismo", "horas": 30, "tipo": "eletiva", "area": "HUM", "observacao": "Também cita o código ADM900 (equivalência antiga), que não está neste catálogo." }
+  ]
+}

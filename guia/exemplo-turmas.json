@@ -1,0 +1,18 @@
+{
+  "schema": "preReq/turmas@1",
+  "turmas": [
+    {
+      "codigo": "EXE305", "disciplina": "Tópicos em Computação (oferta extra)", "turma": "A", "docente": "Docente Cinco", "vagas": 3,
+      "horarios": [
+        { "dia": "Terça", "inicio": "18:00", "fim": "20:00", "local": "Sala 305" },
+        { "dia": "Quinta", "inicio": "18:00", "fim": "20:00", "local": "Sala 305" }
+      ]
+    },
+    {
+      "codigo": "EXE101", "disciplina": "Introdução à Programação", "turma": "C", "docente": "Docente Seis", "vagas": null,
+      "horarios": [
+        { "dia": "Sexta", "inicio": "14:00", "fim": "18:00", "local": "Laboratório 2" }
+      ]
+    }
+  ]
+}

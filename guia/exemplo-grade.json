@@ -1,0 +1,90 @@
+{
+  "schema": "preReq/grade@1",
+  "meta": {
+    "id": "exemplo-turmas",
+    "titulo": "Turmas de Exemplo (dados fictícios)",
+    "curso": "Tecnologia de Exemplo",
+    "instituicao": "Instituto Exemplo",
+    "periodoLetivo": "2025/1"
+  },
+  "turmas": [
+    {
+      "codigo": "EXE101",
+      "disciplina": "Introdução à Programação",
+      "turma": "A",
+      "docente": "Docente Um",
+      "vagas": 5,
+      "horarios": [
+        {
+          "dia": "Segunda",
+          "inicio": "08:00",
+          "fim": "10:00",
+          "local": "Sala 101"
+        },
+        {
+          "dia": "Quarta",
+          "inicio": "08:00",
+          "fim": "10:00",
+          "local": "Sala 101"
+        }
+      ]
+    },
+    {
+      "codigo": "EXE101",
+      "disciplina": "Introdução à Programação",
+      "turma": "B",
+      "docente": "Docente Dois",
+      "vagas": 0,
+      "horarios": [
+        {
+          "dia": "Terça",
+          "inicio": "14:00",
+          "fim": "16:00",
+          "local": "Sala 102"
+        },
+        {
+          "dia": "Quinta",
+          "inicio": "14:00",
+          "fim": "16:00",
+          "local": "Sala 102"
+        }
+      ]
+    },
+    {
+      "codigo": "EXE102",
+      "disciplina": "Matemática Básica",
+      "turma": "A",
+      "docente": "Docente Três",
+      "vagas": 2,
+      "horarios": [
+        {
+          "dia": "Segunda",
+          "inicio": "09:00",
+          "fim": "11:00",
+          "local": "Sala 201"
+        },
+        {
+          "dia": "Sexta",
+          "inicio": "09:00",
+          "fim": "11:00",
+          "local": "Sala 201"
+        }
+      ]
+    },
+    {
+      "codigo": "EXE203",
+      "disciplina": "Ética e Sociedade",
+      "turma": "A",
+      "docente": "Docente Quatro",
+      "vagas": null,
+      "horarios": [
+        {
+          "dia": "Sábado",
+          "inicio": "08:00",
+          "fim": "12:00",
+          "local": "EAD"
+        }
+      ]
+    }
+  ]
+}

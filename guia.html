@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guia de importação — preReq</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Source+Sans+3:wght@400..700&display=swap" rel="stylesheet">
+<script src="assets/js/tema.js"></script>
+<link rel="stylesheet" href="assets/css/base.css">
+<link rel="stylesheet" href="assets/css/paginas.css">
+</head>
+<body>
+<header id="topo"></header>
+
+<main class="container">
+  <p class="intro">Para usar outro curso ou outro período, peça a uma IA (Claude, ChatGPT, Gemini etc.) que converta o seu PDF ou planilha em um arquivo JSON no formato do site. Cada formato tem um prompt pronto e um arquivo de exemplo.</p>
+
+  <ol class="passos">
+    <li><strong>Escolha o tipo</strong> abaixo: árvore de disciplinas, grade horária, ou turmas avulsas (para somar disciplinas a uma grade que já existe).</li>
+    <li><strong>Copie o prompt</strong> e cole numa conversa nova com a IA.</li>
+    <li><strong>Anexe</strong> o arquivo de exemplo (botão "Baixar exemplo") e o seu PDF ou planilha. Se a IA não aceitar anexos, use "Copiar prompt com exemplo embutido" e cole o conteúdo da sua fonte no final.</li>
+    <li><strong>Salve a resposta</strong> como um arquivo <code>.json</code> e importe no quadro mais abaixo (árvore e grade) ou, no caso de turmas avulsas, dentro da grade, em "Adicionar disciplina". Se aparecerem erros, use "Copiar erros para a IA" e cole na mesma conversa: ela devolve o JSON corrigido.</li>
+  </ol>
+
+  <div class="abas" role="tablist">
+    <button class="btn" role="tab" id="aba-arvore" data-tipo="arvore">Árvore de disciplinas</button>
+    <button class="btn" role="tab" id="aba-grade" data-tipo="grade">Grade horária</button>
+    <button class="btn" role="tab" id="aba-turmas" data-tipo="turmas">Turmas avulsas (somar a uma grade)</button>
+  </div>
+
+  <section class="secao">
+    <div class="barra-acoes">
+      <button class="btn primary" id="copiar" data-icon="copy"> Copiar prompt</button>
+      <button class="btn" id="copiarExemplo" data-icon="copy"> Copiar prompt com exemplo embutido</button>
+      <button class="btn" id="baixarExemplo" data-icon="download"> Baixar exemplo</button>
+      <button class="btn" id="baixarPrompt" data-icon="file"> Baixar prompt (.md)</button>
+    </div>
+    <div class="dica" id="dica"></div>
+    <pre class="prompt-box" id="prompt" tabindex="0">Carregando…</pre>
+  </section>
+
+  <section class="secao" id="importar">
+    <div class="secao-topo"><span data-icon="upload"></span><h2>Importar o JSON gerado</h2></div>
+    <p>O arquivo é validado antes de ser salvo. Ele aparece em "Seus arquivos", na lista do curso e da instituição dele, e fica só neste navegador. Turmas avulsas não são importadas aqui: abra uma grade e use "Adicionar disciplina" > "Arquivo JSON".</p>
+    <div id="importador"></div>
+  </section>
+
+  <section class="secao">
+    <div class="secao-topo"><span data-icon="warn"></span><h2>Problemas comuns</h2></div>
+    <ul class="muted">
+      <li>A IA escreveu texto junto com o JSON: salve apenas o conteúdo do bloco de código, de <code>{</code> até <code>}</code>.</li>
+      <li>O arquivo importado "sumiu" da lista: ele pertence a outra instituição ou curso (veja os textos de <code>instituicao</code> e <code>curso</code>). Troque a seleção no menu do topo.</li>
+      <li>"fora do catálogo" nos avisos: o pré-requisito cita uma disciplina que não está no arquivo; peça à IA para movê-lo para "observacao".</li>
+      <li>Documento longo: se a IA cortar a resposta, peça "continue de onde parou" e junte as partes, ou converta por períodos e unifique no final.</li>
+      <li>Sempre confira alguns pré-requisitos na fonte original; a IA pode errar.</li>
+    </ul>
+  </section>
+</main>
+
+<footer class="rodape">Os arquivos importados ficam apenas no seu navegador (localStorage).</footer>
+
+<script src="assets/js/icons.js"></script>
+<script src="assets/js/storage.js"></script>
+<script src="assets/js/prereq.js"></script>
+<script src="assets/js/validate.js"></script>
+<script src="assets/js/common.js"></script>
+<script src="assets/js/contexto.js"></script>
+<script src="assets/js/importer.js"></script>
+<script src="assets/js/guia.js"></script>
+</body>
+</html>
