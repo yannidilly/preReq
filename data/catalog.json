@@ -41,6 +41,19 @@
     },
     {
       "tipo": "arvore",
+      "id": "si-ufjf-2023",
+      "titulo": "Sistemas de Informação",
+      "instituicao": "UFJF",
+      "curso": "Sistemas de Informação",
+      "subtitulo": "Grade 2023",
+      "resumo": {
+        "obrigatorias": 42,
+        "eletivas": 84,
+        "rotuloEletivas": "Eletivas"
+      }
+    },
+    {
+      "tipo": "arvore",
       "id": "cb-ufv",
       "titulo": "Licenciatura em Ciências Biológicas",
       "instituicao": "UFV",
