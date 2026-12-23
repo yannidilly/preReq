@@ -14,6 +14,11 @@
 (function () {
   const PFX = 'preReq:';
   const TIPOS = ['arvore', 'grade'];
+  // chaves de versões antigas que ainda podem não ter sido migradas
+  const LEGADO = ['grade65AC-v1', 'ufjf-cc-grade-arvore-v1', 'ufv-lcb-grade-arvore-v1'];
+  // o localStorage é dividido com outros sites do mesmo domínio: só mexe no que é do preReq
+  const doSite = k => k.startsWith(PFX) || LEGADO.includes(k);
+  const chavesDoSite = () => Object.keys(localStorage).filter(doSite);
 
   function ler(chave) {
     try { const v = localStorage.getItem(chave); return v == null ? null : JSON.parse(v); }
@@ -66,6 +71,38 @@
     obterProgresso(tipo, fonte, id) { return ler(kProg(tipo, fonte, id)); },
     salvarProgresso(tipo, fonte, id, valor) { return gravar(kProg(tipo, fonte, id), valor); },
     limparProgresso(tipo, fonte, id) { localStorage.removeItem(kProg(tipo, fonte, id)); },
+
+    /** Tudo o que o site guardou: {chave: texto}. */
+    exportarTudo() {
+      const out = {};
+      chavesDoSite().sort().forEach(k => out[k] = localStorage.getItem(k));
+      return out;
+    },
+    /** Mensagem de erro, ou '' se o conteúdo de um backup pode ser restaurado. */
+    validarBackup(dados) {
+      if (!dados || typeof dados !== 'object' || Array.isArray(dados) || !Object.keys(dados).length) return 'O backup está vazio';
+      for (const [k, v] of Object.entries(dados)) {
+        if (!doSite(k)) return `O backup tem um item que não é do preReq: ${k}`;
+        try { if (typeof v !== 'string') throw new Error(); JSON.parse(v); }
+        catch (e) { return `O backup tem um item corrompido: ${k}`; }
+      }
+      return '';
+    },
+    /** Substitui os dados do site pelos do backup. Se não couber, mantém os anteriores. */
+    importarTudo(dados) {
+      const erro = this.validarBackup(dados);
+      if (erro) return { ok: false, erro };
+      const antes = this.exportarTudo();
+      const trocar = novo => {
+        chavesDoSite().forEach(k => localStorage.removeItem(k));
+        Object.entries(novo).forEach(([k, v]) => localStorage.setItem(k, v));
+      };
+      try { trocar(dados); return { ok: true }; }
+      catch (e) {
+        try { trocar(antes); } catch (e2) { /* sem espaço nem para voltar */ }
+        return { ok: false, erro: 'Não foi possível salvar no navegador (armazenamento cheio ou bloqueado).' };
+      }
+    },
 
     /** Traz o progresso salvo pelas versões antigas dos sites (uma vez só). */
     migrarLegado() {

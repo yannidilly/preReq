@@ -90,6 +90,7 @@
           <label class="campo"><span>Curso</span><span class="select-wrap"><select class="select" id="selCurso"></select></span></label>
         </div>
         <nav class="nav" aria-label="Ferramentas">
+          <a href="dados.html"${atual('dados')} title="Exportar e importar meus dados">${P.icon('file')} Dados</a>
           <a href="guia.html"${atual('guia')} title="Guia de importação" aria-label="Guia de importação">${P.icon('book')} Guia</a>
           <a class="so-icone" href="${P.GITHUB}" target="_blank" rel="noopener noreferrer" aria-label="Projeto no GitHub (abre em nova aba)" title="Projeto no GitHub">${P.icon('github')}</a>
           <button class="btn so-icone" id="btnTema" type="button" aria-label="Alternar entre tema claro e escuro" title="${claro ? 'Tema escuro' : 'Tema claro'}">${P.icon(claro ? 'moon' : 'sun')}</button>

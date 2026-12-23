@@ -25,6 +25,7 @@ Ferramentas para planejar disciplinas da graduação, num site estático (HTML, 
 | [arvore.html](arvore.html) | Árvore de disciplinas. Recebe `?fonte=repo\|user&id=<id>`. |
 | [grade.html](grade.html) | Grade horária. Recebe `?fonte=repo\|user&id=<id>`. |
 | [planejamento.html](planejamento.html) | Planejamento do curso: disciplinas que faltam distribuídas por semestre, com choques de horário do histórico de grades (/1 com /1, /3 com /3). Permite vários planos com nome (duplicar para testar alternativas), com exportação e importação em arquivo. |
+| [dados.html](dados.html) | Meus dados: exporta tudo o que está salvo no navegador em um arquivo e restaura a partir dele. |
 | [guia.html](guia.html) | Guia de importação: prompts para IA, arquivos de exemplo e importador. |
 
 ### Árvore de disciplinas
