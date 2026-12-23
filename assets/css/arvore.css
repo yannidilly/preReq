@@ -32,6 +32,7 @@
 .node.locked:hover{transform:none}
 .node.available{border-color:var(--gold-line);box-shadow:0 0 0 1px var(--gold-soft)}
 .node.done{border-color:var(--green);background:var(--done-bg)}
+.node.done.simulada{border-color:var(--blue);border-style:dashed;background:color-mix(in srgb,var(--blue) 14%,var(--panel))}
 .node.dim{opacity:.2}
 .node.achado{outline:3px solid var(--ink);outline-offset:2px}
 .node.hl-origem{transform:translateY(-3px)}
@@ -39,6 +40,9 @@
 .node.hl-lib{border-color:var(--green);box-shadow:0 0 0 3px rgba(61,220,132,.28)}
 .node.tremer{animation:tremer .3s}
 @keyframes tremer{0%,100%{transform:none}25%{transform:translateX(-4px)}75%{transform:translateX(4px)}}
+
+/* ---------- simulação ---------- */
+.aviso-sim{display:flex;gap:10px;align-items:center;padding:10px 24px;border-bottom:2px dashed var(--blue);background:color-mix(in srgb,var(--blue) 12%,transparent)}
 
 /* ---------- eletivas ---------- */
 .divisor{display:flex;align-items:center;gap:14px;max-width:1200px;margin:22px auto 4px;padding:0 24px}

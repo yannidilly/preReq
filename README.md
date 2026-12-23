@@ -32,6 +32,7 @@ Ferramentas para planejar disciplinas da graduação, num site estático (HTML, 
 - Colunas por período, setas de dependência, cor por área.
 - Estados: **concluída**, **disponível** (borda dourada) e **bloqueada**.
 - Clique numa disciplina disponível para concluí-la; clique numa concluída para desfazer.
+- **Simular**: marque disciplinas para ver o que seria liberado, sem salvar nada. As marcadas na simulação aparecem em azul tracejado.
 - Passe o mouse para ver pré-requisitos (com o que já foi cumprido) e o que a disciplina libera.
 - Barras de progresso de horas obrigatórias e eletivas, busca por nome ou código e seção recolhível de eletivas/optativas.
 - Pré-requisitos com `e`, `ou`, parênteses, correquisitos e mínimo de horas cursadas.

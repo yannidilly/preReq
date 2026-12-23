@@ -10,6 +10,7 @@
 
   const el = {};
   let D, CURSOS = [], porCodigo = {}, areas = {}, concluidas = new Set();
+  let reais = null;        // durante a simulação, guarda as concluídas de verdade (null = fora dela)
   let cfg, metaHoras = {};
   let eletivasVisiveis = false, hover = null;
   const nos = {};          // código -> elemento
@@ -71,6 +72,7 @@
   const ROTULO = { done: 'Concluída', available: 'Disponível', locked: 'Bloqueada' };
 
   function salvar() {
+    if (reais) return;     // simulação nunca vai para o localStorage
     const r = P.Store.salvarProgresso('arvore', FONTE, ID, { concluidas: [...concluidas] });
     if (!r.ok) P.toast(r.erro, true);
   }
@@ -91,9 +93,11 @@
         <div class="controls">
           <input id="busca" class="input" type="search" placeholder="Buscar disciplina ou código" style="width:240px" aria-label="Buscar">
           ${eletivas ? `<button class="btn" id="btnEl"></button>` : ''}
+          <button class="btn" id="btnSim" aria-pressed="false">${P.icon('eye')} Simular</button>
           <button class="btn danger" id="btnReset">${P.icon('reset')} Resetar progresso</button>
         </div>
       </div>
+      <div class="aviso-sim" id="avisoSim" role="status" hidden>${P.icon('eye')}<span><strong>Modo simulação:</strong> marque o que quiser para ver o que seria liberado. Nada é salvo; ao sair ou recarregar, volta o seu progresso real.</span></div>
       <div class="legend" id="legenda"></div>
       <div id="pageWrap">
         <svg id="edges"></svg>
@@ -120,8 +124,9 @@
         'Disciplinas com pré-requisito <strong>variável</strong> (definido a cada oferta) ficam sempre disponíveis e não têm setas.';
     }
     $('#busca').addEventListener('input', buscar);
+    $('#btnSim').addEventListener('click', alternarSimulacao);
     $('#btnReset').addEventListener('click', () => {
-      if (!confirm('Apagar todo o progresso marcado nesta árvore?')) return;
+      if (!confirm(reais ? 'Desmarcar tudo na simulação? Seu progresso salvo não muda.' : 'Apagar todo o progresso marcado nesta árvore?')) return;
       concluidas.clear(); salvar(); renderizar();
     });
     window.addEventListener('resize', () => requestAnimationFrame(desenharArestas));
@@ -143,6 +148,18 @@
       ${grupo(dasObrig.size > 12 ? 'Cor = área' : 'Área', ordem.filter(i => dasObrig.has(i)))}
       ${grupo(`Áreas (${esc(rotuloEl().toLowerCase())})`, ordem.filter(i => soEletivas.has(i)))}
       <div class="legend-group faint">Clique numa disciplina disponível para concluí-la · passe o mouse para ver pré-requisitos</div>`;
+  }
+
+  function alternarSimulacao() {
+    if (reais) { concluidas = reais; reais = null; }
+    else { reais = concluidas; concluidas = new Set(reais); }
+    const sim = !!reais, b = $('#btnSim');
+    b.innerHTML = sim ? `${P.icon('x')} Sair da simulação` : `${P.icon('eye')} Simular`;
+    b.classList.toggle('active', sim);
+    b.setAttribute('aria-pressed', sim);
+    $('#btnReset').innerHTML = `${P.icon('reset')} ${sim ? 'Zerar simulação' : 'Resetar progresso'}`;
+    $('#avisoSim').hidden = !sim;
+    renderizar();
   }
 
   function criarNo(c) {
@@ -200,6 +217,7 @@
       const n = nos[c.codigo];
       n.classList.remove('done', 'available', 'locked');
       n.classList.add(s);
+      n.classList.toggle('simulada', !!reais && s === 'done' && !reais.has(c.codigo));
       n.querySelector('.estado').innerHTML = P.icon(ICONE[s]);
       n.dataset.estado = s;
     });
@@ -318,7 +336,7 @@
     const tipo = c.eletiva ? rotuloEl1() : `${c.periodo}º período`;
     $('#tooltip').innerHTML = `
       <h4>${esc(c.nome)}</h4>
-      <div class="meta">${esc(c.codigo)} · ${c.horas}h · <span class="dot" style="background:${a.cor}"></span>${esc(a.nome)} · ${esc(tipo)} · <strong>${ROTULO[s]}</strong></div>
+      <div class="meta">${esc(c.codigo)} · ${c.horas}h · <span class="dot" style="background:${a.cor}"></span>${esc(a.nome)} · ${esc(tipo)} · <strong>${ROTULO[s]}${reais && s === 'done' && !reais.has(c.codigo) ? ' (simulação)' : ''}</strong></div>
       <div class="sec"><div class="rot">Pré-requisitos</div>${pre}</div>
       <div class="sec"><div class="rot">Desbloqueia</div>${lib}</div>
       ${c.observacao ? `<div class="sec"><div class="rot">Observação</div><div class="item neutro">${esc(c.observacao)}</div></div>` : ''}`;
