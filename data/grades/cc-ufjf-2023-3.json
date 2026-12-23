@@ -1,0 +1,3576 @@
+{
+  "schema": "preReq/grade@1",
+  "meta": {
+    "id": "ufjf-2023-3",
+    "titulo": "Grade 2023/3 - Ciência da Computação",
+    "curso": "Ciência da Computação",
+    "instituicao": "UFJF",
+    "periodoLetivo": "2023/3"
+  },
+  "turmas": [
+    {
+      "codigo": "DCC001",
+      "disciplina": "ANALISE E PROJETO DE ALGORITMOS",
+      "turma": "A",
+      "docente": "RAUL FONSECA NETO",
+      "vagas": 11,
+      "horarios": [
+        {
+          "dia": "Terça",
+          "inicio": "21:00",
+          "fim": "23:00",
+          "local": "S.113"
+        },
+        {
+          "dia": "Quinta",
+          "inicio": "21:00",
+          "fim": "23:00",
+          "local": "S.113"
+        }
+      ]
+    },
+    {
+      "codigo": "DCC008",
+      "disciplina": "CÁLCULO NUMÉRICO",
+      "turma": "A",
+      "docente": "RUY FREITAS REIS",
+      "vagas": 0,
+      "horarios": [
+        {
+          "dia": "Segunda",
+          "inicio": "10:00",
+          "fim": "12:00",
+          "local": "S.209"
+        },
+        {
+          "dia": "Quinta",
+          "inicio": "10:00",
+          "fim": "12:00",
+          "local": "S.209"
+        }
+      ]
+    },
+    {
+      "codigo": "DCC008",
+      "disciplina": "CÁLCULO NUMÉRICO",
+      "turma": "B",
+      "docente": "HEDER SOARES BERNARDINO",
+      "vagas": 0,
+      "horarios": [
+        {
+          "dia": "Segunda",
+          "inicio": "10:00",
+          "fim": "12:00",
+          "local": "S.210"
+        },
+        {
+          "dia": "Quinta",
+          "inicio": "10:00",
+          "fim": "12:00",
+          "local": "S.210"
+        }
+      ]
+    },
+    {
+      "codigo": "DCC008",
+      "disciplina": "CÁLCULO NUMÉRICO",
+      "turma": "D",
+      "docente": "IURY HIGOR AGUIAR DA IGREJA",
+      "vagas": 0,
+      "horarios": [
+        {
+          "dia": "Segunda",
+          "inicio": "16:00",
+          "fim": "18:00",
+          "local": "S.301"
+        },
+        {
+          "dia": "Quinta",
+          "inicio": "16:00",
+          "fim": "18:00",
+          "local": "S.301"
+        }
+      ]
+    },
+    {
+      "codigo": "DCC008",
+      "disciplina": "CÁLCULO NUMÉRICO",
+      "turma": "E",
+      "docente": "MARCOS DE MENDONCA PASSINI",
+      "vagas": 0,
+      "horarios": [
+        {
+          "dia": "Segunda",
+          "inicio": "21:00",
+          "fim": "23:00",
+          "local": "S.301"
+        },
+        {
+          "dia": "Quinta",
+          "inicio": "21:00",
+          "fim": "23:00",
+          "local": "S.301"
+        }
+      ]
+    },
+    {
+      "codigo": "DCC008",
+      "disciplina": "CÁLCULO NUMÉRICO",
+      "turma": "X",
+      "docente": "JOSE JERONIMO CAMATA",
+      "vagas": 15,
+      "horarios": [
+        {
+          "dia": "Segunda",
+          "inicio": "16:00",
+          "fim": "18:00",
+          "local": "S.113"
+        },
+        {
+          "dia": "Quinta",
+          "inicio": "16:00",
+          "fim": "18:00",
+          "local": "S.113"
+        }
+      ]
+    },
+    {
+      "codigo": "DCC012",
+      "disciplina": "ESTRUTURA DE DADOS II",
+      "turma": "A",
+      "docente": "MARCELO CANIATO RENHE",
+      "vagas": 20,
+      "horarios": [
+        {
+          "dia": "Terça",
+          "inicio": "16:00",
+          "fim": "18:00",
+          "local": "S.113"
+        },
+        {
+          "dia": "Sexta",
+          "inicio": "14:00",
+          "fim": "16:00",
+          "local": "S.113"
+        }
+      ]
+    },
+    {
+      "codigo": "DCC014",
+      "disciplina": "INTELIGENCIA ARTIFICIAL",
+      "turma": "A",
+      "docente": "LUCIANA CONCEICAO DIAS CAMPOS",
+      "vagas": 5,
+      "horarios": [
+        {
+          "dia": "Segunda",
+          "inicio": "19:00",
+          "fim": "21:00",
+          "local": "S.210"
+        },
+        {
+          "dia": "Quinta",
+          "inicio": "19:00",
+          "fim": "21:00",
+          "local": "S.210"
+        }
+      ]
+    },
+    {
+      "codigo": "DCC019",
+      "disciplina": "LINGUAGEM DE PROGRAMACAO",
+      "turma": "A",
+      "docente": "LEONARDO VIEIRA DOS SANTOS REIS",
+      "vagas": 13,
+      "horarios": [
+        {
+          "dia": "Segunda",
+          "inicio": "16:00",
+          "fim": "18:00",
+          "local": "L 107 DCC"
+        },
+        {
+          "dia": "Sexta",
+          "inicio": "16:00",
+          "fim": "18:00",
+          "local": "L 107 DCC"
+        }
+      ]
+    },
+    {
+      "codigo": "DCC025",
+      "disciplina": "ORIENTAÇÃO A OBJETOS",
+      "turma": "A",
+      "docente": "GLEIPH GHIOTTO LIMA DE MENEZES",
+      "vagas": 0,
+      "horarios": [
+        {
+          "dia": "Quarta",
+          "inicio": "21:00",
+          "fim": "23:00",
+          "local": "L 107 DCC"
+        },
+        {
+          "dia": "Sexta",
+          "inicio": "19:00",
+          "fim": "21:00",
+          "local": "L 107 DCC"
+        }
+      ]
+    },
+    {
+      "codigo": "DCC025",
+      "disciplina": "ORIENTAÇÃO A OBJETOS",
+      "turma": "B",
+      "docente": "MARCO ANTONIO PEREIRA ARAUJO",
+      "vagas": 0,
+      "horarios": [
+        {
+          "dia": "Terça",
+          "inicio": "14:00",
+          "fim": "16:00",
+          "local": "3504"
+        },
+        {
+          "dia": "Quinta",
+          "inicio": "14:00",
+          "fim": "16:00",
+          "local": "3504"
+        }
+      ]
+    },
+    {
+      "codigo": "DCC042",
+      "disciplina": "REDES DE COMPUTADORES",
+      "turma": "A",
+      "docente": "ALEX BORGES VIEIRA",
+      "vagas": 15,
+      "horarios": [
+        {
+          "dia": "Terça",
+          "inicio": "14:00",
+          "fim": "16:00",
+          "local": "S.113"
+        },
+        {
+          "dia": "Quinta",
+          "inicio": "14:00",
+          "fim": "16:00",
+          "local": "S.113"
+        }
+      ]
+    },
+    {
+      "codigo": "DCC045",
+      "disciplina": "TEORIA DOS COMPILADORES",
+      "turma": "A",
+      "docente": "MARCELO BERNARDES VIEIRA",
+      "vagas": 8,
+      "horarios": [
+        {
+          "dia": "Terça",
+          "inicio": "16:00",
+          "fim": "18:00",
+          "local": "3406"
+        },
+        {
+          "dia": "Quinta",
+          "inicio": "16:00",
+          "fim": "18:00",
+          "local": "3406"
+        }
+      ]
+    },
+    {
+      "codigo": "DCC055",
+      "disciplina": "TEORIA DA COMPUTAÇÃO",
+      "turma": "A",
+      "docente": "GLEIPH GHIOTTO LIMA DE MENEZES",
+      "vagas": 10,
+      "horarios": [
+        {
+          "dia": "Quarta",
+          "inicio": "19:00",
+          "fim": "21:00",
+          "local": "S.308"
+        },
+        {
+          "dia": "Sexta",
+          "inicio": "21:00",
+          "fim": "23:00",
+          "local": "S.308"
+        }
+      ]
+    },
+    {
+      "codigo": "DCC059",
+      "disciplina": "TEORIA DOS GRAFOS",
+      "turma": "A",
+      "docente": "STENIO SA ROSARIO FURTADO SOARES",
+      "vagas": 5,
+      "horarios": [
+        {
+          "dia": "Segunda",
+          "inicio": "19:00",
+          "fim": "21:00",
+          "local": "S.113"
+        },
+        {
+          "dia": "Quinta",
+          "inicio": "19:00",
+          "fim": "21:00",
+          "local": "S.113"
+        }
+      ]
+    },
+    {
+      "codigo": "DCC059",
+      "disciplina": "TEORIA DOS GRAFOS",
+      "turma": "B",
+      "docente": "MARCOS DE MENDONCA PASSINI",
+      "vagas": 8,
+      "horarios": [
+        {
+          "dia": "Segunda",
+          "inicio": "19:00",
+          "fim": "21:00",
+          "local": "S.308"
+        },
+        {
+          "dia": "Quinta",
+          "inicio": "19:00",
+          "fim": "21:00",
+          "local": "S.308"
+        }
+      ]
+    },
+    {
+      "codigo": "DCC060",
+      "disciplina": "BANCO DE DADOS",
+      "turma": "A",
+      "docente": "LUIZ FELIPE CARVALHO MENDES",
+      "vagas": 8,
+      "horarios": [
+        {
+          "dia": "Quarta",
+          "inicio": "19:00",
+          "fim": "21:00",
+          "local": "S.304"
+        },
+        {
+          "dia": "Sexta",
+          "inicio": "21:00",
+          "fim": "23:00",
+          "local": "S.304"
+        }
+      ]
+    },
+    {
+      "codigo": "DCC061",
+      "disciplina": "ENGENHARIA DE SOFTWARE",
+      "turma": "A",
+      "docente": "JOSE MARIA NAZAR DAVID",
+      "vagas": 7,
+      "horarios": [
+        {
+          "dia": "Segunda",
+          "inicio": "21:00",
+          "fim": "23:00",
+          "local": "S.209"
+        },
+        {
+          "dia": "Terça",
+          "inicio": "19:00",
+          "fim": "21:00",
+          "local": "S.209"
+        }
+      ]
+    },
+    {
+      "codigo": "DCC062",
+      "disciplina": "SISTEMAS OPERACIONAIS",
+      "turma": "A",
+      "docente": "EDUARDO PAGANI JULIO, MARCELO FERREIRA MORENO",
+      "vagas": 5,
+      "horarios": [
+        {
+          "dia": "Quarta",
+          "inicio": "21:00",
+          "fim": "23:00",
+          "local": "S.304"
+        },
+        {
+          "dia": "Sexta",
+          "inicio": "19:00",
+          "fim": "21:00",
+          "local": "S.304"
+        }
+      ]
+    },
+    {
+      "codigo": "DCC063",
+      "disciplina": "LINGUAGENS FORMAIS E AUTÔMATOS",
+      "turma": "A",
+      "docente": "ITAMAR LEITE DE OLIVEIRA",
+      "vagas": 17,
+      "horarios": [
+        {
+          "dia": "Terça",
+          "inicio": "16:00",
+          "fim": "18:00",
+          "local": "S.304"
+        },
+        {
+          "dia": "Quinta",
+          "inicio": "16:00",
+          "fim": "18:00",
+          "local": "S.304"
+        }
+      ]
+    },
+    {
+      "codigo": "DCC064",
+      "disciplina": "SISTEMAS DISTRIBUÍDOS",
+      "turma": "A",
+      "docente": "EDUARDO PAGANI JULIO",
+      "vagas": 10,
+      "horarios": [
+        {
+          "dia": "Quarta",
+          "inicio": "14:00",
+          "fim": "16:00",
+          "local": "S.308"
+        },
+        {
+          "dia": "Sexta",
+          "inicio": "14:00",
+          "fim": "16:00",
+          "local": "S.308"
+        }
+      ]
+    },
+    {
+      "codigo": "DCC065",
+      "disciplina": "COMPUTAÇÃO GRÁFICA",
+      "turma": "A",
+      "docente": "RODRIGO LUIS DE SOUZA DA SILVA",
+      "vagas": 8,
+      "horarios": [
+        {
+          "dia": "Segunda",
+          "inicio": "21:00",
+          "fim": "23:00",
+          "local": "L 205 DCC"
+        },
+        {
+          "dia": "Terça",
+          "inicio": "19:00",
+          "fim": "21:00",
+          "local": "L 205 DCC"
+        }
+      ]
+    },
+    {
+      "codigo": "DCC070",
+      "disciplina": "ORGANIZAÇÃO DE COMPUTADORES",
+      "turma": "A",
+      "docente": "MARCELO LOBOSCO",
+      "vagas": 9,
+      "horarios": [
+        {
+          "dia": "Segunda",
+          "inicio": "14:00",
+          "fim": "16:00",
+          "local": "S.114"
+        },
+        {
+          "dia": "Quarta",
+          "inicio": "14:00",
+          "fim": "16:00",
+          "local": "S.114"
+        }
+      ]
+    },
+    {
+      "codigo": "DCC075",
+      "disciplina": "SEGURANÇA EM SISTEMAS DE COMPUTAÇÃO",
+      "turma": "A",
+      "docente": "EDELBERTO FRANCO SILVA",
+      "vagas": 5,
+      "horarios": [
+        {
+          "dia": "Segunda",
+          "inicio": "19:00",
+          "fim": "21:00",
+          "local": "LAB DCC 04"
+        },
+        {
+          "dia": "Quinta",
+          "inicio": "19:00",
+          "fim": "21:00",
+          "local": "LAB DCC 04"
+        }
+      ]
+    },
+    {
+      "codigo": "DCC077",
+      "disciplina": "ASPECTOS AVANÇADOS EM BANCO DE DADOS",
+      "turma": "A",
+      "docente": "VICTOR STROELE DE ANDRADE MENEZES",
+      "vagas": 5,
+      "horarios": [
+        {
+          "dia": "Segunda",
+          "inicio": "21:00",
+          "fim": "23:00",
+          "local": "3404"
+        },
+        {
+          "dia": "Terça",
+          "inicio": "19:00",
+          "fim": "21:00",
+          "local": "3404"
+        }
+      ]
+    },
+    {
+      "codigo": "DCC078",
+      "disciplina": "ASPECTOS AVANÇADOS EM ENGENHARIA DE SOFTWARE",
+      "turma": "A",
+      "docente": "MARCO ANTONIO PEREIRA ARAUJO",
+      "vagas": 5,
+      "horarios": [
+        {
+          "dia": "Terça",
+          "inicio": "21:00",
+          "fim": "23:00",
+          "local": "LAB DCC 04"
+        },
+        {
+          "dia": "Quinta",
+          "inicio": "21:00",
+          "fim": "23:00",
+          "local": "LAB DCC 04"
+        }
+      ]
+    },
+    {
+      "codigo": "DCC098",
+      "disciplina": "SEMINARIO EM COMPUTACAO II",
+      "turma": "A",
+      "docente": "BERNARDO MARTINS ROCHA, JOVENTINO DE OLIVEIRA CAMPOS",
+      "vagas": 3,
+      "horarios": [
+        {
+          "dia": "Terça",
+          "inicio": "14:00",
+          "fim": "16:00",
+          "local": "LAB ENG COMP 2"
+        }
+      ]
+    },
+    {
+      "codigo": "DCC101",
+      "disciplina": "SEMINARIO EM COMPUTACAO V",
+      "turma": "A",
+      "docente": "RODRIGO WEBER DOS SANTOS",
+      "vagas": 2,
+      "horarios": [
+        {
+          "dia": "Quinta",
+          "inicio": "14:00",
+          "fim": "16:00",
+          "local": "3312"
+        }
+      ]
+    },
+    {
+      "codigo": "DCC117",
+      "disciplina": "MODELAGEM DE SISTEMAS",
+      "turma": "A",
+      "docente": "PEDRO HENRIQUE DIAS VALLE",
+      "vagas": 6,
+      "horarios": [
+        {
+          "dia": "Terça",
+          "inicio": "14:00",
+          "fim": "16:00",
+          "local": "S.209"
+        },
+        {
+          "dia": "Quinta",
+          "inicio": "14:00",
+          "fim": "16:00",
+          "local": "S.209"
+        }
+      ]
+    },
+    {
+      "codigo": "DCC122",
+      "disciplina": "CIRCUITOS DIGITAIS",
+      "turma": "A",
+      "docente": "LUCIANO JEREZ CHAVES",
+      "vagas": 2,
+      "horarios": [
+        {
+          "dia": "Segunda",
+          "inicio": "21:00",
+          "fim": "23:00",
+          "local": "S.113"
+        },
+        {
+          "dia": "Terça",
+          "inicio": "19:00",
+          "fim": "21:00",
+          "local": "S.113"
+        }
+      ]
+    },
+    {
+      "codigo": "DCC127",
+      "disciplina": "MINERAÇÃO DE DADOS",
+      "turma": "A",
+      "docente": "HEDER SOARES BERNARDINO, STENIO SA ROSARIO FURTADO SOARES",
+      "vagas": 5,
+      "horarios": [
+        {
+          "dia": "Terça",
+          "inicio": "14:00",
+          "fim": "16:00",
+          "local": "3501"
+        },
+        {
+          "dia": "Quinta",
+          "inicio": "14:00",
+          "fim": "16:00",
+          "local": "3501"
+        }
+      ]
+    },
+    {
+      "codigo": "DCC130",
+      "disciplina": "COMPUTAÇÃO MÓVEL, ÚBIQUA E PERVASIVA",
+      "turma": "A",
+      "docente": "EDELBERTO FRANCO SILVA",
+      "vagas": 5,
+      "horarios": [
+        {
+          "dia": "Quinta",
+          "inicio": "16:00",
+          "fim": "18:00",
+          "local": "L 107 DCC"
+        }
+      ]
+    },
+    {
+      "codigo": "DCC133",
+      "disciplina": "INTRODUÇÃO A SISTEMAS DE INFORMAÇÃO",
+      "turma": "A",
+      "docente": "REGINA MARIA MACIEL BRAGA VILLELA",
+      "vagas": 0,
+      "horarios": [
+        {
+          "dia": "Terça",
+          "inicio": "21:00",
+          "fim": "23:00",
+          "local": "S.401"
+        },
+        {
+          "dia": "Sábado",
+          "inicio": "08:00",
+          "fim": "10:00",
+          "local": "HORÁRIO EAD"
+        }
+      ]
+    },
+    {
+      "codigo": "DCC136",
+      "disciplina": "INTELIGÊNCIA COMPUTACIONAL",
+      "turma": "A",
+      "docente": "LUCIANA BRUGIOLO GONCALVES",
+      "vagas": 5,
+      "horarios": [
+        {
+          "dia": "Segunda",
+          "inicio": "14:00",
+          "fim": "16:00",
+          "local": "3406"
+        },
+        {
+          "dia": "Quarta",
+          "inicio": "16:00",
+          "fim": "18:00",
+          "local": "3406"
+        }
+      ]
+    },
+    {
+      "codigo": "DCC137",
+      "disciplina": "SISTEMAS NEBULOSOS",
+      "turma": "A",
+      "docente": "WAGNER ANTONIO ARBEX",
+      "vagas": 3,
+      "horarios": [
+        {
+          "dia": "Segunda",
+          "inicio": "19:00",
+          "fim": "21:00",
+          "local": "3404"
+        },
+        {
+          "dia": "Quinta",
+          "inicio": "19:00",
+          "fim": "21:00",
+          "local": "3404"
+        }
+      ]
+    },
+    {
+      "codigo": "DCC139",
+      "disciplina": "TÓPICOS DE LINGUAGEM PROGRAMAÇÃO II",
+      "turma": "A",
+      "docente": "LEONARDO VIEIRA DOS SANTOS REIS",
+      "vagas": 5,
+      "horarios": [
+        {
+          "dia": "Segunda",
+          "inicio": "21:00",
+          "fim": "23:00",
+          "local": "LAB ENG COMP 2"
+        },
+        {
+          "dia": "Terça",
+          "inicio": "19:00",
+          "fim": "21:00",
+          "local": "LAB ENG COMP 2"
+        }
+      ]
+    },
+    {
+      "codigo": "DCC145",
+      "disciplina": "ASPECTOS ORGANIZACIONAIS DE SISTEMAS DE INFORMAÇÃO",
+      "turma": "A",
+      "docente": "RONNEY MOREIRA DE CASTRO",
+      "vagas": 2,
+      "horarios": [
+        {
+          "dia": "Quarta",
+          "inicio": "19:00",
+          "fim": "21:00",
+          "local": "S.210"
+        },
+        {
+          "dia": "Sexta",
+          "inicio": "21:00",
+          "fim": "23:00",
+          "local": "S.210"
+        }
+      ]
+    },
+    {
+      "codigo": "DCC148",
+      "disciplina": "DESENVOLVIMENTO DE JOGOS",
+      "turma": "A",
+      "docente": "MARCELO CANIATO RENHE",
+      "vagas": 7,
+      "horarios": [
+        {
+          "dia": "Segunda",
+          "inicio": "16:00",
+          "fim": "18:00",
+          "local": "L 205 DCC"
+        },
+        {
+          "dia": "Sexta",
+          "inicio": "16:00",
+          "fim": "18:00",
+          "local": "L 205 DCC"
+        }
+      ]
+    },
+    {
+      "codigo": "DCC149",
+      "disciplina": "ENGENHARIA DE REQUISITOS",
+      "turma": "A",
+      "docente": "PEDRO HENRIQUE DIAS VALLE",
+      "vagas": 5,
+      "horarios": [
+        {
+          "dia": "Terça",
+          "inicio": "16:00",
+          "fim": "18:00",
+          "local": "3404"
+        },
+        {
+          "dia": "Quinta",
+          "inicio": "16:00",
+          "fim": "18:00",
+          "local": "3404"
+        }
+      ]
+    },
+    {
+      "codigo": "DCC154",
+      "disciplina": "GERÊNCIA DE PROJETOS",
+      "turma": "A",
+      "docente": "LUIZ FELIPE CARVALHO MENDES",
+      "vagas": 5,
+      "horarios": [
+        {
+          "dia": "Quarta",
+          "inicio": "21:00",
+          "fim": "23:00",
+          "local": "S.113"
+        },
+        {
+          "dia": "Sexta",
+          "inicio": "19:00",
+          "fim": "21:00",
+          "local": "S.113"
+        }
+      ]
+    },
+    {
+      "codigo": "DCC160",
+      "disciplina": "LÓGICA E FUNDAMENTOS PARA A COMPUTAÇÃO",
+      "turma": "A",
+      "docente": "LUCIANA CONCEICAO DIAS CAMPOS",
+      "vagas": 2,
+      "horarios": [
+        {
+          "dia": "Segunda",
+          "inicio": "21:00",
+          "fim": "23:00",
+          "local": "S.401"
+        },
+        {
+          "dia": "Quinta",
+          "inicio": "21:00",
+          "fim": "23:00",
+          "local": "S.401"
+        }
+      ]
+    },
+    {
+      "codigo": "DCC161",
+      "disciplina": "MODELAGEM DE NEGÓCIO",
+      "turma": "A",
+      "docente": "RONNEY MOREIRA DE CASTRO",
+      "vagas": 5,
+      "horarios": [
+        {
+          "dia": "Quarta",
+          "inicio": "21:00",
+          "fim": "23:00",
+          "local": "L 205 DCC"
+        },
+        {
+          "dia": "Sexta",
+          "inicio": "19:00",
+          "fim": "21:00",
+          "local": "L 205 DCC"
+        }
+      ]
+    },
+    {
+      "codigo": "DCC163",
+      "disciplina": "PESQUISA OPERACIONAL",
+      "turma": "A",
+      "docente": "CARLOS CRISTIANO HASENCLEVER BORGES",
+      "vagas": 19,
+      "horarios": [
+        {
+          "dia": "Segunda",
+          "inicio": "16:00",
+          "fim": "18:00",
+          "local": "S.209"
+        },
+        {
+          "dia": "Sexta",
+          "inicio": "16:00",
+          "fim": "18:00",
+          "local": "S.209"
+        }
+      ]
+    },
+    {
+      "codigo": "DCC168",
+      "disciplina": "TESTE DE SOFTWARE",
+      "turma": "A",
+      "docente": "ANDRE LUIZ DE OLIVEIRA",
+      "vagas": 5,
+      "horarios": [
+        {
+          "dia": "Segunda",
+          "inicio": "19:00",
+          "fim": "21:00",
+          "local": "3406"
+        },
+        {
+          "dia": "Quinta",
+          "inicio": "19:00",
+          "fim": "21:00",
+          "local": "3406"
+        }
+      ]
+    },
+    {
+      "codigo": "DCC174",
+      "disciplina": "INTERAÇÃO HUMANO-COMPUTADOR",
+      "turma": "A",
+      "docente": "ANDRE LUIZ DE OLIVEIRA",
+      "vagas": 10,
+      "horarios": [
+        {
+          "dia": "Segunda",
+          "inicio": "14:00",
+          "fim": "16:00",
+          "local": "S.308"
+        },
+        {
+          "dia": "Quarta",
+          "inicio": "16:00",
+          "fim": "18:00",
+          "local": "S.308"
+        }
+      ]
+    },
+    {
+      "codigo": "DCC177",
+      "disciplina": "PESQUISA OPERACIONAL II",
+      "turma": "A",
+      "docente": "MARCOS DE MENDONCA PASSINI",
+      "vagas": 3,
+      "horarios": [
+        {
+          "dia": "Quarta",
+          "inicio": "14:00",
+          "fim": "16:00",
+          "local": "3104"
+        },
+        {
+          "dia": "Sexta",
+          "inicio": "14:00",
+          "fim": "16:00",
+          "local": "3104"
+        }
+      ]
+    },
+    {
+      "codigo": "DCC190",
+      "disciplina": "SOLUÇÃO NUMÉRICA DE EQUAÇÕES DIFERENCIAIS",
+      "turma": "A",
+      "docente": "IURY HIGOR AGUIAR DA IGREJA",
+      "vagas": 3,
+      "horarios": [
+        {
+          "dia": "Terça",
+          "inicio": "10:00",
+          "fim": "12:00",
+          "local": "3504"
+        },
+        {
+          "dia": "Quinta",
+          "inicio": "10:00",
+          "fim": "12:00",
+          "local": "3504"
+        }
+      ]
+    },
+    {
+      "codigo": "DCC197",
+      "disciplina": "VISÃO COMPUTACIONAL",
+      "turma": "A",
+      "docente": "LUIZ MAURILIO DA SILVA MACIEL",
+      "vagas": 5,
+      "horarios": [
+        {
+          "dia": "Terça",
+          "inicio": "16:00",
+          "fim": "18:00",
+          "local": "LAB DCC 04"
+        },
+        {
+          "dia": "Quinta",
+          "inicio": "16:00",
+          "fim": "18:00",
+          "local": "LAB DCC 04"
+        }
+      ]
+    },
+    {
+      "codigo": "DCC199",
+      "disciplina": "ALGORITMOS",
+      "turma": "A",
+      "docente": "PEDRO HENRIQUE GASPARETTO LUGAO",
+      "vagas": 0,
+      "horarios": [
+        {
+          "dia": "Segunda",
+          "inicio": "08:00",
+          "fim": "10:00",
+          "local": "S.209"
+        },
+        {
+          "dia": "Quinta",
+          "inicio": "08:00",
+          "fim": "10:00",
+          "local": "S.209"
+        }
+      ]
+    },
+    {
+      "codigo": "DCC199",
+      "disciplina": "ALGORITMOS",
+      "turma": "B",
+      "docente": "BERNARDO MARTINS ROCHA",
+      "vagas": 0,
+      "horarios": [
+        {
+          "dia": "Segunda",
+          "inicio": "14:00",
+          "fim": "16:00",
+          "local": "S.301"
+        },
+        {
+          "dia": "Quinta",
+          "inicio": "14:00",
+          "fim": "16:00",
+          "local": "S.301"
+        }
+      ]
+    },
+    {
+      "codigo": "DCC199",
+      "disciplina": "ALGORITMOS",
+      "turma": "C",
+      "docente": "JOVENTINO DE OLIVEIRA CAMPOS",
+      "vagas": 0,
+      "horarios": [
+        {
+          "dia": "Segunda",
+          "inicio": "14:00",
+          "fim": "16:00",
+          "local": "S.210"
+        },
+        {
+          "dia": "Quinta",
+          "inicio": "14:00",
+          "fim": "16:00",
+          "local": "S.210"
+        }
+      ]
+    },
+    {
+      "codigo": "DCC199",
+      "disciplina": "ALGORITMOS",
+      "turma": "D",
+      "docente": "PEDRO HENRIQUE GASPARETTO LUGAO",
+      "vagas": 0,
+      "horarios": [
+        {
+          "dia": "Segunda",
+          "inicio": "19:00",
+          "fim": "21:00",
+          "local": "S.401"
+        },
+        {
+          "dia": "Quinta",
+          "inicio": "19:00",
+          "fim": "21:00",
+          "local": "S.401"
+        }
+      ]
+    },
+    {
+      "codigo": "DCC199",
+      "disciplina": "ALGORITMOS",
+      "turma": "E",
+      "docente": "LORENZA LEAO OLIVEIRA MORENO, LUIZ MAURILIO DA SILVA MACIEL",
+      "vagas": null,
+      "horarios": [
+        {
+          "dia": "Segunda",
+          "inicio": "19:00",
+          "fim": "21:00",
+          "local": "S.402"
+        },
+        {
+          "dia": "Quinta",
+          "inicio": "19:00",
+          "fim": "21:00",
+          "local": "S.402"
+        }
+      ]
+    },
+    {
+      "codigo": "DCC199",
+      "disciplina": "ALGORITMOS",
+      "turma": "X",
+      "docente": "BARBARA DE MELO QUINTELA",
+      "vagas": 0,
+      "horarios": [
+        {
+          "dia": "Segunda",
+          "inicio": "19:00",
+          "fim": "21:00",
+          "local": "S.301"
+        },
+        {
+          "dia": "Quinta",
+          "inicio": "19:00",
+          "fim": "21:00",
+          "local": "S.301"
+        }
+      ]
+    },
+    {
+      "codigo": "DCC200",
+      "disciplina": "ALGORITMOS II",
+      "turma": "A",
+      "docente": "SAULO MORAES VILLELA",
+      "vagas": 0,
+      "horarios": [
+        {
+          "dia": "Quarta",
+          "inicio": "16:00",
+          "fim": "18:00",
+          "local": "S.210"
+        },
+        {
+          "dia": "Sexta",
+          "inicio": "16:00",
+          "fim": "18:00",
+          "local": "S.210"
+        }
+      ]
+    },
+    {
+      "codigo": "DCC200",
+      "disciplina": "ALGORITMOS II",
+      "turma": "B",
+      "docente": "ITAMAR LEITE DE OLIVEIRA",
+      "vagas": 0,
+      "horarios": [
+        {
+          "dia": "Quarta",
+          "inicio": "21:00",
+          "fim": "23:00",
+          "local": "S.404"
+        },
+        {
+          "dia": "Sexta",
+          "inicio": "19:00",
+          "fim": "21:00",
+          "local": "S.404"
+        }
+      ]
+    },
+    {
+      "codigo": "DCC202",
+      "disciplina": "DESENVOLVIMENTO WEB",
+      "turma": "A",
+      "docente": "IGOR DE OLIVEIRA KNOP",
+      "vagas": 1,
+      "horarios": [
+        {
+          "dia": "Quarta",
+          "inicio": "19:00",
+          "fim": "21:00",
+          "local": "L 107 DCC"
+        }
+      ]
+    },
+    {
+      "codigo": "DCC202",
+      "disciplina": "DESENVOLVIMENTO WEB",
+      "turma": "B",
+      "docente": "IGOR DE OLIVEIRA KNOP",
+      "vagas": 0,
+      "horarios": [
+        {
+          "dia": "Terça",
+          "inicio": "21:00",
+          "fim": "23:00",
+          "local": "L 107 DCC"
+        }
+      ]
+    },
+    {
+      "codigo": "DCC205",
+      "disciplina": "TRABALHO DE CONCLUSÃO DE CURSO II",
+      "turma": "A",
+      "docente": "HEDER SOARES BERNARDINO",
+      "vagas": 0,
+      "horarios": [
+        {
+          "dia": "Sábado",
+          "inicio": "10:00",
+          "fim": "12:00",
+          "local": "HORÁRIO EAD"
+        }
+      ]
+    },
+    {
+      "codigo": "EADDCC037",
+      "disciplina": "PROJETO DE SOFTWARE EDUCACIONAL",
+      "turma": "A",
+      "docente": "ALESSANDREIA MARTA DE OLIVEIRA JULIO",
+      "vagas": 0,
+      "horarios": [
+        {
+          "dia": "Sábado",
+          "inicio": "14:00",
+          "fim": "18:00",
+          "local": "HORÁRIO EAD"
+        }
+      ]
+    },
+    {
+      "codigo": "EADDCC037",
+      "disciplina": "PROJETO DE SOFTWARE EDUCACIONAL",
+      "turma": "B",
+      "docente": "EDMAR WELINGTON OLIVEIRA",
+      "vagas": 3,
+      "horarios": [
+        {
+          "dia": "Sábado",
+          "inicio": "08:00",
+          "fim": "12:00",
+          "local": "HORÁRIO EAD"
+        }
+      ]
+    },
+    {
+      "codigo": "EADDCC044",
+      "disciplina": "INFORMÁTICA E SOCIEDADE",
+      "turma": "A",
+      "docente": "LIAMARA SCORTEGAGNA",
+      "vagas": 23,
+      "horarios": [
+        {
+          "dia": "Sábado",
+          "inicio": "16:00",
+          "fim": "18:00",
+          "local": "HORÁRIO EAD"
+        }
+      ]
+    },
+    {
+      "codigo": "EADDCC044",
+      "disciplina": "INFORMÁTICA E SOCIEDADE",
+      "turma": "B",
+      "docente": "EDMAR WELINGTON OLIVEIRA",
+      "vagas": 7,
+      "horarios": [
+        {
+          "dia": "Sábado",
+          "inicio": "10:00",
+          "fim": "12:00",
+          "local": "HORÁRIO EAD"
+        }
+      ]
+    },
+    {
+      "codigo": "EXT099",
+      "disciplina": "INTRODUÇÃO À EXTENSÃO",
+      "turma": "A",
+      "docente": "EDUARDO BARRERE",
+      "vagas": 0,
+      "horarios": [
+        {
+          "dia": "Sábado",
+          "inicio": "08:00",
+          "fim": "12:00",
+          "local": "HORÁRIO EAD"
+        }
+      ]
+    },
+    {
+      "codigo": "DC5199",
+      "disciplina": "ALGORITMOS - PRÁTICA",
+      "turma": "A",
+      "docente": "RUY FREITAS REIS",
+      "vagas": null,
+      "horarios": [
+        {
+          "dia": "Terça",
+          "inicio": "10:00",
+          "fim": "12:00",
+          "local": "L 107 DCC"
+        }
+      ]
+    },
+    {
+      "codigo": "DC5199",
+      "disciplina": "ALGORITMOS - PRÁTICA",
+      "turma": "AA",
+      "docente": "EDMAR WELINGTON OLIVEIRA, LORENZA LEAO OLIVEIRA MORENO",
+      "vagas": 0,
+      "horarios": [
+        {
+          "dia": "Terça",
+          "inicio": "10:00",
+          "fim": "12:00",
+          "local": "L 205 DCC"
+        }
+      ]
+    },
+    {
+      "codigo": "DC5199",
+      "disciplina": "ALGORITMOS - PRÁTICA",
+      "turma": "B",
+      "docente": "CIRO DE BARROS BARBOSA",
+      "vagas": 0,
+      "horarios": [
+        {
+          "dia": "Terça",
+          "inicio": "14:00",
+          "fim": "16:00",
+          "local": "L 205 DCC"
+        }
+      ]
+    },
+    {
+      "codigo": "DC5199",
+      "disciplina": "ALGORITMOS - PRÁTICA",
+      "turma": "BB",
+      "docente": "EDMAR WELINGTON OLIVEIRA, LORENZA LEAO OLIVEIRA MORENO",
+      "vagas": 0,
+      "horarios": [
+        {
+          "dia": "Terça",
+          "inicio": "08:00",
+          "fim": "10:00",
+          "local": "L 205 DCC"
+        }
+      ]
+    },
+    {
+      "codigo": "DC5199",
+      "disciplina": "ALGORITMOS - PRÁTICA",
+      "turma": "C",
+      "docente": "ITAMAR LEITE DE OLIVEIRA",
+      "vagas": 0,
+      "horarios": [
+        {
+          "dia": "Terça",
+          "inicio": "19:00",
+          "fim": "21:00",
+          "local": "LAB ENG COMP 1"
+        }
+      ]
+    },
+    {
+      "codigo": "DC5199",
+      "disciplina": "ALGORITMOS - PRÁTICA",
+      "turma": "D",
+      "docente": "PEDRO HENRIQUE GASPARETTO LUGAO",
+      "vagas": 0,
+      "horarios": [
+        {
+          "dia": "Terça",
+          "inicio": "17:00",
+          "fim": "19:00",
+          "local": "L 107 DCC"
+        }
+      ]
+    },
+    {
+      "codigo": "DC5199",
+      "disciplina": "ALGORITMOS - PRÁTICA",
+      "turma": "E",
+      "docente": "EDMAR WELINGTON OLIVEIRA",
+      "vagas": 0,
+      "horarios": [
+        {
+          "dia": "Quinta",
+          "inicio": "18:00",
+          "fim": "20:00",
+          "local": "L 205 DCC"
+        }
+      ]
+    },
+    {
+      "codigo": "DC5199",
+      "disciplina": "ALGORITMOS - PRÁTICA",
+      "turma": "F",
+      "docente": "WAGNER ANTONIO ARBEX",
+      "vagas": 0,
+      "horarios": [
+        {
+          "dia": "Quinta",
+          "inicio": "21:00",
+          "fim": "23:00",
+          "local": "L 107 DCC"
+        }
+      ]
+    },
+    {
+      "codigo": "DC5199",
+      "disciplina": "ALGORITMOS - PRÁTICA",
+      "turma": "J",
+      "docente": "LUCIANA BRUGIOLO GONCALVES",
+      "vagas": 0,
+      "horarios": [
+        {
+          "dia": "Terça",
+          "inicio": "08:00",
+          "fim": "10:00",
+          "local": "L 107 DCC"
+        }
+      ]
+    },
+    {
+      "codigo": "DC5199",
+      "disciplina": "ALGORITMOS - PRÁTICA",
+      "turma": "X",
+      "docente": "PEDRO HENRIQUE GASPARETTO LUGAO",
+      "vagas": 0,
+      "horarios": [
+        {
+          "dia": "Terça",
+          "inicio": "19:00",
+          "fim": "21:00",
+          "local": "L 107 DCC"
+        }
+      ]
+    },
+    {
+      "codigo": "DC5199",
+      "disciplina": "ALGORITMOS - PRÁTICA",
+      "turma": "Y",
+      "docente": "JOSE JERONIMO CAMATA",
+      "vagas": null,
+      "horarios": [
+        {
+          "dia": "Terça",
+          "inicio": "19:00",
+          "fim": "21:00",
+          "local": "LAB DCC 04"
+        }
+      ]
+    },
+    {
+      "codigo": "DC5200",
+      "disciplina": "ALGORITMOS II - PRÁTICA",
+      "turma": "A",
+      "docente": "LUCIANO JEREZ CHAVES",
+      "vagas": 0,
+      "horarios": [
+        {
+          "dia": "Segunda",
+          "inicio": "14:00",
+          "fim": "16:00",
+          "local": "L 107 DCC"
+        }
+      ]
+    },
+    {
+      "codigo": "DC5200",
+      "disciplina": "ALGORITMOS II - PRÁTICA",
+      "turma": "B",
+      "docente": "BARBARA DE MELO QUINTELA",
+      "vagas": 0,
+      "horarios": [
+        {
+          "dia": "Segunda",
+          "inicio": "14:00",
+          "fim": "16:00",
+          "local": "L 205 DCC"
+        }
+      ]
+    },
+    {
+      "codigo": "DC5200",
+      "disciplina": "ALGORITMOS II - PRÁTICA",
+      "turma": "C",
+      "docente": "MARCELO CANIATO RENHE",
+      "vagas": 0,
+      "horarios": [
+        {
+          "dia": "Segunda",
+          "inicio": "19:00",
+          "fim": "21:00",
+          "local": "L 107 DCC"
+        }
+      ]
+    },
+    {
+      "codigo": "DC5200",
+      "disciplina": "ALGORITMOS II - PRÁTICA",
+      "turma": "D",
+      "docente": "LUCIANO JEREZ CHAVES",
+      "vagas": 0,
+      "horarios": [
+        {
+          "dia": "Segunda",
+          "inicio": "19:00",
+          "fim": "21:00",
+          "local": "L 205 DCC"
+        }
+      ]
+    },
+    {
+      "codigo": "MAT013",
+      "disciplina": "MATEMÁTICA FINANCEIRA",
+      "turma": "A",
+      "docente": "LUIS FERNANDO CROCCO AFONSO",
+      "vagas": 0,
+      "horarios": [
+        {
+          "dia": "Terça",
+          "inicio": "16:00",
+          "fim": "18:00",
+          "local": "SECRETARIA"
+        },
+        {
+          "dia": "Quinta",
+          "inicio": "16:00",
+          "fim": "18:00",
+          "local": "SECRETARIA"
+        }
+      ]
+    },
+    {
+      "codigo": "MAT013",
+      "disciplina": "MATEMÁTICA FINANCEIRA",
+      "turma": "B",
+      "docente": "KENNEDY MARTINS PEDROSO, WILHELM PASSARELLA FREIRE",
+      "vagas": 2,
+      "horarios": [
+        {
+          "dia": "Terça",
+          "inicio": "21:00",
+          "fim": "23:00",
+          "local": "SECRETARIA"
+        },
+        {
+          "dia": "Quinta",
+          "inicio": "21:00",
+          "fim": "23:00",
+          "local": "SECRETARIA"
+        }
+      ]
+    },
+    {
+      "codigo": "MAT029",
+      "disciplina": "EQUAÇÕES DIFERENCIAIS I",
+      "turma": "A",
+      "docente": "JOANA DARC ANTONIA SANTOS DA CRUZ",
+      "vagas": 10,
+      "horarios": [
+        {
+          "dia": "Quarta",
+          "inicio": "10:00",
+          "fim": "12:00",
+          "local": "S.304"
+        },
+        {
+          "dia": "Sexta",
+          "inicio": "10:00",
+          "fim": "12:00",
+          "local": "S.304"
+        }
+      ]
+    },
+    {
+      "codigo": "MAT029",
+      "disciplina": "EQUAÇÕES DIFERENCIAIS I",
+      "turma": "B",
+      "docente": "ANDREY PUPASOV MAKSIMOV",
+      "vagas": 0,
+      "horarios": [
+        {
+          "dia": "Quarta",
+          "inicio": "10:00",
+          "fim": "12:00",
+          "local": "S.402"
+        },
+        {
+          "dia": "Sexta",
+          "inicio": "10:00",
+          "fim": "12:00",
+          "local": "S.402"
+        }
+      ]
+    },
+    {
+      "codigo": "MAT029",
+      "disciplina": "EQUAÇÕES DIFERENCIAIS I",
+      "turma": "C",
+      "docente": "HUGO DANILO FERNANDEZ SARE",
+      "vagas": 0,
+      "horarios": [
+        {
+          "dia": "Quarta",
+          "inicio": "16:00",
+          "fim": "18:00",
+          "local": "S.304"
+        },
+        {
+          "dia": "Sexta",
+          "inicio": "16:00",
+          "fim": "18:00",
+          "local": "S.304"
+        }
+      ]
+    },
+    {
+      "codigo": "MAT029",
+      "disciplina": "EQUAÇÕES DIFERENCIAIS I",
+      "turma": "D",
+      "docente": "LAURA SENOS LACERDA FERNANDEZ, REGIS VERISSIMO LAMAS DE OLIVEIRA",
+      "vagas": 4,
+      "horarios": [
+        {
+          "dia": "Quarta",
+          "inicio": "21:00",
+          "fim": "23:00",
+          "local": "S.401"
+        },
+        {
+          "dia": "Sexta",
+          "inicio": "19:00",
+          "fim": "21:00",
+          "local": "S.401"
+        }
+      ]
+    },
+    {
+      "codigo": "MAT143",
+      "disciplina": "INTRODUÇÃO À TEORIA DOS NÚMEROS",
+      "turma": "A",
+      "docente": "ROGERIO CASAGRANDE",
+      "vagas": 11,
+      "horarios": [
+        {
+          "dia": "Terça",
+          "inicio": "21:00",
+          "fim": "23:00",
+          "local": "S.210"
+        },
+        {
+          "dia": "Quinta",
+          "inicio": "21:00",
+          "fim": "23:00",
+          "local": "S.210"
+        }
+      ]
+    },
+    {
+      "codigo": "MAT154",
+      "disciplina": "CÁLCULO I",
+      "turma": "A",
+      "docente": "ANDRE ARBEX HALLACK",
+      "vagas": 0,
+      "horarios": [
+        {
+          "dia": "Quarta",
+          "inicio": "08:00",
+          "fim": "10:00",
+          "local": "S.301"
+        },
+        {
+          "dia": "Sexta",
+          "inicio": "08:00",
+          "fim": "10:00",
+          "local": "S.301"
+        }
+      ]
+    },
+    {
+      "codigo": "MAT154",
+      "disciplina": "CÁLCULO I",
+      "turma": "B",
+      "docente": "ALEXEI DERIGLAZOV",
+      "vagas": 0,
+      "horarios": [
+        {
+          "dia": "Quarta",
+          "inicio": "08:00",
+          "fim": "10:00",
+          "local": "S.302"
+        },
+        {
+          "dia": "Sexta",
+          "inicio": "08:00",
+          "fim": "10:00",
+          "local": "S.302"
+        }
+      ]
+    },
+    {
+      "codigo": "MAT154",
+      "disciplina": "CÁLCULO I",
+      "turma": "C",
+      "docente": "LAERCIO JOSE DOS SANTOS",
+      "vagas": 0,
+      "horarios": [
+        {
+          "dia": "Quarta",
+          "inicio": "14:00",
+          "fim": "16:00",
+          "local": "S.301"
+        },
+        {
+          "dia": "Sexta",
+          "inicio": "14:00",
+          "fim": "16:00",
+          "local": "S.301"
+        }
+      ]
+    },
+    {
+      "codigo": "MAT154",
+      "disciplina": "CÁLCULO I",
+      "turma": "D",
+      "docente": "BEATRIZ CASULARI DA MOTTA RIBEIRO",
+      "vagas": 0,
+      "horarios": [
+        {
+          "dia": "Quarta",
+          "inicio": "14:00",
+          "fim": "16:00",
+          "local": "S.302"
+        },
+        {
+          "dia": "Sexta",
+          "inicio": "14:00",
+          "fim": "16:00",
+          "local": "S.302"
+        }
+      ]
+    },
+    {
+      "codigo": "MAT154",
+      "disciplina": "CÁLCULO I",
+      "turma": "E",
+      "docente": "CARLOS ALBERTO SANTANA SOARES, KENNEDY MARTINS PEDROSO",
+      "vagas": 0,
+      "horarios": [
+        {
+          "dia": "Quarta",
+          "inicio": "19:00",
+          "fim": "21:00",
+          "local": "3404"
+        },
+        {
+          "dia": "Sexta",
+          "inicio": "21:00",
+          "fim": "23:00",
+          "local": "3404"
+        }
+      ]
+    },
+    {
+      "codigo": "MAT154",
+      "disciplina": "CÁLCULO I",
+      "turma": "F",
+      "docente": "JOSE BARBOSA GOMES",
+      "vagas": 0,
+      "horarios": [
+        {
+          "dia": "Quarta",
+          "inicio": "19:00",
+          "fim": "21:00",
+          "local": "S.301"
+        },
+        {
+          "dia": "Sexta",
+          "inicio": "21:00",
+          "fim": "23:00",
+          "local": "S.301"
+        }
+      ]
+    },
+    {
+      "codigo": "MAT154",
+      "disciplina": "CÁLCULO I",
+      "turma": "G",
+      "docente": "LUIZ FERNANDO DE OLIVEIRA FARIA",
+      "vagas": 0,
+      "horarios": [
+        {
+          "dia": "Quarta",
+          "inicio": "19:00",
+          "fim": "21:00",
+          "local": "S.302"
+        },
+        {
+          "dia": "Sexta",
+          "inicio": "21:00",
+          "fim": "23:00",
+          "local": "S.302"
+        }
+      ]
+    },
+    {
+      "codigo": "MAT155",
+      "disciplina": "GEOMETRIA ANALÍTICA E SISTEMAS LINEARES",
+      "turma": "A",
+      "docente": "NELSON DANTAS LOUZA JUNIOR",
+      "vagas": 0,
+      "horarios": [
+        {
+          "dia": "Quarta",
+          "inicio": "10:00",
+          "fim": "12:00",
+          "local": "S.301"
+        },
+        {
+          "dia": "Sexta",
+          "inicio": "10:00",
+          "fim": "12:00",
+          "local": "S.301"
+        }
+      ]
+    },
+    {
+      "codigo": "MAT155",
+      "disciplina": "GEOMETRIA ANALÍTICA E SISTEMAS LINEARES",
+      "turma": "B",
+      "docente": "ANA TÉRCIA MONTEIRO OLIVEIRA",
+      "vagas": 0,
+      "horarios": [
+        {
+          "dia": "Quarta",
+          "inicio": "10:00",
+          "fim": "12:00",
+          "local": "S.302"
+        },
+        {
+          "dia": "Sexta",
+          "inicio": "10:00",
+          "fim": "12:00",
+          "local": "S.302"
+        }
+      ]
+    },
+    {
+      "codigo": "MAT155",
+      "disciplina": "GEOMETRIA ANALÍTICA E SISTEMAS LINEARES",
+      "turma": "C",
+      "docente": "CRISTIANE DE ANDRADE MENDES",
+      "vagas": 0,
+      "horarios": [
+        {
+          "dia": "Quarta",
+          "inicio": "16:00",
+          "fim": "18:00",
+          "local": "S.301"
+        },
+        {
+          "dia": "Sexta",
+          "inicio": "16:00",
+          "fim": "18:00",
+          "local": "S.301"
+        }
+      ]
+    },
+    {
+      "codigo": "MAT155",
+      "disciplina": "GEOMETRIA ANALÍTICA E SISTEMAS LINEARES",
+      "turma": "D",
+      "docente": "ANA TÉRCIA MONTEIRO OLIVEIRA",
+      "vagas": 0,
+      "horarios": [
+        {
+          "dia": "Quarta",
+          "inicio": "16:00",
+          "fim": "18:00",
+          "local": "S.302"
+        },
+        {
+          "dia": "Sexta",
+          "inicio": "16:00",
+          "fim": "18:00",
+          "local": "S.302"
+        }
+      ]
+    },
+    {
+      "codigo": "MAT155",
+      "disciplina": "GEOMETRIA ANALÍTICA E SISTEMAS LINEARES",
+      "turma": "E",
+      "docente": "SERGIO GUILHERME DE ASSIS VASCONCELOS",
+      "vagas": 0,
+      "horarios": [
+        {
+          "dia": "Quarta",
+          "inicio": "21:00",
+          "fim": "23:00",
+          "local": "S.308"
+        },
+        {
+          "dia": "Sexta",
+          "inicio": "19:00",
+          "fim": "21:00",
+          "local": "S.308"
+        }
+      ]
+    },
+    {
+      "codigo": "MAT155",
+      "disciplina": "GEOMETRIA ANALÍTICA E SISTEMAS LINEARES",
+      "turma": "F",
+      "docente": "CRISTIANE DE ANDRADE MENDES",
+      "vagas": 0,
+      "horarios": [
+        {
+          "dia": "Quarta",
+          "inicio": "21:00",
+          "fim": "23:00",
+          "local": "S.301"
+        },
+        {
+          "dia": "Sexta",
+          "inicio": "19:00",
+          "fim": "21:00",
+          "local": "S.301"
+        }
+      ]
+    },
+    {
+      "codigo": "MAT155",
+      "disciplina": "GEOMETRIA ANALÍTICA E SISTEMAS LINEARES",
+      "turma": "G",
+      "docente": "REGINALDO BRAZ BATISTA",
+      "vagas": 0,
+      "horarios": [
+        {
+          "dia": "Quarta",
+          "inicio": "21:00",
+          "fim": "23:00",
+          "local": "S.302"
+        },
+        {
+          "dia": "Sexta",
+          "inicio": "19:00",
+          "fim": "21:00",
+          "local": "S.302"
+        }
+      ]
+    },
+    {
+      "codigo": "MAT156",
+      "disciplina": "CÁLCULO II",
+      "turma": "A",
+      "docente": "SOFIA CAROLINA DA COSTA MELO",
+      "vagas": 0,
+      "horarios": [
+        {
+          "dia": "Quarta",
+          "inicio": "08:00",
+          "fim": "10:00",
+          "local": "S.304"
+        },
+        {
+          "dia": "Sexta",
+          "inicio": "08:00",
+          "fim": "10:00",
+          "local": "S.304"
+        }
+      ]
+    },
+    {
+      "codigo": "MAT156",
+      "disciplina": "CÁLCULO II",
+      "turma": "B",
+      "docente": "FLAVIANA ANDREA RIBEIRO",
+      "vagas": 0,
+      "horarios": [
+        {
+          "dia": "Quarta",
+          "inicio": "08:00",
+          "fim": "10:00",
+          "local": "S.404"
+        },
+        {
+          "dia": "Sexta",
+          "inicio": "08:00",
+          "fim": "10:00",
+          "local": "S.404"
+        }
+      ]
+    },
+    {
+      "codigo": "MAT156",
+      "disciplina": "CÁLCULO II",
+      "turma": "C",
+      "docente": "FABIO RODRIGUES PEREIRA",
+      "vagas": 3,
+      "horarios": [
+        {
+          "dia": "Quarta",
+          "inicio": "14:00",
+          "fim": "16:00",
+          "local": "S.304"
+        },
+        {
+          "dia": "Sexta",
+          "inicio": "14:00",
+          "fim": "16:00",
+          "local": "S.304"
+        }
+      ]
+    },
+    {
+      "codigo": "MAT156",
+      "disciplina": "CÁLCULO II",
+      "turma": "D",
+      "docente": "FREDERICO SERCIO FEITOSA",
+      "vagas": 0,
+      "horarios": [
+        {
+          "dia": "Quarta",
+          "inicio": "14:00",
+          "fim": "16:00",
+          "local": "S.404"
+        },
+        {
+          "dia": "Sexta",
+          "inicio": "14:00",
+          "fim": "16:00",
+          "local": "S.404"
+        }
+      ]
+    },
+    {
+      "codigo": "MAT156",
+      "disciplina": "CÁLCULO II",
+      "turma": "E",
+      "docente": "MARCO ANTONIO ESCHER",
+      "vagas": 2,
+      "horarios": [
+        {
+          "dia": "Quarta",
+          "inicio": "19:00",
+          "fim": "21:00",
+          "local": "S.401"
+        },
+        {
+          "dia": "Sexta",
+          "inicio": "21:00",
+          "fim": "23:00",
+          "local": "S.401"
+        }
+      ]
+    },
+    {
+      "codigo": "MAT157",
+      "disciplina": "CÁLCULO III",
+      "turma": "A",
+      "docente": "ORESTES PIERMATEI FILHO",
+      "vagas": 0,
+      "horarios": [
+        {
+          "dia": "Quarta",
+          "inicio": "08:00",
+          "fim": "10:00",
+          "local": "S.401"
+        },
+        {
+          "dia": "Sexta",
+          "inicio": "08:00",
+          "fim": "10:00",
+          "local": "S.401"
+        }
+      ]
+    },
+    {
+      "codigo": "MAT157",
+      "disciplina": "CÁLCULO III",
+      "turma": "B",
+      "docente": "LUCY TIEMI TAKAHASHI",
+      "vagas": 0,
+      "horarios": [
+        {
+          "dia": "Quarta",
+          "inicio": "08:00",
+          "fim": "10:00",
+          "local": "S.402"
+        },
+        {
+          "dia": "Sexta",
+          "inicio": "08:00",
+          "fim": "10:00",
+          "local": "S.402"
+        }
+      ]
+    },
+    {
+      "codigo": "MAT157",
+      "disciplina": "CÁLCULO III",
+      "turma": "C",
+      "docente": "LUCY TIEMI TAKAHASHI",
+      "vagas": 5,
+      "horarios": [
+        {
+          "dia": "Quarta",
+          "inicio": "14:00",
+          "fim": "16:00",
+          "local": "S.401"
+        },
+        {
+          "dia": "Sexta",
+          "inicio": "14:00",
+          "fim": "16:00",
+          "local": "S.401"
+        }
+      ]
+    },
+    {
+      "codigo": "MAT157",
+      "disciplina": "CÁLCULO III",
+      "turma": "D",
+      "docente": "ORESTES PIERMATEI FILHO",
+      "vagas": 0,
+      "horarios": [
+        {
+          "dia": "Quarta",
+          "inicio": "14:00",
+          "fim": "16:00",
+          "local": "S.402"
+        },
+        {
+          "dia": "Sexta",
+          "inicio": "14:00",
+          "fim": "16:00",
+          "local": "S.402"
+        }
+      ]
+    },
+    {
+      "codigo": "MAT157",
+      "disciplina": "CÁLCULO III",
+      "turma": "E",
+      "docente": "REGIS VERISSIMO LAMAS DE OLIVEIRA",
+      "vagas": 3,
+      "horarios": [
+        {
+          "dia": "Quarta",
+          "inicio": "19:00",
+          "fim": "21:00",
+          "local": "S.402"
+        },
+        {
+          "dia": "Sexta",
+          "inicio": "21:00",
+          "fim": "23:00",
+          "local": "S.402"
+        }
+      ]
+    },
+    {
+      "codigo": "MAT158",
+      "disciplina": "ÁLGEBRA LINEAR",
+      "turma": "A",
+      "docente": "ANDRE ARBEX HALLACK",
+      "vagas": 0,
+      "horarios": [
+        {
+          "dia": "Quarta",
+          "inicio": "10:00",
+          "fim": "12:00",
+          "local": "S.404"
+        },
+        {
+          "dia": "Sexta",
+          "inicio": "10:00",
+          "fim": "12:00",
+          "local": "S.404"
+        }
+      ]
+    },
+    {
+      "codigo": "MAT158",
+      "disciplina": "ÁLGEBRA LINEAR",
+      "turma": "B",
+      "docente": "ANDRE ARBEX HALLACK",
+      "vagas": 8,
+      "horarios": [
+        {
+          "dia": "Terça",
+          "inicio": "10:00",
+          "fim": "12:00",
+          "local": "S.308"
+        },
+        {
+          "dia": "Quinta",
+          "inicio": "10:00",
+          "fim": "12:00",
+          "local": "S.308"
+        }
+      ]
+    },
+    {
+      "codigo": "MAT158",
+      "disciplina": "ÁLGEBRA LINEAR",
+      "turma": "C",
+      "docente": "KENNEDY MARTINS PEDROSO",
+      "vagas": 0,
+      "horarios": [
+        {
+          "dia": "Quarta",
+          "inicio": "16:00",
+          "fim": "18:00",
+          "local": "S.404"
+        },
+        {
+          "dia": "Sexta",
+          "inicio": "16:00",
+          "fim": "18:00",
+          "local": "S.404"
+        }
+      ]
+    },
+    {
+      "codigo": "MAT158",
+      "disciplina": "ÁLGEBRA LINEAR",
+      "turma": "D",
+      "docente": "REGIS VERISSIMO LAMAS DE OLIVEIRA",
+      "vagas": 2,
+      "horarios": [
+        {
+          "dia": "Terça",
+          "inicio": "21:00",
+          "fim": "23:00",
+          "local": "S.114"
+        },
+        {
+          "dia": "Sexta",
+          "inicio": "19:00",
+          "fim": "21:00",
+          "local": "S.114"
+        }
+      ]
+    },
+    {
+      "codigo": "FIS073",
+      "disciplina": "FÍSICA I",
+      "turma": "A",
+      "docente": "FERNANDO SATO",
+      "vagas": 0,
+      "horarios": [
+        {
+          "dia": "Terça",
+          "inicio": "08:00",
+          "fim": "10:00",
+          "local": "S.301"
+        },
+        {
+          "dia": "Quinta",
+          "inicio": "08:00",
+          "fim": "10:00",
+          "local": "S.301"
+        }
+      ]
+    },
+    {
+      "codigo": "FIS073",
+      "disciplina": "FÍSICA I",
+      "turma": "B",
+      "docente": "FERNANDO SATO, INDHIRA OLIVEIRA MACIEL",
+      "vagas": 12,
+      "horarios": [
+        {
+          "dia": "Terça",
+          "inicio": "08:00",
+          "fim": "10:00",
+          "local": "S.302"
+        },
+        {
+          "dia": "Quinta",
+          "inicio": "08:00",
+          "fim": "10:00",
+          "local": "S.302"
+        }
+      ]
+    },
+    {
+      "codigo": "FIS073",
+      "disciplina": "FÍSICA I",
+      "turma": "C",
+      "docente": "FERNANDO SATO, NILSEIA APARECIDA BARBOSA",
+      "vagas": 0,
+      "horarios": [
+        {
+          "dia": "Terça",
+          "inicio": "08:00",
+          "fim": "10:00",
+          "local": "S.304"
+        },
+        {
+          "dia": "Quinta",
+          "inicio": "08:00",
+          "fim": "10:00",
+          "local": "S.304"
+        }
+      ]
+    },
+    {
+      "codigo": "FIS073",
+      "disciplina": "FÍSICA I",
+      "turma": "D",
+      "docente": "FERNANDO SATO, PABLO ZIMMERMANN COURA",
+      "vagas": 0,
+      "horarios": [
+        {
+          "dia": "Terça",
+          "inicio": "14:00",
+          "fim": "16:00",
+          "local": "S.404"
+        },
+        {
+          "dia": "Quinta",
+          "inicio": "14:00",
+          "fim": "16:00",
+          "local": "S.404"
+        }
+      ]
+    },
+    {
+      "codigo": "FIS073",
+      "disciplina": "FÍSICA I",
+      "turma": "E",
+      "docente": "FERNANDO SATO, GUILHERME DE BERREDO PEIXOTO",
+      "vagas": 0,
+      "horarios": [
+        {
+          "dia": "Terça",
+          "inicio": "14:00",
+          "fim": "16:00",
+          "local": "S.302"
+        },
+        {
+          "dia": "Quinta",
+          "inicio": "14:00",
+          "fim": "16:00",
+          "local": "S.302"
+        }
+      ]
+    },
+    {
+      "codigo": "FIS073",
+      "disciplina": "FÍSICA I",
+      "turma": "F",
+      "docente": "FERNANDO SATO, SOCRATES DE OLIVEIRA DANTAS",
+      "vagas": 0,
+      "horarios": [
+        {
+          "dia": "Terça",
+          "inicio": "14:00",
+          "fim": "16:00",
+          "local": "S.304"
+        },
+        {
+          "dia": "Quinta",
+          "inicio": "14:00",
+          "fim": "16:00",
+          "local": "S.304"
+        }
+      ]
+    },
+    {
+      "codigo": "FIS073",
+      "disciplina": "FÍSICA I",
+      "turma": "G",
+      "docente": "ALBERT CARLO RODRIGUES MENDES, FERNANDO SATO",
+      "vagas": 0,
+      "horarios": [
+        {
+          "dia": "Terça",
+          "inicio": "19:00",
+          "fim": "21:00",
+          "local": "S.304"
+        },
+        {
+          "dia": "Quinta",
+          "inicio": "19:00",
+          "fim": "21:00",
+          "local": "S.304"
+        }
+      ]
+    },
+    {
+      "codigo": "FIS074",
+      "disciplina": "FÍSICA II",
+      "turma": "A",
+      "docente": "WALLON ANDERSON TADAIESKY NOGUEIRA",
+      "vagas": 3,
+      "horarios": [
+        {
+          "dia": "Terça",
+          "inicio": "08:00",
+          "fim": "10:00",
+          "local": "S.402"
+        },
+        {
+          "dia": "Quinta",
+          "inicio": "08:00",
+          "fim": "10:00",
+          "local": "S.402"
+        }
+      ]
+    },
+    {
+      "codigo": "FIS074",
+      "disciplina": "FÍSICA II",
+      "turma": "C",
+      "docente": "WALLON ANDERSON TADAIESKY NOGUEIRA, WILSON DE SOUZA MELO",
+      "vagas": 0,
+      "horarios": [
+        {
+          "dia": "Terça",
+          "inicio": "14:00",
+          "fim": "16:00",
+          "local": "S.402"
+        },
+        {
+          "dia": "Quinta",
+          "inicio": "14:00",
+          "fim": "16:00",
+          "local": "S.402"
+        }
+      ]
+    },
+    {
+      "codigo": "FIS074",
+      "disciplina": "FÍSICA II",
+      "turma": "D",
+      "docente": "NILSEIA APARECIDA BARBOSA, WALLON ANDERSON TADAIESKY NOGUEIRA",
+      "vagas": 0,
+      "horarios": [
+        {
+          "dia": "Terça",
+          "inicio": "19:00",
+          "fim": "21:00",
+          "local": "S.404"
+        },
+        {
+          "dia": "Quinta",
+          "inicio": "19:00",
+          "fim": "21:00",
+          "local": "S.404"
+        }
+      ]
+    },
+    {
+      "codigo": "FIS075",
+      "disciplina": "FISICA III",
+      "turma": "A",
+      "docente": "INDHIRA OLIVEIRA MACIEL, SOCRATES DE OLIVEIRA DANTAS",
+      "vagas": 8,
+      "horarios": [
+        {
+          "dia": "Terça",
+          "inicio": "08:00",
+          "fim": "10:00",
+          "local": "S.404"
+        },
+        {
+          "dia": "Quinta",
+          "inicio": "08:00",
+          "fim": "10:00",
+          "local": "S.404"
+        }
+      ]
+    },
+    {
+      "codigo": "FIS075",
+      "disciplina": "FISICA III",
+      "turma": "B",
+      "docente": "INDHIRA OLIVEIRA MACIEL",
+      "vagas": 0,
+      "horarios": [
+        {
+          "dia": "Terça",
+          "inicio": "14:00",
+          "fim": "16:00",
+          "local": "S.308"
+        },
+        {
+          "dia": "Quinta",
+          "inicio": "14:00",
+          "fim": "16:00",
+          "local": "S.308"
+        }
+      ]
+    },
+    {
+      "codigo": "FIS075",
+      "disciplina": "FISICA III",
+      "turma": "C",
+      "docente": "INDHIRA OLIVEIRA MACIEL, JHONNY ANDRES AGUDELO RUIZ",
+      "vagas": 2,
+      "horarios": [
+        {
+          "dia": "Terça",
+          "inicio": "19:00",
+          "fim": "21:00",
+          "local": "S.309"
+        },
+        {
+          "dia": "Quinta",
+          "inicio": "19:00",
+          "fim": "21:00",
+          "local": "S.309"
+        }
+      ]
+    },
+    {
+      "codigo": "FIS077",
+      "disciplina": "LABORATÓRIO DE FÍSICA I",
+      "turma": "A",
+      "docente": "JOSE ROBERTO TAGLIATI",
+      "vagas": 8,
+      "horarios": [
+        {
+          "dia": "Segunda",
+          "inicio": "08:00",
+          "fim": "10:00",
+          "local": "L 103 FÍS"
+        }
+      ]
+    },
+    {
+      "codigo": "FIS077",
+      "disciplina": "LABORATÓRIO DE FÍSICA I",
+      "turma": "B",
+      "docente": "JOSE ROBERTO TAGLIATI",
+      "vagas": 0,
+      "horarios": [
+        {
+          "dia": "Segunda",
+          "inicio": "10:00",
+          "fim": "12:00",
+          "local": "L 103 FÍS"
+        }
+      ]
+    },
+    {
+      "codigo": "FIS077",
+      "disciplina": "LABORATÓRIO DE FÍSICA I",
+      "turma": "C",
+      "docente": "DANIEL VASCONCELOS PAZZINI MASSOTE, JOSE ROBERTO TAGLIATI, ROBERTO ROSAS PINHO",
+      "vagas": 0,
+      "horarios": [
+        {
+          "dia": "Segunda",
+          "inicio": "14:00",
+          "fim": "16:00",
+          "local": "L 103 FÍS"
+        }
+      ]
+    },
+    {
+      "codigo": "FIS077",
+      "disciplina": "LABORATÓRIO DE FÍSICA I",
+      "turma": "D",
+      "docente": "DANIEL VASCONCELOS PAZZINI MASSOTE, JOSE ROBERTO TAGLIATI, ROBERTO ROSAS PINHO",
+      "vagas": 0,
+      "horarios": [
+        {
+          "dia": "Segunda",
+          "inicio": "16:00",
+          "fim": "18:00",
+          "local": "L 103 FÍS"
+        }
+      ]
+    },
+    {
+      "codigo": "FIS077",
+      "disciplina": "LABORATÓRIO DE FÍSICA I",
+      "turma": "E",
+      "docente": "CRISTIANO LEGNANI, JOSE ROBERTO TAGLIATI",
+      "vagas": 0,
+      "horarios": [
+        {
+          "dia": "Segunda",
+          "inicio": "19:00",
+          "fim": "21:00",
+          "local": "L 103 FÍS"
+        }
+      ]
+    },
+    {
+      "codigo": "FIS077",
+      "disciplina": "LABORATÓRIO DE FÍSICA I",
+      "turma": "F",
+      "docente": "ALBERT CARLO RODRIGUES MENDES, JOSE ROBERTO TAGLIATI",
+      "vagas": 0,
+      "horarios": [
+        {
+          "dia": "Terça",
+          "inicio": "08:00",
+          "fim": "10:00",
+          "local": "L 103 FÍS"
+        }
+      ]
+    },
+    {
+      "codigo": "FIS077",
+      "disciplina": "LABORATÓRIO DE FÍSICA I",
+      "turma": "G",
+      "docente": "ALBERT CARLO RODRIGUES MENDES, JOSE ROBERTO TAGLIATI",
+      "vagas": 0,
+      "horarios": [
+        {
+          "dia": "Terça",
+          "inicio": "10:00",
+          "fim": "12:00",
+          "local": "L 103 FÍS"
+        }
+      ]
+    },
+    {
+      "codigo": "FIS077",
+      "disciplina": "LABORATÓRIO DE FÍSICA I",
+      "turma": "H",
+      "docente": "JHONNY ANDRES AGUDELO RUIZ, JOSE ROBERTO TAGLIATI",
+      "vagas": 0,
+      "horarios": [
+        {
+          "dia": "Terça",
+          "inicio": "14:00",
+          "fim": "16:00",
+          "local": "L 103 FÍS"
+        }
+      ]
+    },
+    {
+      "codigo": "FIS077",
+      "disciplina": "LABORATÓRIO DE FÍSICA I",
+      "turma": "I",
+      "docente": "JHONNY ANDRES AGUDELO RUIZ, JOSE ROBERTO TAGLIATI",
+      "vagas": 0,
+      "horarios": [
+        {
+          "dia": "Quarta",
+          "inicio": "21:00",
+          "fim": "23:00",
+          "local": "L 103 FÍS"
+        }
+      ]
+    },
+    {
+      "codigo": "FIS077",
+      "disciplina": "LABORATÓRIO DE FÍSICA I",
+      "turma": "J",
+      "docente": "JOSE ROBERTO TAGLIATI, TIAGO GARCIA RIBEIRO",
+      "vagas": 0,
+      "horarios": [
+        {
+          "dia": "Quinta",
+          "inicio": "08:00",
+          "fim": "10:00",
+          "local": "L 103 FÍS"
+        }
+      ]
+    },
+    {
+      "codigo": "FIS077",
+      "disciplina": "LABORATÓRIO DE FÍSICA I",
+      "turma": "K",
+      "docente": "DANIEL VASCONCELOS PAZZINI MASSOTE, JOSE ROBERTO TAGLIATI",
+      "vagas": 0,
+      "horarios": [
+        {
+          "dia": "Quinta",
+          "inicio": "10:00",
+          "fim": "12:00",
+          "local": "L 103 FÍS"
+        }
+      ]
+    },
+    {
+      "codigo": "FIS077",
+      "disciplina": "LABORATÓRIO DE FÍSICA I",
+      "turma": "L",
+      "docente": "JOSE ROBERTO TAGLIATI, TIAGO GARCIA RIBEIRO",
+      "vagas": 0,
+      "horarios": [
+        {
+          "dia": "Quinta",
+          "inicio": "14:00",
+          "fim": "16:00",
+          "local": "L 103 FÍS"
+        }
+      ]
+    },
+    {
+      "codigo": "FIS077",
+      "disciplina": "LABORATÓRIO DE FÍSICA I",
+      "turma": "M",
+      "docente": "JOSE ROBERTO TAGLIATI, SIMPLICIANO CASTARDELLI DOS REIS",
+      "vagas": 0,
+      "horarios": [
+        {
+          "dia": "Quinta",
+          "inicio": "16:00",
+          "fim": "18:00",
+          "local": "L 103 FÍS"
+        }
+      ]
+    },
+    {
+      "codigo": "FIS077",
+      "disciplina": "LABORATÓRIO DE FÍSICA I",
+      "turma": "N",
+      "docente": "JOSE ROBERTO TAGLIATI, RODRIGO ALVES DIAS",
+      "vagas": 0,
+      "horarios": [
+        {
+          "dia": "Quinta",
+          "inicio": "18:00",
+          "fim": "20:00",
+          "local": "L 103 FÍS"
+        }
+      ]
+    },
+    {
+      "codigo": "FIS077",
+      "disciplina": "LABORATÓRIO DE FÍSICA I",
+      "turma": "O",
+      "docente": "JOSE ROBERTO TAGLIATI, TIAGO GARCIA RIBEIRO",
+      "vagas": 0,
+      "horarios": [
+        {
+          "dia": "Sexta",
+          "inicio": "08:00",
+          "fim": "10:00",
+          "local": "L 103 FÍS"
+        }
+      ]
+    },
+    {
+      "codigo": "FIS077",
+      "disciplina": "LABORATÓRIO DE FÍSICA I",
+      "turma": "P",
+      "docente": "JOSE ROBERTO TAGLIATI, SIMPLICIANO CASTARDELLI DOS REIS",
+      "vagas": 4,
+      "horarios": [
+        {
+          "dia": "Sexta",
+          "inicio": "10:00",
+          "fim": "12:00",
+          "local": "L 103 FÍS"
+        }
+      ]
+    },
+    {
+      "codigo": "FIS122",
+      "disciplina": "LABORATÓRIO DE INTRODUÇÃO ÀS CIÊNCIAS FÍSICAS",
+      "turma": "A",
+      "docente": "IVAN FERREIRA DOS SANTOS, ZELIA MARIA DA COSTA LUDWIG",
+      "vagas": 0,
+      "horarios": [
+        {
+          "dia": "Terça",
+          "inicio": "19:00",
+          "fim": "21:00",
+          "local": "L 103 FÍS"
+        }
+      ]
+    },
+    {
+      "codigo": "FIS122",
+      "disciplina": "LABORATÓRIO DE INTRODUÇÃO ÀS CIÊNCIAS FÍSICAS",
+      "turma": "B",
+      "docente": "IVAN FERREIRA DOS SANTOS, ZELIA MARIA DA COSTA LUDWIG",
+      "vagas": 0,
+      "horarios": [
+        {
+          "dia": "Terça",
+          "inicio": "21:00",
+          "fim": "23:00",
+          "local": "L 103 FÍS"
+        }
+      ]
+    },
+    {
+      "codigo": "FIS122",
+      "disciplina": "LABORATÓRIO DE INTRODUÇÃO ÀS CIÊNCIAS FÍSICAS",
+      "turma": "C",
+      "docente": "IVAN FERREIRA DOS SANTOS, NILSEIA APARECIDA BARBOSA",
+      "vagas": 0,
+      "horarios": [
+        {
+          "dia": "Quarta",
+          "inicio": "08:00",
+          "fim": "10:00",
+          "local": "L 103 FÍS"
+        }
+      ]
+    },
+    {
+      "codigo": "FIS122",
+      "disciplina": "LABORATÓRIO DE INTRODUÇÃO ÀS CIÊNCIAS FÍSICAS",
+      "turma": "D",
+      "docente": "IVAN FERREIRA DOS SANTOS, NILSEIA APARECIDA BARBOSA",
+      "vagas": 0,
+      "horarios": [
+        {
+          "dia": "Quarta",
+          "inicio": "10:00",
+          "fim": "12:00",
+          "local": "L 103 FÍS"
+        }
+      ]
+    },
+    {
+      "codigo": "FIS122",
+      "disciplina": "LABORATÓRIO DE INTRODUÇÃO ÀS CIÊNCIAS FÍSICAS",
+      "turma": "E",
+      "docente": "IVAN FERREIRA DOS SANTOS",
+      "vagas": 0,
+      "horarios": [
+        {
+          "dia": "Quarta",
+          "inicio": "14:00",
+          "fim": "16:00",
+          "local": "L 103 FÍS"
+        }
+      ]
+    },
+    {
+      "codigo": "FIS122",
+      "disciplina": "LABORATÓRIO DE INTRODUÇÃO ÀS CIÊNCIAS FÍSICAS",
+      "turma": "F",
+      "docente": "IVAN FERREIRA DOS SANTOS",
+      "vagas": 0,
+      "horarios": [
+        {
+          "dia": "Quarta",
+          "inicio": "16:00",
+          "fim": "18:00",
+          "local": "L 103 FÍS"
+        }
+      ]
+    },
+    {
+      "codigo": "FIS122",
+      "disciplina": "LABORATÓRIO DE INTRODUÇÃO ÀS CIÊNCIAS FÍSICAS",
+      "turma": "G",
+      "docente": "IVAN FERREIRA DOS SANTOS, RAONY ANTONIO DE ALMEIDA AMORIM",
+      "vagas": 3,
+      "horarios": [
+        {
+          "dia": "Quarta",
+          "inicio": "18:00",
+          "fim": "20:00",
+          "local": "L 103 FÍS"
+        }
+      ]
+    },
+    {
+      "codigo": "QUI125",
+      "disciplina": "QUÍMICA FUNDAMENTAL",
+      "turma": "A",
+      "docente": "BARBARA LUCIA DE ALMEIDA",
+      "vagas": 3,
+      "horarios": [
+        {
+          "dia": "Segunda",
+          "inicio": "10:00",
+          "fim": "12:00",
+          "local": "S.402"
+        },
+        {
+          "dia": "Quinta",
+          "inicio": "10:00",
+          "fim": "12:00",
+          "local": "S.402"
+        }
+      ]
+    },
+    {
+      "codigo": "QUI125",
+      "disciplina": "QUÍMICA FUNDAMENTAL",
+      "turma": "B",
+      "docente": "MAURICIO ANTONIO PEREIRA DA SILVA",
+      "vagas": 0,
+      "horarios": [
+        {
+          "dia": "Segunda",
+          "inicio": "10:00",
+          "fim": "12:00",
+          "local": "S.404"
+        },
+        {
+          "dia": "Quinta",
+          "inicio": "10:00",
+          "fim": "12:00",
+          "local": "S.404"
+        }
+      ]
+    },
+    {
+      "codigo": "QUI125",
+      "disciplina": "QUÍMICA FUNDAMENTAL",
+      "turma": "C",
+      "docente": "MAURICIO ANTONIO PEREIRA DA SILVA",
+      "vagas": 0,
+      "horarios": [
+        {
+          "dia": "Segunda",
+          "inicio": "16:00",
+          "fim": "18:00",
+          "local": "S.402"
+        },
+        {
+          "dia": "Quinta",
+          "inicio": "16:00",
+          "fim": "18:00",
+          "local": "S.402"
+        }
+      ]
+    },
+    {
+      "codigo": "QUI125",
+      "disciplina": "QUÍMICA FUNDAMENTAL",
+      "turma": "D",
+      "docente": "WAGNER DE ASSIS ALVES",
+      "vagas": 3,
+      "horarios": [
+        {
+          "dia": "Segunda",
+          "inicio": "16:00",
+          "fim": "18:00",
+          "local": "S.404"
+        },
+        {
+          "dia": "Quinta",
+          "inicio": "16:00",
+          "fim": "18:00",
+          "local": "S.404"
+        }
+      ]
+    },
+    {
+      "codigo": "QUI125",
+      "disciplina": "QUÍMICA FUNDAMENTAL",
+      "turma": "E",
+      "docente": "BRUNO HENRIQUE VILSINSKI",
+      "vagas": 0,
+      "horarios": [
+        {
+          "dia": "Segunda",
+          "inicio": "21:00",
+          "fim": "23:00",
+          "local": "S.114"
+        },
+        {
+          "dia": "Quinta",
+          "inicio": "21:00",
+          "fim": "23:00",
+          "local": "S.114"
+        }
+      ]
+    },
+    {
+      "codigo": "QUI126",
+      "disciplina": "LABORATÓRIO DE QUÍMICA",
+      "turma": "A",
+      "docente": "WAGNER DE ASSIS ALVES",
+      "vagas": 0,
+      "horarios": [
+        {
+          "dia": "Terça",
+          "inicio": "08:00",
+          "fim": "10:00",
+          "local": "L 203 QUÍ"
+        }
+      ]
+    },
+    {
+      "codigo": "QUI126",
+      "disciplina": "LABORATÓRIO DE QUÍMICA",
+      "turma": "B",
+      "docente": "MONICA DE LOURDES DE ARAUJO SILVA",
+      "vagas": 0,
+      "horarios": [
+        {
+          "dia": "Terça",
+          "inicio": "10:00",
+          "fim": "12:00",
+          "local": "L 203 QUÍ"
+        }
+      ]
+    },
+    {
+      "codigo": "QUI126",
+      "disciplina": "LABORATÓRIO DE QUÍMICA",
+      "turma": "C",
+      "docente": "MONICA DE LOURDES DE ARAUJO SILVA",
+      "vagas": 0,
+      "horarios": [
+        {
+          "dia": "Terça",
+          "inicio": "14:00",
+          "fim": "16:00",
+          "local": "L 203 QUÍ"
+        }
+      ]
+    },
+    {
+      "codigo": "QUI126",
+      "disciplina": "LABORATÓRIO DE QUÍMICA",
+      "turma": "D",
+      "docente": "WAGNER DE ASSIS ALVES",
+      "vagas": 0,
+      "horarios": [
+        {
+          "dia": "Terça",
+          "inicio": "16:00",
+          "fim": "18:00",
+          "local": "L 203 QUÍ"
+        }
+      ]
+    },
+    {
+      "codigo": "QUI126",
+      "disciplina": "LABORATÓRIO DE QUÍMICA",
+      "turma": "E",
+      "docente": "ALINE LUCIANO FILGUEIRAS",
+      "vagas": 0,
+      "horarios": [
+        {
+          "dia": "Terça",
+          "inicio": "19:00",
+          "fim": "21:00",
+          "local": "L 203 QUÍ"
+        }
+      ]
+    },
+    {
+      "codigo": "QUI126",
+      "disciplina": "LABORATÓRIO DE QUÍMICA",
+      "turma": "F",
+      "docente": "ALINE LUCIANO FILGUEIRAS",
+      "vagas": 0,
+      "horarios": [
+        {
+          "dia": "Terça",
+          "inicio": "21:00",
+          "fim": "23:00",
+          "local": "L 203 QUÍ"
+        }
+      ]
+    },
+    {
+      "codigo": "QUI126",
+      "disciplina": "LABORATÓRIO DE QUÍMICA",
+      "turma": "G",
+      "docente": "JOSE EUGENIO DE JESUS CARDOSO GRAUDO",
+      "vagas": 0,
+      "horarios": [
+        {
+          "dia": "Quinta",
+          "inicio": "16:00",
+          "fim": "18:00",
+          "local": "L 203 QUÍ"
+        }
+      ]
+    },
+    {
+      "codigo": "QUI126",
+      "disciplina": "LABORATÓRIO DE QUÍMICA",
+      "turma": "H",
+      "docente": "JOSE EUGENIO DE JESUS CARDOSO GRAUDO",
+      "vagas": 3,
+      "horarios": [
+        {
+          "dia": "Quinta",
+          "inicio": "19:00",
+          "fim": "21:00",
+          "local": "L 203 QUÍ"
+        }
+      ]
+    },
+    {
+      "codigo": "QUI168",
+      "disciplina": "LABORATÓRIO DE TRANSFORMAÇÕES QUÍMICAS",
+      "turma": "A",
+      "docente": "MONICA DE LOURDES DE ARAUJO SILVA",
+      "vagas": 0,
+      "horarios": [
+        {
+          "dia": "Segunda",
+          "inicio": "08:00",
+          "fim": "10:00",
+          "local": "L 203 QUÍ"
+        }
+      ]
+    },
+    {
+      "codigo": "QUI168",
+      "disciplina": "LABORATÓRIO DE TRANSFORMAÇÕES QUÍMICAS",
+      "turma": "B",
+      "docente": "MONICA DE LOURDES DE ARAUJO SILVA",
+      "vagas": 5,
+      "horarios": [
+        {
+          "dia": "Segunda",
+          "inicio": "10:00",
+          "fim": "12:00",
+          "local": "L 203 QUÍ"
+        }
+      ]
+    },
+    {
+      "codigo": "QUI168",
+      "disciplina": "LABORATÓRIO DE TRANSFORMAÇÕES QUÍMICAS",
+      "turma": "C",
+      "docente": "MARIBEL COROMOTO NAVARRO ACOSTA",
+      "vagas": 0,
+      "horarios": [
+        {
+          "dia": "Segunda",
+          "inicio": "14:00",
+          "fim": "16:00",
+          "local": "L 203 QUÍ"
+        }
+      ]
+    },
+    {
+      "codigo": "QUI168",
+      "disciplina": "LABORATÓRIO DE TRANSFORMAÇÕES QUÍMICAS",
+      "turma": "D",
+      "docente": "FLAVIA CAVALIERI MACHADO",
+      "vagas": 0,
+      "horarios": [
+        {
+          "dia": "Segunda",
+          "inicio": "16:00",
+          "fim": "18:00",
+          "local": "L 203 QUÍ"
+        }
+      ]
+    },
+    {
+      "codigo": "QUI168",
+      "disciplina": "LABORATÓRIO DE TRANSFORMAÇÕES QUÍMICAS",
+      "turma": "E",
+      "docente": "FLAVIA CAVALIERI MACHADO",
+      "vagas": 0,
+      "horarios": [
+        {
+          "dia": "Segunda",
+          "inicio": "19:00",
+          "fim": "21:00",
+          "local": "L 203 QUÍ"
+        }
+      ]
+    },
+    {
+      "codigo": "QUI168",
+      "disciplina": "LABORATÓRIO DE TRANSFORMAÇÕES QUÍMICAS",
+      "turma": "F",
+      "docente": "JOSE EUGENIO DE JESUS CARDOSO GRAUDO",
+      "vagas": 0,
+      "horarios": [
+        {
+          "dia": "Quarta",
+          "inicio": "08:00",
+          "fim": "10:00",
+          "local": "L 203 QUÍ"
+        }
+      ]
+    },
+    {
+      "codigo": "QUI168",
+      "disciplina": "LABORATÓRIO DE TRANSFORMAÇÕES QUÍMICAS",
+      "turma": "G",
+      "docente": "MARIBEL COROMOTO NAVARRO ACOSTA",
+      "vagas": 0,
+      "horarios": [
+        {
+          "dia": "Quarta",
+          "inicio": "10:00",
+          "fim": "12:00",
+          "local": "L 203 QUÍ"
+        }
+      ]
+    },
+    {
+      "codigo": "QUI168",
+      "disciplina": "LABORATÓRIO DE TRANSFORMAÇÕES QUÍMICAS",
+      "turma": "H",
+      "docente": "MARIBEL COROMOTO NAVARRO ACOSTA",
+      "vagas": 0,
+      "horarios": [
+        {
+          "dia": "Quarta",
+          "inicio": "14:00",
+          "fim": "16:00",
+          "local": "L 203 QUÍ"
+        }
+      ]
+    },
+    {
+      "codigo": "QUI168",
+      "disciplina": "LABORATÓRIO DE TRANSFORMAÇÕES QUÍMICAS",
+      "turma": "I",
+      "docente": "FLAVIA CAVALIERI MACHADO",
+      "vagas": 0,
+      "horarios": [
+        {
+          "dia": "Quarta",
+          "inicio": "16:00",
+          "fim": "18:00",
+          "local": "L 203 QUÍ"
+        }
+      ]
+    },
+    {
+      "codigo": "QUI168",
+      "disciplina": "LABORATÓRIO DE TRANSFORMAÇÕES QUÍMICAS",
+      "turma": "J",
+      "docente": "JORGE LUIZ SONEGO MILANI",
+      "vagas": 2,
+      "horarios": [
+        {
+          "dia": "Quarta",
+          "inicio": "19:00",
+          "fim": "21:00",
+          "local": "L 203 QUÍ"
+        }
+      ]
+    },
+    {
+      "codigo": "QUI168",
+      "disciplina": "LABORATÓRIO DE TRANSFORMAÇÕES QUÍMICAS",
+      "turma": "K",
+      "docente": "JORGE LUIZ SONEGO MILANI",
+      "vagas": 0,
+      "horarios": [
+        {
+          "dia": "Quinta",
+          "inicio": "08:00",
+          "fim": "10:00",
+          "local": "L 203 QUÍ"
+        }
+      ]
+    },
+    {
+      "codigo": "EST028",
+      "disciplina": "INTRODUÇÃO À ESTATÍSTICA",
+      "turma": "A",
+      "docente": "ANGELA MELLO COELHO",
+      "vagas": 0,
+      "horarios": [
+        {
+          "dia": "Terça",
+          "inicio": "10:00",
+          "fim": "12:00",
+          "local": "S.301"
+        },
+        {
+          "dia": "Quinta",
+          "inicio": "10:00",
+          "fim": "12:00",
+          "local": "S.301"
+        }
+      ]
+    },
+    {
+      "codigo": "EST028",
+      "disciplina": "INTRODUÇÃO À ESTATÍSTICA",
+      "turma": "B",
+      "docente": "GUSTAVO DE CARVALHO LANA",
+      "vagas": 0,
+      "horarios": [
+        {
+          "dia": "Terça",
+          "inicio": "10:00",
+          "fim": "12:00",
+          "local": "S.302"
+        },
+        {
+          "dia": "Quinta",
+          "inicio": "10:00",
+          "fim": "12:00",
+          "local": "S.302"
+        }
+      ]
+    },
+    {
+      "codigo": "EST028",
+      "disciplina": "INTRODUÇÃO À ESTATÍSTICA",
+      "turma": "C",
+      "docente": "AUGUSTO CARVALHO SOUZA",
+      "vagas": 0,
+      "horarios": [
+        {
+          "dia": "Terça",
+          "inicio": "10:00",
+          "fim": "12:00",
+          "local": "S.304"
+        },
+        {
+          "dia": "Quinta",
+          "inicio": "10:00",
+          "fim": "12:00",
+          "local": "S.304"
+        }
+      ]
+    },
+    {
+      "codigo": "EST028",
+      "disciplina": "INTRODUÇÃO À ESTATÍSTICA",
+      "turma": "D",
+      "docente": "CAMILA BORELLI ZELLER",
+      "vagas": 0,
+      "horarios": [
+        {
+          "dia": "Terça",
+          "inicio": "16:00",
+          "fim": "18:00",
+          "local": "S.308"
+        },
+        {
+          "dia": "Quinta",
+          "inicio": "16:00",
+          "fim": "18:00",
+          "local": "S.308"
+        }
+      ]
+    },
+    {
+      "codigo": "EST028",
+      "disciplina": "INTRODUÇÃO À ESTATÍSTICA",
+      "turma": "E",
+      "docente": "AUGUSTO CARVALHO SOUZA",
+      "vagas": 10,
+      "horarios": [
+        {
+          "dia": "Terça",
+          "inicio": "16:00",
+          "fim": "18:00",
+          "local": "S.309"
+        },
+        {
+          "dia": "Quinta",
+          "inicio": "16:00",
+          "fim": "18:00",
+          "local": "S.309"
+        }
+      ]
+    },
+    {
+      "codigo": "EST028",
+      "disciplina": "INTRODUÇÃO À ESTATÍSTICA",
+      "turma": "F",
+      "docente": "CLECIO DA SILVA FERREIRA",
+      "vagas": 0,
+      "horarios": [
+        {
+          "dia": "Terça",
+          "inicio": "16:00",
+          "fim": "18:00",
+          "local": "S.210"
+        },
+        {
+          "dia": "Quinta",
+          "inicio": "16:00",
+          "fim": "18:00",
+          "local": "S.210"
+        }
+      ]
+    },
+    {
+      "codigo": "EST028",
+      "disciplina": "INTRODUÇÃO À ESTATÍSTICA",
+      "turma": "G",
+      "docente": "MARCEL DE TOLEDO VIEIRA, SAULO CUSTODIO DE AQUINO FERREIRA",
+      "vagas": 7,
+      "horarios": [
+        {
+          "dia": "Terça",
+          "inicio": "21:00",
+          "fim": "23:00",
+          "local": "S.304"
+        },
+        {
+          "dia": "Quinta",
+          "inicio": "21:00",
+          "fim": "23:00",
+          "local": "S.304"
+        }
+      ]
+    },
+    {
+      "codigo": "EST029",
+      "disciplina": "CÁLCULO DE PROBABILIDADES I",
+      "turma": "A",
+      "docente": "TUFI MACHADO SOARES",
+      "vagas": 10,
+      "horarios": [
+        {
+          "dia": "Terça",
+          "inicio": "16:00",
+          "fim": "18:00",
+          "local": "S.302"
+        },
+        {
+          "dia": "Quinta",
+          "inicio": "16:00",
+          "fim": "18:00",
+          "local": "S.302"
+        }
+      ]
+    },
+    {
+      "codigo": "EST029",
+      "disciplina": "CÁLCULO DE PROBABILIDADES I",
+      "turma": "B",
+      "docente": "TUFI MACHADO SOARES",
+      "vagas": 7,
+      "horarios": [
+        {
+          "dia": "Terça",
+          "inicio": "21:00",
+          "fim": "23:00",
+          "local": "S.308"
+        },
+        {
+          "dia": "Quinta",
+          "inicio": "21:00",
+          "fim": "23:00",
+          "local": "S.308"
+        }
+      ]
+    },
+    {
+      "codigo": "MAC011",
+      "disciplina": "INTRODUÇÃO À ENGENHARIA COMPUTACIONAL",
+      "turma": "A",
+      "docente": "ELSON MAGALHAES TOLEDO, RUY FREITAS REIS",
+      "vagas": 0,
+      "horarios": [
+        {
+          "dia": "Segunda",
+          "inicio": "16:00",
+          "fim": "18:00",
+          "local": "LAB. 1 - ENG. COMP."
+        }
+      ]
+    },
+    {
+      "codigo": "CAD014",
+      "disciplina": "ADMINISTRAÇÃO E ORGANIZAÇÃO DE EMPRESAS",
+      "turma": "A",
+      "docente": "RENATA DE ALMEIDA BICALHO PINTO",
+      "vagas": 0,
+      "horarios": [
+        {
+          "dia": "Segunda",
+          "inicio": "10:00",
+          "fim": "12:00",
+          "local": "SALA - 4118 (FAC ENG)"
+        },
+        {
+          "dia": "Terça",
+          "inicio": "13:00",
+          "fim": "15:00",
+          "local": "SALA - 4118 (FAC ENG)"
+        }
+      ]
+    },
+    {
+      "codigo": "CAD014",
+      "disciplina": "ADMINISTRAÇÃO E ORGANIZAÇÃO DE EMPRESAS",
+      "turma": "B",
+      "docente": "RENATA DE ALMEIDA BICALHO PINTO",
+      "vagas": 0,
+      "horarios": [
+        {
+          "dia": "Segunda",
+          "inicio": "19:00",
+          "fim": "21:00",
+          "local": "SALA - 4118 (FAC ENG)"
+        },
+        {
+          "dia": "Terça",
+          "inicio": "19:00",
+          "fim": "21:00",
+          "local": "SALA - 4118 (FAC ENG)"
+        }
+      ]
+    },
+    {
+      "codigo": "CAD014",
+      "disciplina": "ADMINISTRAÇÃO E ORGANIZAÇÃO DE EMPRESAS",
+      "turma": "C",
+      "docente": "LILIAN ALFAIA MONTEIRO",
+      "vagas": 0,
+      "horarios": [
+        {
+          "dia": "Segunda",
+          "inicio": "17:00",
+          "fim": "19:00",
+          "local": "SALA - 4118 (FAC ENG)"
+        },
+        {
+          "dia": "Terça",
+          "inicio": "17:00",
+          "fim": "19:00",
+          "local": "SALA - 4118 (FAC ENG)"
+        }
+      ]
+    },
+    {
+      "codigo": "ECO034",
+      "disciplina": "ECONOMIA",
+      "turma": "A",
+      "docente": "EUDESIO EDUIM DA SILVA",
+      "vagas": 0,
+      "horarios": [
+        {
+          "dia": "Quarta",
+          "inicio": "08:00",
+          "fim": "12:00",
+          "local": "SALA 12"
+        }
+      ]
+    },
+    {
+      "codigo": "ECO034",
+      "disciplina": "ECONOMIA",
+      "turma": "B",
+      "docente": "EUDESIO EDUIM DA SILVA",
+      "vagas": 0,
+      "horarios": [
+        {
+          "dia": "Quarta",
+          "inicio": "19:00",
+          "fim": "23:00",
+          "local": "SALA 12"
+        }
+      ]
+    },
+    {
+      "codigo": "FIN001",
+      "disciplina": "CONTABILIDADE GERAL E INTRODUTORIA",
+      "turma": "A",
+      "docente": "ANDREIA LOPES CIRINO",
+      "vagas": 0,
+      "horarios": [
+        {
+          "dia": "Quarta",
+          "inicio": "19:00",
+          "fim": "21:00",
+          "local": "S.404"
+        },
+        {
+          "dia": "Sexta",
+          "inicio": "21:00",
+          "fim": "23:00",
+          "local": "S.404"
+        }
+      ]
+    }
+  ]
+}
