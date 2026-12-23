@@ -8,6 +8,7 @@ aside{display:flex;flex-direction:column;min-height:0;border-right:1px solid var
 .aside-topo{padding:14px 16px;border-bottom:1px solid var(--border);display:flex;flex-direction:column;gap:10px}
 .aside-topo p{margin:0;color:var(--ink-dim);font-size:.95rem}
 .aside-topo .select{max-width:none}
+.acoes-plano{display:grid;grid-template-columns:1fr 1fr;gap:6px}
 #lista{overflow:auto;padding:10px;flex:1}
 #lista summary{cursor:pointer;font-weight:700;margin:6px 0 8px}
 #lateral.sobre{background:var(--gold-soft)}

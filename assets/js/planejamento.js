@@ -8,7 +8,8 @@
   const q = P.params();
   let FONTE, ID, D, CURSOS = [], porCodigo = {}, areas = {}, historico = [];
   let feitas = new Set();
-  let estado;              // {atual:"2027/1", colunas:n, plano:{codigo:"2027/3"}}
+  let estado;              // {atual:"2027/1", ativo:id, planos:[{id, nome, colunas:n, plano:{codigo:"2027/3"}}]}
+  const SCHEMA = 'preReq/planos@1', MAX_COLUNAS = 40;
   let escolhida = null;    // código selecionado por clique (alternativa ao arrastar)
   let arrastando = null;
 
@@ -57,29 +58,60 @@
     return `${hoje.getFullYear()}/${hoje.getMonth() < 7 ? 1 : 3}`;
   }
 
-  function carregarEstado() {
-    const s = P.Store.obterProgresso('plano', FONTE, ID) || {};
-    estado = {
-      atual: H.semestre(s.atual) ? s.atual : semestrePadrao(),
-      colunas: Number.isInteger(s.colunas) && s.colunas > 0 ? s.colunas : 1,
-      plano: s.plano && typeof s.plano === 'object' ? s.plano : {},
+  const novoId = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
+  const ehObj = v => !!v && typeof v === 'object' && !Array.isArray(v);
+
+  /** Plano vindo do navegador ou de arquivo: só mantém disciplinas e semestres reconhecidos. */
+  function normalizar(p, nome) {
+    const plano = {};
+    if (ehObj(p.plano)) Object.keys(p.plano).forEach(cod => {
+      if (Object.prototype.hasOwnProperty.call(porCodigo, cod) && H.semestre(p.plano[cod])) plano[cod] = p.plano[cod];
+    });
+    return {
+      id: typeof p.id === 'string' && p.id ? p.id : novoId(),
+      nome: String(p.nome || nome).trim().slice(0, 60) || nome,
+      colunas: Number.isInteger(p.colunas) && p.colunas > 0 ? Math.min(p.colunas, MAX_COLUNAS) : 1,
+      plano,
     };
   }
+
+  function carregarEstado() {
+    const s = P.Store.obterProgresso('plano', FONTE, ID) || {};
+    // formato antigo (um plano só, sem nome) vira o "Plano 1"
+    const lista = Array.isArray(s.planos) && s.planos.length ? s.planos : [s];
+    const planos = lista.filter(ehObj).map((p, i) => normalizar(p, `Plano ${i + 1}`));
+    if (!planos.length) planos.push(normalizar({}, 'Plano 1'));
+    estado = {
+      atual: H.semestre(s.atual) ? s.atual : semestrePadrao(),
+      ativo: planos.some(p => p.id === s.ativo) ? s.ativo : planos[0].id,
+      planos,
+    };
+  }
+  const ativo = () => estado.planos.find(p => p.id === estado.ativo);
   function salvar() {
     const r = P.Store.salvarProgresso('plano', FONTE, ID, estado);
     if (!r.ok) P.toast(r.erro, true);
   }
 
   /* ---------- regras ---------- */
-  function colunas() {
+  function colunas(p = ativo()) {
     const out = [H.semestre(estado.atual)];
-    while (out.length < estado.colunas) out.push(H.proximo(out[out.length - 1]));
+    while (out.length < p.colunas) out.push(H.proximo(out[out.length - 1]));
     return out;
   }
   /** Coluna em que a disciplina está, ou -1. Concluídas e semestres fora da tela não contam. */
-  function colunaDe(cod, cols) {
-    if (feitas.has(cod) || !estado.plano[cod]) return -1;
-    return cols.findIndex(s => H.rotulo(s) === estado.plano[cod]);
+  function colunaDe(cod, cols, p = ativo()) {
+    if (feitas.has(cod) || !p.plano[cod]) return -1;
+    return cols.findIndex(s => H.rotulo(s) === p.plano[cod]);
+  }
+  /** Pares de disciplinas do mesmo semestre que já bateram no histórico. */
+  function choquesDe(itens, sem) {
+    const out = [];
+    itens.forEach((a, x) => itens.slice(x + 1).forEach(b => {
+      const r = H.comparar(historico, sem, a.codigo, b.codigo);
+      if (r.conflitos.length) out.push({ a, b, ...r });
+    }));
+    return out;
   }
   /** O que já estará cumprido ao chegar na coluna n. */
   function antesDe(n, cols) {
@@ -105,15 +137,91 @@
   /* ---------- ações ---------- */
   function mover(cod, destino) {   // destino: índice da coluna, ou null para voltar à lista
     const c = porCodigo[cod], cols = colunas();
-    if (destino == null) delete estado.plano[cod];
+    if (destino == null) delete ativo().plano[cod];
     else {
       const ctx = antesDe(destino, cols);
       ctx.set.delete(cod);
       if (!liberada(c, ctx)) { P.toast(`${cod} precisa antes de: ${faltando(c, ctx)}`, true); return; }
-      estado.plano[cod] = H.rotulo(cols[destino]);
+      ativo().plano[cod] = H.rotulo(cols[destino]);
     }
     escolhida = null;
     salvar(); renderizar();
+  }
+
+  /* ---------- planos ---------- */
+  /** "Plano 1 · 6 sem. · 2 choques": conta só os períodos com disciplinas. */
+  function resumoPlano(p) {
+    const cols = colunas(p);
+    let periodos = 0, choques = 0;
+    cols.forEach((s, i) => {
+      const itens = CURSOS.filter(c => colunaDe(c.codigo, cols, p) === i);
+      if (itens.length) periodos++;
+      choques += choquesDe(itens, s.sem).length;
+    });
+    return `${p.nome} · ${periodos} sem. · ${choques} choque${choques === 1 ? '' : 's'}`;
+  }
+  function desenharPlanos() {
+    $('#selPlano').innerHTML = estado.planos.map(p =>
+      `<option value="${esc(p.id)}"${p.id === estado.ativo ? ' selected' : ''}>${esc(resumoPlano(p))}</option>`).join('');
+    $('#excluirPlano').disabled = estado.planos.length < 2;
+  }
+
+  /** Nome que ainda não está em uso: "base", "base (2)", … */
+  function nomeLivre(base) {
+    const usados = new Set(estado.planos.map(p => p.nome));
+    let nome = base;
+    for (let n = 2; usados.has(nome); n++) nome = `${base} (${n})`;
+    return nome;
+  }
+  function ativar(id) { estado.ativo = id; escolhida = null; salvar(); renderizar(); }
+  function adicionar(p) { estado.planos.push(p); ativar(p.id); }
+
+  const ACOES_PLANO = {
+    duplicarPlano() {
+      const p = ativo();
+      adicionar({ id: novoId(), nome: nomeLivre(`${p.nome} (cópia)`), colunas: p.colunas, plano: { ...p.plano } });
+      P.toast('Plano duplicado: você está editando a cópia');
+    },
+    novoPlano() {
+      let n = estado.planos.length + 1;
+      while (estado.planos.some(p => p.nome === `Plano ${n}`)) n++;
+      adicionar({ id: novoId(), nome: `Plano ${n}`, colunas: 1, plano: {} });
+    },
+    renomearPlano() {
+      const p = ativo(), nome = (prompt('Novo nome do plano:', p.nome) || '').trim().slice(0, 60);
+      if (!nome || nome === p.nome) return;
+      p.nome = nomeLivre(nome); salvar(); renderizar();
+    },
+    excluirPlano() {
+      if (estado.planos.length < 2 || !confirm(`Excluir o plano "${ativo().nome}"? Não dá para desfazer.`)) return;
+      estado.planos = estado.planos.filter(p => p.id !== estado.ativo);
+      ativar(estado.planos[0].id);
+    },
+    exportarPlanos() {
+      P.baixarJSON({
+        schema: SCHEMA, arvore: D.meta.id, atual: estado.atual,
+        planos: estado.planos.map(({ nome, colunas, plano }) => ({ nome, colunas, plano })),
+      }, `planos-${D.meta.id}.json`);
+    },
+    importarPlanos() { $('#arquivoPlanos').click(); },
+  };
+
+  /** Soma os planos do arquivo aos que já existem; nunca substitui. */
+  async function importar(arquivo) {
+    let o;
+    try { o = JSON.parse(await arquivo.text()); }
+    catch (e) { return P.toast('O arquivo não é um JSON válido', true); }
+    if (!ehObj(o) || o.schema !== SCHEMA || !Array.isArray(o.planos) || !o.planos.filter(ehObj).length)
+      return P.toast('O arquivo não contém planos do preReq', true);
+    if (o.arvore !== D.meta.id && !confirm(`Estes planos são da matriz "${o.arvore}", e a aberta é "${D.meta.id}". Disciplinas que não existirem aqui serão ignoradas. Importar mesmo assim?`)) return;
+    const novos = o.planos.filter(ehObj).map((p, i) => {
+      const n = normalizar({ ...p, id: null }, `Importado ${i + 1}`);
+      n.nome = nomeLivre(n.nome);
+      estado.planos.push(n);
+      return n;
+    });
+    ativar(novos[0].id);
+    P.toast(`${novos.length} plano${novos.length > 1 ? 's' : ''} importado${novos.length > 1 ? 's' : ''}`);
   }
 
   /* ---------- página ---------- */
@@ -135,8 +243,18 @@
         <div class="aside-topo">
           ${arvores.length > 1 ? `<label class="campo"><span>Matriz</span><span class="select-wrap"><select class="select" id="selArvore">${
             arvores.map(a => `<option value="${esc(a.fonte)}|${esc(a.id)}"${a.id === ID && a.fonte === FONTE ? ' selected' : ''}>${esc(a.titulo)}</option>`).join('')}</select></span></label>` : ''}
+          <label class="campo"><span>Plano</span><span class="select-wrap"><select class="select" id="selPlano"></select></span></label>
+          <div class="acoes-plano">
+            <button type="button" class="btn sm" id="duplicarPlano">${P.icon('copy')} Duplicar</button>
+            <button type="button" class="btn sm" id="novoPlano">${P.icon('plus')} Novo</button>
+            <button type="button" class="btn sm" id="renomearPlano">${P.icon('edit')} Renomear</button>
+            <button type="button" class="btn sm danger" id="excluirPlano">${P.icon('trash')} Excluir</button>
+            <button type="button" class="btn sm" id="exportarPlanos" title="Baixar todos os planos desta matriz">${P.icon('download')} Exportar</button>
+            <button type="button" class="btn sm" id="importarPlanos">${P.icon('upload')} Importar</button>
+            <input type="file" id="arquivoPlanos" accept=".json,application/json" hidden>
+          </div>
           <label class="campo"><span>Período atual</span><span class="select-wrap"><select class="select" id="selAtual">${opcoesSemestre()}</select></span></label>
-          <p>Arraste uma disciplina para um período (ou clique nela e depois no período). Arraste de volta para cá para tirar.</p>
+          <p>Arraste (ou clique) uma disciplina até um período.</p>
           <input id="busca" class="input" type="search" placeholder="Buscar disciplina ou código" aria-label="Buscar">
         </div>
         <div id="lista"></div>
@@ -153,21 +271,29 @@
       location.href = `planejamento.html?fonte=${fonte}&id=${encodeURIComponent(id)}`;
     });
     $('#busca').addEventListener('input', desenharLista);
+    $('#selPlano').addEventListener('change', e => ativar(e.target.value));
+    $('#arquivoPlanos').addEventListener('change', async e => {
+      const arq = e.target.files[0];
+      e.target.value = '';
+      if (arq) await importar(arq);
+    });
 
     app.addEventListener('click', e => {
+      const acao = e.target.closest('.acoes-plano button');
+      if (acao) { ACOES_PLANO[acao.id](); return; }
       if (e.target.closest('#addCol')) {
-        estado.colunas++; salvar(); renderizar();
+        ativo().colunas++; salvar(); renderizar();
         $('#colunas').scrollLeft = $('#colunas').scrollWidth;   // mantém o botão de adicionar à vista
         return;
       }
       if (e.target.closest('#remCol')) {
-        const ultima = H.rotulo(colunas()[estado.colunas - 1]);
-        Object.keys(estado.plano).forEach(k => { if (estado.plano[k] === ultima) delete estado.plano[k]; });
-        estado.colunas--; salvar(); renderizar(); return;
+        const ultima = H.rotulo(colunas()[ativo().colunas - 1]);
+        Object.keys(ativo().plano).forEach(k => { if (ativo().plano[k] === ultima) delete ativo().plano[k]; });
+        ativo().colunas--; salvar(); renderizar(); return;
       }
       if (e.target.closest('#limpar')) {
-        if (!confirm('Tirar todas as disciplinas do planejamento?')) return;
-        estado.plano = {}; estado.colunas = 1; salvar(); renderizar(); return;
+        if (!confirm(`Tirar todas as disciplinas do plano "${ativo().nome}"?`)) return;
+        ativo().plano = {}; ativo().colunas = 1; salvar(); renderizar(); return;
       }
       const x = e.target.closest('[data-tirar]');
       if (x) { mover(x.dataset.tirar, null); return; }
@@ -265,13 +391,8 @@
     const html = cols.map((s, i) => {
       const ctx = antesDe(i, cols);
       const itens = CURSOS.filter(c => colunaDe(c.codigo, cols) === i);
-      const choques = [], emChoque = new Set();
-      itens.forEach((a, x) => itens.slice(x + 1).forEach(b => {
-        const r = H.comparar(historico, s.sem, a.codigo, b.codigo);
-        if (!r.conflitos.length) return;
-        emChoque.add(a.codigo).add(b.codigo);
-        choques.push({ a, b, ...r });
-      }));
+      const choques = choquesDe(itens, s.sem);
+      const emChoque = new Set(choques.flatMap(k => [k.a.codigo, k.b.codigo]));
       const cards = itens.map(c => {
         let extra = '', classe = emChoque.has(c.codigo) ? 'choque' : '';
         if (!liberada(c, ctx)) { classe = 'invalida'; extra = `<div class="obs">falta ${esc(faltando(c, ctx))}</div>`; }
@@ -297,7 +418,7 @@
     const obrig = CURSOS.filter(c => !c.eletiva);
     const concl = obrig.filter(c => feitas.has(c.codigo)).length;
     const plan = obrig.filter(c => colunaDe(c.codigo, cols) >= 0).length;
-    const fora = Object.keys(estado.plano).filter(c => porCodigo[c] && !feitas.has(c) && colunaDe(c, cols) < 0).length;
+    const fora = Object.keys(ativo().plano).filter(c => porCodigo[c] && !feitas.has(c) && colunaDe(c, cols) < 0).length;
     $('#resumo').innerHTML = `<span>Obrigatórias concluídas: <b>${concl}</b></span><span>Planejadas: <b>${plan}</b></span>
       <span>Faltam: <b>${obrig.length - concl - plan}</b></span>
       ${fora ? `<span class="badge warn">${fora} em período anterior ao atual: marque na árvore se já cursou</span>` : ''}
@@ -306,7 +427,7 @@
 
   function renderizar() {
     const x = $('#colunas').scrollLeft;
-    desenharLista(); desenharColunas(); desenharResumo();
+    desenharPlanos(); desenharLista(); desenharColunas(); desenharResumo();
     $('#colunas').scrollLeft = x;
     marcarDestinos(escolhida);
   }
