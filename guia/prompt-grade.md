@@ -24,7 +24,7 @@ Você vai converter uma oferta de turmas de um período letivo (PDF, planilha, t
 }
 
 ### meta
-- id (obrigatório): identificador curto em minúsculas, números e hífen, ex.: "ufjf-2027-1". Vira o nome do arquivo.
+- id (obrigatório): identificador curto em minúsculas, números e hífen, ex.: "cc-ufjf-2027-1". Vira o nome do arquivo.
 - titulo, curso, instituicao e periodoLetivo (obrigatórios): textos (periodoLetivo ex.: "2027/1"). O site agrupa os arquivos por instituição e curso comparando esses textos (sem diferenciar maiúsculas e acentos), então escreva SEMPRE do mesmo jeito: a instituição pela sigla usual ("UFJF", "UFV", "USP") e o curso só com o nome ("Ciência da Computação"). Se você também for gerar a árvore de disciplinas do mesmo curso, use exatamente os mesmos textos de instituicao e curso nos dois arquivos.
 
 ### turmas (obrigatório)

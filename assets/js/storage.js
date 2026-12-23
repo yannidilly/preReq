@@ -48,6 +48,7 @@
     removerUsuario(tipo, id) {
       localStorage.removeItem(kUser(tipo, id));
       localStorage.removeItem(kProg(tipo, 'user', id));
+      if (tipo === 'arvore') localStorage.removeItem(kProg('plano', 'user', id));
       if (tipo === 'grade') localStorage.removeItem(`${PFX}extras:grade:user:${id}`);
     },
 
@@ -76,6 +77,13 @@
         if (this.obterProgresso('arvore', 'repo', id)) return;
         const lista = ler(antiga);
         if (Array.isArray(lista)) this.salvarProgresso('arvore', 'repo', id, { concluidas: lista });
+      });
+
+      // grade renomeada: ufjf-2027-1 -> cc-ufjf-2027-1
+      ['progress:grade:repo:', 'extras:grade:repo:'].forEach(p => {
+        const antiga = `${PFX}${p}ufjf-2027-1`, nova = `${PFX}${p}cc-ufjf-2027-1`;
+        const valor = ler(antiga);
+        if (valor != null && ler(nova) == null && gravar(nova, valor).ok) localStorage.removeItem(antiga);
       });
     },
   };

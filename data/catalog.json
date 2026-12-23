@@ -16,19 +16,103 @@
     },
     {
       "tipo": "grade",
-      "id": "ufjf-1900-1",
-      "titulo": "SIMULADO 1900/1 - dados fictícios",
+      "id": "cc-ufjf-2023-1",
+      "titulo": "Grade 2023/1 - Ciência da Computação",
       "instituicao": "UFJF",
       "curso": "Ciência da Computação",
-      "subtitulo": "1900/1",
+      "subtitulo": "2023/1",
       "resumo": {
-        "disciplinas": 22,
-        "turmas": 22
+        "disciplinas": 62,
+        "turmas": 192
       }
     },
     {
       "tipo": "grade",
-      "id": "ufjf-2027-1",
+      "id": "cc-ufjf-2023-3",
+      "titulo": "Grade 2023/3 - Ciência da Computação",
+      "instituicao": "UFJF",
+      "curso": "Ciência da Computação",
+      "subtitulo": "2023/3",
+      "resumo": {
+        "disciplinas": 73,
+        "turmas": 190
+      }
+    },
+    {
+      "tipo": "grade",
+      "id": "cc-ufjf-2024-1",
+      "titulo": "Grade 2024/1 - Ciência da Computação",
+      "instituicao": "UFJF",
+      "curso": "Ciência da Computação",
+      "subtitulo": "2024/1",
+      "resumo": {
+        "disciplinas": 68,
+        "turmas": 204
+      }
+    },
+    {
+      "tipo": "grade",
+      "id": "cc-ufjf-2024-3",
+      "titulo": "Grade 2024/3 - Ciência da Computação",
+      "instituicao": "UFJF",
+      "curso": "Ciência da Computação",
+      "subtitulo": "2024/3",
+      "resumo": {
+        "disciplinas": 82,
+        "turmas": 215
+      }
+    },
+    {
+      "tipo": "grade",
+      "id": "cc-ufjf-2025-1",
+      "titulo": "Grade 2025/1 - Ciência da Computação",
+      "instituicao": "UFJF",
+      "curso": "Ciência da Computação",
+      "subtitulo": "2025/1",
+      "resumo": {
+        "disciplinas": 74,
+        "turmas": 213
+      }
+    },
+    {
+      "tipo": "grade",
+      "id": "cc-ufjf-2025-3",
+      "titulo": "Grade 2025/3 - Ciência da Computação",
+      "instituicao": "UFJF",
+      "curso": "Ciência da Computação",
+      "subtitulo": "2025/3",
+      "resumo": {
+        "disciplinas": 73,
+        "turmas": 191
+      }
+    },
+    {
+      "tipo": "grade",
+      "id": "cc-ufjf-2026-1",
+      "titulo": "Grade 2026/1 - Ciência da Computação",
+      "instituicao": "UFJF",
+      "curso": "Ciência da Computação",
+      "subtitulo": "2026/1",
+      "resumo": {
+        "disciplinas": 77,
+        "turmas": 240
+      }
+    },
+    {
+      "tipo": "grade",
+      "id": "cc-ufjf-2026-3",
+      "titulo": "Grade 2026/3 - Ciência da Computação",
+      "instituicao": "UFJF",
+      "curso": "Ciência da Computação",
+      "subtitulo": "2026/3",
+      "resumo": {
+        "disciplinas": 73,
+        "turmas": 222
+      }
+    },
+    {
+      "tipo": "grade",
+      "id": "cc-ufjf-2027-1",
       "titulo": "Turmas 2027/1 - Ciência da Computação",
       "instituicao": "UFJF",
       "curso": "Ciência da Computação",

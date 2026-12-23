@@ -53,6 +53,12 @@
           <p class="muted">Escolha turmas de um período, veja conflitos de horário e vagas, e adicione disciplinas que não estejam na lista.</p>
           <span class="badge">${n('grade')}</span>
         </a>
+        <a class="opcao panel" href="planejamento.html">
+          ${P.icon('book', 'icon-lg')}
+          <h2>Planejamento do curso</h2>
+          <p class="muted">Distribua as disciplinas que faltam pelos próximos semestres, liberando pré-requisitos e vendo choques de horário do histórico.</p>
+          <span class="badge">${n('arvore')}</span>
+        </a>
       </div>`;
   }
 

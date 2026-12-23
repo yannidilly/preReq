@@ -36,6 +36,7 @@
 
   function listas() {
     const todos = Ctx.doContexto(tipo);
+    if (tipo === 'grade') todos.sort((a, b) => String(b.subtitulo || '').localeCompare(String(a.subtitulo || '')));   // mais recente primeiro
     const repo = todos.filter(i => i.fonte === 'repo'), meus = todos.filter(i => i.fonte === 'user');
     $('#listas').innerHTML = `
       <div class="subtitulo">Disponíveis no repositório</div>

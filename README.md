@@ -24,6 +24,7 @@ Ferramentas para planejar disciplinas da graduação, num site estático (HTML, 
 | [selecao.html](selecao.html) | Lista os arquivos do curso (`?tipo=arvore\|grade`) e permite importar. |
 | [arvore.html](arvore.html) | Árvore de disciplinas. Recebe `?fonte=repo\|user&id=<id>`. |
 | [grade.html](grade.html) | Grade horária. Recebe `?fonte=repo\|user&id=<id>`. |
+| [planejamento.html](planejamento.html) | Planejamento do curso: disciplinas que faltam distribuídas por semestre, com choques de horário do histórico de grades (/1 com /1, /3 com /3). |
 | [guia.html](guia.html) | Guia de importação: prompts para IA, arquivos de exemplo e importador. |
 
 ### Árvore de disciplinas
@@ -65,6 +66,7 @@ assets/
          icons.js        ícones SVG em estilo cartoon
          storage.js      camada única de localStorage
          prereq.js       parser e avaliador de expressões de pré-requisito
+         historico.js    choques de horário entre semestres anteriores
          validate.js     validação dos formatos (navegador e Node)
          common.js       carregamento de dados, cabeçalho, tema, avisos, download
          contexto.js     instituição e curso escolhidos (une repositório e importados)
@@ -117,7 +119,7 @@ Sintaxe de `prerequisitos`: `A e B`, `A ou B`, `(A ou B) e C`, `BIO112*` (correq
 ```jsonc
 {
   "schema": "preReq/grade@1",
-  "meta":   { "id": "ufjf-2027-1", "titulo": "...", "curso": "Ciência da Computação", "instituicao": "UFJF", "periodoLetivo": "2027/1" },
+  "meta":   { "id": "cc-ufjf-2027-1", "titulo": "...", "curso": "Ciência da Computação", "instituicao": "UFJF", "periodoLetivo": "2027/1" },
   "turmas": [
     { "codigo": "DCC008", "disciplina": "Cálculo Numérico", "turma": "A", "docente": "...", "vagas": 5,
       "horarios": [ { "dia": "Segunda", "inicio": "10:00", "fim": "12:00", "local": "Secretaria" } ] }
@@ -177,7 +179,8 @@ Limpar os dados do site ou trocar de navegador ou dispositivo reinicia tudo isso
 |---|---|
 | `data/arvores/cc-ufjf-2023.json` | Matriz Curricular 2023 de Ciência da Computação Integral (UFJF) e planilha de eletivas (94 disciplinas) |
 | `data/arvores/cb-ufv.json` | Catálogo de Graduação da UFV, Licenciatura em Ciências Biológicas (47 obrigatórias e 153 optativas) |
-| `data/grades/ufjf-2027-1.json` | Turmas de 2027/1 de Ciência da Computação (UFJF) |
+| `data/grades/cc-ufjf-2027-1.json` | Turmas de 2027/1 de Ciência da Computação (UFJF) |
+| `data/grades/cc-ufjf-2023-1.json` a `cc-ufjf-2026-3.json` | Histórico de turmas de Ciência da Computação (UFJF), de 2023/1 a 2026/3 |
 
 ## Histórico
 

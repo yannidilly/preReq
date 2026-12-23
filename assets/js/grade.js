@@ -108,7 +108,7 @@
     const p = P.Store.obterProgresso('grade', FONTE, ID);
     if (p && p.selecao) { aplicarNomes(p.selecao); return; }
     // migração da versão antiga (lista de índices em "grade65AC-v1")
-    if (FONTE === 'repo' && ID === 'ufjf-2027-1') {
+    if (FONTE === 'repo' && ID === 'cc-ufjf-2027-1') {
       try {
         JSON.parse(localStorage.getItem('grade65AC-v1') || '[]').forEach(i => { if (T[i]) selecao.set(chave(T[i]), i); });
         if (selecao.size) salvar();
